@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:48:17+05:30",
+ "generated_at": "2026-12-06T00:15:42+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -111,9 +111,10 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M93PVX2337B2G3MPCGXJR32K",
+    "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
     "agent-01M92P0TJW2YX2MN8K8D284XKE",
     "agent-01M33M3A8HTPHHSA56925Y89BX",
     "agent-01M33M3AC2F525PWN2DTT220X6"
@@ -173,7 +174,7 @@
    "state": "standing_by",
    "last_active": "2026-12-05T22:33:00+05:30",
    "next_wake": "2026-12-06T05:30:23+05:30",
-   "status": "Standing by. Next run Sun 06 Dec 05:30 IST.",
+   "status": "Standing by. Next run today 05:30 IST.",
    "status_as_of": "2026-12-05T22:33:00+05:30",
    "links": []
   },
@@ -271,7 +272,7 @@
    "state": "standing_by",
    "last_active": "2026-12-05T14:27:08+05:30",
    "next_wake": "2026-12-06T09:15:00+05:30",
-   "status": "Dec 5 batch delivered 09:17: 16 contacts (Pocket, Human Archive junior-fit incl India INR roles; 14 exploratory YC W26/F26). 197 addresses on ledger.  Next run Sun 06 Dec 09:15 IST.",
+   "status": "Dec 5 batch delivered 09:17: 16 contacts (Pocket, Human Archive junior-fit incl India INR roles; 14 exploratory YC W26/F26). 197 addresses on ledger.  Next run today 09:15 IST.",
    "status_as_of": "2026-12-05T09:17:42+05:30",
    "links": [
     {
@@ -304,7 +305,7 @@
    "state": "standing_by",
    "last_active": "2026-12-05T17:55:32+05:30",
    "next_wake": "2026-12-06T11:00:00+05:30",
-   "status": "Standing by. Next run Sun 06 Dec 11:00 IST.",
+   "status": "Standing by. Next run today 11:00 IST.",
    "status_as_of": "2026-12-05T17:55:32+05:30",
    "links": [
     {
@@ -324,7 +325,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:28:31+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:28 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:28 IST.",
    "status_as_of": "2026-12-05T17:28:31+05:30",
    "links": [],
    "doing": null
@@ -339,7 +340,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:28:34+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:28 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:28 IST.",
    "status_as_of": "2026-12-05T17:28:34+05:30",
    "links": [],
    "doing": null
@@ -354,7 +355,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:11+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:11+05:30",
    "links": [],
    "doing": "sending a report"
@@ -369,7 +370,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:10+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:10+05:30",
    "links": [],
    "doing": null
@@ -384,7 +385,7 @@
    "state": "off",
    "last_active": "2026-12-05T14:25:06+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 14:25 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 14:25 IST.",
    "status_as_of": "2026-12-05T14:25:06+05:30",
    "links": []
   },
@@ -396,10 +397,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-05T23:48:17+05:30",
+   "last_active": "2026-12-06T00:15:42+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 23:48 IST.",
-   "status_as_of": "2026-12-05T23:48:17+05:30",
+   "status": "Working now. Last activity today 00:15 IST.",
+   "status_as_of": "2026-12-06T00:15:42+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -421,7 +422,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:28:33+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:28 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:28 IST.",
    "status_as_of": "2026-12-05T17:28:33+05:30",
    "links": [],
    "doing": null
@@ -436,7 +437,7 @@
    "state": "standing_by",
    "last_active": "2026-12-05T18:17:48+05:30",
    "next_wake": "2026-12-06T09:30:00+05:30",
-   "status": "Standing by. Next run Sun 06 Dec 09:30 IST.",
+   "status": "Standing by. Next run today 09:30 IST.",
    "status_as_of": "2026-12-05T18:17:48+05:30",
    "links": [
     {
@@ -456,7 +457,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:04+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:04+05:30",
    "links": [],
    "doing": null
@@ -471,7 +472,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:28:33+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:28 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:28 IST.",
    "status_as_of": "2026-12-05T17:28:33+05:30",
    "links": [],
    "doing": null
@@ -501,7 +502,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:11+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:11+05:30",
    "links": [],
    "doing": null
@@ -516,7 +517,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:05+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:05+05:30",
    "links": [],
    "doing": null
@@ -531,7 +532,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:06+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:06+05:30",
    "links": [],
    "doing": "sending a report"
@@ -546,7 +547,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:13+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:13+05:30",
    "links": [],
    "doing": null
@@ -561,7 +562,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:07+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:07+05:30",
    "links": [],
    "doing": null
@@ -576,7 +577,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:06+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:06+05:30",
    "links": [],
    "doing": null
@@ -606,7 +607,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:18+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:18+05:30",
    "links": [],
    "doing": "sending a report"
@@ -621,7 +622,7 @@
    "state": "standing_by",
    "last_active": "2026-12-05T17:55:21+05:30",
    "next_wake": "2026-12-06T09:45:00+05:30",
-   "status": "Standing by. Next run Sun 06 Dec 09:45 IST.",
+   "status": "Standing by. Next run today 09:45 IST.",
    "status_as_of": "2026-12-05T17:55:21+05:30",
    "links": [
     {
@@ -641,7 +642,7 @@
    "state": "standing_by",
    "last_active": "2026-12-05T17:55:23+05:30",
    "next_wake": "2026-12-06T11:15:00+05:30",
-   "status": "Standing by. Next run Sun 06 Dec 11:15 IST.",
+   "status": "Standing by. Next run today 11:15 IST.",
    "status_as_of": "2026-12-05T17:55:23+05:30",
    "links": [
     {
@@ -665,7 +666,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:28:29+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:28 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:28 IST.",
    "status_as_of": "2026-12-05T17:28:29+05:30",
    "links": [],
    "doing": null
@@ -680,7 +681,7 @@
    "state": "off",
    "last_active": "2026-12-05T17:29:03+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 17:29 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 17:29 IST.",
    "status_as_of": "2026-12-05T17:29:03+05:30",
    "links": [],
    "doing": null
@@ -695,7 +696,7 @@
    "state": "standing_by",
    "last_active": "2026-12-05T17:57:04+05:30",
    "next_wake": "2026-12-06T10:45:00+05:30",
-   "status": "Standing by. Next run Sun 06 Dec 10:45 IST.",
+   "status": "Standing by. Next run today 10:45 IST.",
    "status_as_of": "2026-12-05T17:57:04+05:30",
    "links": [
     {
@@ -709,14 +710,28 @@
    "id": "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
    "key": "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
    "name": "Vadsen pitch deck",
-   "role": "Vadsen pitch deck",
-   "about": "Build the Vadsen AI pitch deck from the user's latest WhatsApp message. Read the presentations skill and the memory files /memory/knowledge/preferences/pitch-decks.md and /memory/workstreams/active/va",
+   "role": "Pitch deck builder",
+   "about": "Builds the Vadsen AI pitch deck from Sujay's latest WhatsApp message.",
    "office": "core",
-   "state": "active",
-   "last_active": "2026-12-05T23:47:53+05:30",
+   "state": "off",
+   "last_active": "2026-12-05T23:48:28+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 23:47 IST.",
-   "status_as_of": "2026-12-05T23:47:53+05:30",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 05 Dec 23:48 IST.",
+   "status_as_of": "2026-12-05T23:48:28+05:30",
+   "links": []
+  },
+  "agent-01M93PVX2337B2G3MPCGXJR32K": {
+   "id": "agent-01M93PVX2337B2G3MPCGXJR32K",
+   "key": "agent-01M93PVX2337B2G3MPCGXJR32K",
+   "name": "Vadsen pitch deck v2",
+   "role": "Vadsen pitch deck v2",
+   "about": "Build the Vadsen AI pitch deck from the user's latest WhatsApp message (7 slides, Notion comic doodle style, PDF; founders Sujay Vantabathina and Rohit Reddy Sreeram; voice AI models first, then LLMs/",
+   "office": "core",
+   "state": "off",
+   "last_active": "2026-12-06T00:00:06+05:30",
+   "next_wake": null,
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 00:00 IST.",
+   "status_as_of": "2026-12-06T00:00:06+05:30",
    "links": []
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
@@ -726,11 +741,11 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "active",
-   "last_active": "2026-12-05T23:47:44+05:30",
+   "state": "standing_by",
+   "last_active": "2026-12-06T00:05:33+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 23:47 IST.",
-   "status_as_of": "2026-12-05T23:47:44+05:30",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 00:05 IST.",
+   "status_as_of": "2026-12-06T00:05:33+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -761,7 +776,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-05T23:48:17+05:30",
+   "at": "2026-12-06T00:15:42+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
