@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:14:00+05:30",
+ "generated_at": "2026-12-06T01:16:47+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -108,7 +108,7 @@
   {
    "id": "sellbird",
    "title": "Sellbird - Vadsen client outreach",
-   "desc": "Open-source outreach tool installed for Sujay. Each desk is a real Sellbird component, not an Instinct agent. None can run until he logs in with Claude and Gmail, and nothing sends without his click.",
+   "desc": "Open-source outreach tool installed for Sujay. Each desk is a real Sellbird component, not an Instinct agent. None can run until Sujay's Gmail and signups are connected, and nothing sends without his click.",
    "agents": [
     "sellbird-scout",
     "sellbird-writer",
@@ -417,10 +417,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T01:14:00+05:30",
+   "last_active": "2026-12-06T01:16:47+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 01:14 IST.",
-   "status_as_of": "2026-12-06T01:14:00+05:30",
+   "status": "Working now. Last activity today 01:16 IST.",
+   "status_as_of": "2026-12-06T01:16:47+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -762,10 +762,10 @@
    "about": "The user wants Sellbird (https://github.com/ethanplusai/sellbird) properly installed and mapped. Do this: (1) clone and study the repo - its architecture, its agents/roles (finder, verifier, writer, s",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T01:13:16+05:30",
+   "last_active": "2026-12-06T01:16:34+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 01:13 IST.",
-   "status_as_of": "2026-12-06T01:13:16+05:30",
+   "status": "Working now. Last activity today 01:16 IST.",
+   "status_as_of": "2026-12-06T01:16:34+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -780,8 +780,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-writer": {
    "id": "sellbird-writer",
@@ -795,8 +795,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-sender": {
    "id": "sellbird-sender",
@@ -810,8 +810,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-handler": {
    "id": "sellbird-handler",
@@ -825,8 +825,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-analyst": {
    "id": "sellbird-analyst",
@@ -840,8 +840,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-finder": {
    "id": "sellbird-finder",
@@ -855,8 +855,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-profiler": {
    "id": "sellbird-profiler",
@@ -870,8 +870,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-enrich": {
    "id": "sellbird-enrich",
@@ -885,8 +885,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-verifier": {
    "id": "sellbird-verifier",
@@ -900,8 +900,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-gate": {
    "id": "sellbird-gate",
@@ -920,8 +920,8 @@
      "label": "approved emails go to the Sender"
     }
    ],
-   "status": "Installed, awaiting Sujay's accounts (Claude login + Gmail). Nothing can run until he logs in.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status": "Installed, awaiting Sujay's Gmail and signups.",
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "sellbird-linkedin": {
    "id": "sellbird-linkedin",
@@ -936,7 +936,7 @@
    "doing": null,
    "links": [],
    "status": "Disabled on purpose. Automating LinkedIn violates its terms of service.",
-   "status_as_of": "2026-12-06T01:13:00+05:30"
+   "status_as_of": "2026-12-06T01:16:00+05:30"
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
    "id": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -946,10 +946,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-06T01:13:36+05:30",
+   "last_active": "2026-12-06T01:16:43+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 01:13 IST.",
-   "status_as_of": "2026-12-06T01:13:36+05:30",
+   "status": "Working now. Last activity today 01:16 IST.",
+   "status_as_of": "2026-12-06T01:16:43+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -980,7 +980,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T01:14:00+05:30",
+   "at": "2026-12-06T01:16:47+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
