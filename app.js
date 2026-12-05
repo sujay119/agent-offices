@@ -68,55 +68,60 @@ function drawDesk(L,a,sel,t,idx){
 }
 
 // ---------- Twitter Company: five rooms ----------
-const RW=270,RH=240,RPOS=[[20,60],[340,60],[660,60],[660,350],[340,350]];
-function roomRect(i){return{x:RPOS[i][0],y:RPOS[i][1],w:RW,h:RH}}
+const BX=20,BW=720,BH=170,BY=i=>62+i*204,DX=(k)=>BX+72+k*136;
 function arrow(x1,y1,x2,y2,col){cx.strokeStyle=col;cx.fillStyle=col;cx.lineWidth=3;cx.beginPath();cx.moveTo(x1,y1);cx.lineTo(x2,y2);cx.stroke();const an=Math.atan2(y2-y1,x2-x1);cx.beginPath();cx.moveTo(x2,y2);cx.lineTo(x2-11*Math.cos(an)+6*Math.sin(an),y2-11*Math.sin(an)-6*Math.cos(an));cx.lineTo(x2-11*Math.cos(an)-6*Math.sin(an),y2-11*Math.sin(an)+6*Math.cos(an));cx.fill()}
 function tiny(txt,x,y,col,al){cx.font='10px monospace';cx.fillStyle=col||'#9fb3d9';cx.textAlign=al||'center';cx.fillText(txt,x,y)}
+function deskArt(x,y,a,t,sc){
+  const on=a.state==='active',wait=a.state==='standing_by';
+  cx.save();cx.translate(x,y);cx.scale(sc,sc);
+  rect(-16,30,32,20,'#2a3350');rect(-48,52,96,34,'#7a5230');rect(-48,52,96,5,'#a06a3c');rect(-44,86,6,12,'#4e3320');rect(38,86,6,12,'#4e3320');
+  rect(-18,38,36,26,'#0b1220');rect(-15,41,30,18,on?(Math.floor(t*3)%2?'#1f6feb':'#2f81f7'):wait?'#1c2c4d':'#0d111b');rect(-3,64,6,5,'#0b1220');
+  if(on)for(let k=0;k<3;k++)rect(-12,44+k*5,6+((Math.floor(t*2)+k)%4)*4,2,'#9ecbff');
+  if(a.state!=='off')person(0,2,a.id,on,t,wait);
+  cx.restore();
+}
 function drawRooms(o,t){
-  const ag=agentsOf(o);
+  const rooms=o.rooms||[];
   rect(0,0,W,H,'#0e1420');
-  cx.fillStyle='#e6ebf5';cx.font='bold 13px monospace';cx.textAlign='center';cx.fillText('PIPELINE: Research > Prediction > Copywriting > Review (scored with Psychology) > Sujay yes/no',W/2,30);
-  tiny('Each team is one real agent. The 5 roles in a room run inside that agent, they are not separate agents.',W/2,48,'#7f8ba3');
-  const BL='rgba(122,167,255,.9)';
-  // pipeline arrows
-  arrow(RPOS[0][0]+RW+4,185,RPOS[1][0]-4,185,BL);arrow(RPOS[1][0]+RW+4,185,RPOS[2][0]-4,185,BL);
-  arrow(RPOS[2][0]+70,RPOS[2][1]+RH+3,RPOS[3][1]>0?RPOS[2][0]+70:0,RPOS[3][1]-3,BL);tiny('drafts',RPOS[2][0]+70,RPOS[2][1]+RH+28,BL,'center');
-  arrow(RPOS[3][0]+200,RPOS[3][1]-3,RPOS[2][0]+200,RPOS[2][1]+RH+3,'rgba(251,191,36,.9)');tiny('fixes',RPOS[2][0]+200,RPOS[2][1]+RH+28,'#fbbf24','center');
-  arrow(RPOS[3][0]-4,RPOS[3][1]+90,RPOS[4][0]+RW+4,RPOS[3][1]+90,BL);arrow(RPOS[4][0]+RW+4,RPOS[3][1]+150,RPOS[3][0]-4,RPOS[3][1]+150,'rgba(74,222,128,.9)');
-  tiny('drafts',RPOS[4][0]+RW+25,RPOS[3][1]+82,BL);tiny('scores',RPOS[4][0]+RW+25,RPOS[3][1]+168,'#4ade80');
-  // approved path: Review -> Sujay box (bottom)
-  cx.strokeStyle=BL;cx.lineWidth=3;cx.beginPath();cx.moveTo(RPOS[3][0]+RW/2,RPOS[3][1]+RH+3);cx.lineTo(RPOS[3][0]+RW/2,H-8);cx.lineTo(RPOS[0][0]+RW/2,H-8);cx.lineTo(RPOS[0][0]+RW/2,RPOS[3][1]+RH+3);cx.stroke();
-  cx.fillStyle=BL;cx.beginPath();cx.moveTo(RPOS[0][0]+RW/2,RPOS[3][1]+RH+3);cx.lineTo(RPOS[0][0]+RW/2-6,RPOS[3][1]+RH+14);cx.lineTo(RPOS[0][0]+RW/2+6,RPOS[3][1]+RH+14);cx.fill();
-  tiny('approved drafts',RPOS[4][0]+RW/2,H-12,BL);
-  // Sujay box
-  rect(RPOS[0][0],RPOS[3][1],RW,RH,'#141c2c');cx.strokeStyle='#33415f';cx.lineWidth=2;cx.strokeRect(RPOS[0][0]+1,RPOS[3][1]+1,RW-2,RH-2);
-  cx.fillStyle='#e6ebf5';cx.font='bold 15px monospace';cx.textAlign='center';cx.fillText("SUJAY: YES / NO",RPOS[0][0]+RW/2,RPOS[3][1]+100);
-  tiny('Only drafts that pass Review reach him.',RPOS[0][0]+RW/2,RPOS[3][1]+125);tiny('Relayed by main. Nothing posts',RPOS[0][0]+RW/2,RPOS[3][1]+142);tiny('without his approval.',RPOS[0][0]+RW/2,RPOS[3][1]+157);
-  // rooms
-  ag.forEach((a,i)=>{
-    const r=roomRect(i),on=a.state==='active',wait=a.state==='standing_by',col=on?'#4ade80':wait?'#fbbf24':'#6b7690';
-    for(let yy=0;yy<r.h;yy+=30)for(let xx=0;xx<r.w;xx+=30)rect(r.x+xx,r.y+yy,30,30,((xx+yy)/30)%2?(on?'#1d2a40':'#161d2c'):(on?'#18243a':'#131a28'));
-    cx.strokeStyle=a.key===sel?'#3b6cff':col;cx.lineWidth=a.key===sel?4:3;cx.strokeRect(r.x+1,r.y+1,r.w-2,r.h-2);
-    rect(r.x,r.y,r.w,26,on?'#17382a':wait?'#3a2f10':'#1c2232');
-    cx.fillStyle='#e6ebf5';cx.font='bold 11px monospace';cx.textAlign='left';cx.fillText(a.role.length>32?a.role.slice(0,31)+'.':a.role,r.x+8,r.y+17);
-    // status light
-    cx.fillStyle=col;cx.beginPath();cx.arc(r.x+r.w-14,r.y+13,6,0,7);cx.fill();
-    const dx=r.x+75,dy=r.y+62;
-    const tmp=Object.assign({},a,{roles:null,role:''});drawDesk({x:dx,y:dy},tmp,false,t,i);
-    cx.font='bold 12px monospace';cx.textAlign='center';cx.fillStyle=col;cx.fillText(on?'WORKING':wait?'STANDING BY':'OFF',dx,r.y+r.h-14);
-    // role stations
-    tiny('5 ROLES',r.x+r.w-65,r.y+44,'#7f8ba3');
-    (a.roles||[]).forEach((rl,k)=>{const bx=r.x+r.w-125,by=r.y+52+k*34;
-      rect(bx,by,115,28,on?'#20314d':'#1a2030');cx.strokeStyle=on?'#3b6cff':'#2a3248';cx.lineWidth=1;cx.strokeRect(bx+.5,by+.5,114,27);
-      cx.fillStyle=col;cx.beginPath();cx.arc(bx+10,by+14,4,0,7);cx.fill();
-      cx.fillStyle=on?'#e6ebf5':'#8a96ad';cx.font='11px monospace';cx.textAlign='left';cx.fillText(rl.length>14?rl.slice(0,13)+'.':rl,bx+20,by+18)});
-    if(a.state==='off'){cx.fillStyle='rgba(5,8,14,.45)';cx.fillRect(r.x+2,r.y+27,r.w-4,r.h-29)}
+  cx.fillStyle='#e6ebf5';cx.font='bold 13px monospace';cx.textAlign='center';cx.fillText('PIPELINE: Trend Scout > Prediction > Copywriting > Review (scored with Psychology) > Sujay yes/no',W/2,28);
+  tiny('Every desk is a real Instinct agent. Green = working now, grey = off. Nothing is simulated.',W/2,46,'#7f8ba3');
+  const BL='rgba(122,167,255,.9)',YL='rgba(251,191,36,.9)',GR='rgba(74,222,128,.9)';
+  // arrows between rooms
+  for(let i=0;i<3;i++){const y1=BY(i)+BH+2,y2=BY(i+1)-2;arrow(BX+120,y1,BX+120,y2,BL)}
+  tiny('hands off',BX+160,BY(0)+BH+20,BL,'left');tiny('ranked candidates',BX+160,BY(1)+BH+20,BL,'left');tiny('drafts',BX+160,BY(2)+BH+20,BL,'left');
+  arrow(BX+300,BY(3)-2,BX+300,BY(2)+BH+2,YL);tiny('fixes',BX+310,BY(2)+BH+20,YL,'left');
+  arrow(BX+480,BY(3)+BH+2,BX+480,BY(4)-2,BL);tiny('drafts',BX+490,BY(3)+BH+20,BL,'left');
+  arrow(BX+560,BY(4)-2,BX+560,BY(3)+BH+2,GR);tiny('scores',BX+570,BY(3)+BH+26,GR,'left');
+  // Sujay box next to Review
+  const sx=760,sy=BY(3),sw=180;
+  arrow(BX+BW+2,sy+85,sx-2,sy+85,BL);tiny('approved',BX+BW+20,sy+76,BL);
+  rect(sx,sy,sw,BH,'#141c2c');cx.strokeStyle='#33415f';cx.lineWidth=2;cx.strokeRect(sx+1,sy+1,sw-2,BH-2);
+  cx.fillStyle='#e6ebf5';cx.font='bold 14px monospace';cx.textAlign='center';cx.fillText('SUJAY: YES / NO',sx+sw/2,sy+70);
+  tiny('Only drafts that pass',sx+sw/2,sy+95);tiny('Review reach him.',sx+sw/2,sy+109);tiny('Relayed by main.',sx+sw/2,sy+123);tiny('Nothing posts without',sx+sw/2,sy+137);tiny('his approval.',sx+sw/2,sy+151);
+  rooms.forEach((rm,i)=>{
+    const ag=rm.agents.map(k=>DATA.agents[k]),nOn=ag.filter(a=>a.state==='active').length,y0=BY(i);
+    const col=nOn?'#4ade80':'#6b7690';
+    for(let yy=0;yy<BH;yy+=30)for(let xx=0;xx<BW;xx+=30)rect(BX+xx,y0+yy,30,30,((xx+yy)/30)%2?(nOn?'#1d2a40':'#161d2c'):(nOn?'#18243a':'#131a28'));
+    cx.strokeStyle=col;cx.lineWidth=3;cx.strokeRect(BX+1,y0+1,BW-2,BH-2);
+    rect(BX,y0,BW,24,nOn?'#17382a':'#1c2232');
+    cx.fillStyle='#e6ebf5';cx.font='bold 12px monospace';cx.textAlign='left';cx.fillText(rm.title,BX+10,y0+16);
+    cx.textAlign='right';cx.fillStyle=col;cx.fillText(nOn+' of '+ag.length+' working',BX+BW-10,y0+16);
+    ag.forEach((a,k)=>{
+      const dx=DX(k),on=a.state==='active',wait=a.state==='standing_by',c=on?'#4ade80':wait?'#fbbf24':'#7f8ba3';
+      if(a.key===sel){cx.strokeStyle='#3b6cff';cx.lineWidth=2;cx.strokeRect(dx-64,y0+28,128,BH-32)}
+      deskArt(dx,y0+32,a,t,0.72);
+      if(!on&&!wait){cx.fillStyle='rgba(5,8,14,.5)';cx.fillRect(dx-60,y0+30,120,80)}
+      cx.textAlign='center';cx.fillStyle=on?'#e6ebf5':'#8a96ad';cx.font='bold 11px monospace';cx.fillText(a.role.length>17?a.role.slice(0,16)+'.':a.role,dx,y0+122);
+      cx.fillStyle=c;cx.font='bold 10px monospace';cx.fillText(on?'WORKING':wait?'STANDING BY':'OFF',dx,y0+135);
+      const dn=on?(a.doing||'active'):wait?'waiting':'idle';cx.fillStyle=on?'#9fb3d9':'#6b7690';cx.font='9px monospace';cx.fillText(dn.length>22?dn.slice(0,21)+'.':dn,dx,y0+148);
+      cx.fillStyle='#6b7690';cx.fillText(a.last_active?'as of '+IST(a.last_active):'',dx,y0+160);
+    });
   });
 }
 function frame(){
   const t=Date.now()/1000;cx.clearRect(0,0,W,H);
   const o=office();
-  if(o){const nh=o.id==='twitter'?615:sizeFor(o.agents.length);if(nh!==cv.height){cv.height=nh;H=nh;cx.imageSmoothingEnabled=false}}
+  if(o){const nh=o.id==='twitter'?1075:sizeFor(o.agents.length);if(nh!==cv.height){cv.height=nh;H=nh;cx.imageSmoothingEnabled=false}}
   if(!DATA||!o){cx.fillStyle='#0b0f17';cx.fillRect(0,0,W,H);cx.fillStyle='#8a96ad';cx.font='14px monospace';cx.textAlign='center';cx.fillText(err?'Could not load agent data':'Loading agents...',W/2,H/2);requestAnimationFrame(frame);return}
   if(o.id==='twitter'){drawRooms(o,t);requestAnimationFrame(frame);return}
   room(COLORS[o.id]||'#3b6cff',false,t);
@@ -128,7 +133,7 @@ function frame(){
   requestAnimationFrame(frame);
 }
 cv.addEventListener('click',e=>{const o=office();if(!o)return;const r=cv.getBoundingClientRect(),mx=(e.clientX-r.left)*W/r.width,my=(e.clientY-r.top)*cv.height/r.height;
-  if(o.id==='twitter'){const ag=agentsOf(o);ag.forEach((a,i)=>{const r=roomRect(i);if(mx>=r.x&&mx<=r.x+r.w&&my>=r.y&&my<=r.y+r.h){sel=a.key;render()}});return}
+  if(o.id==='twitter'){(o.rooms||[]).forEach((rm,ri)=>rm.agents.forEach((k,ki)=>{if(Math.abs(mx-DX(ki))<64&&my>=BY(ri)+28&&my<=BY(ri)+BH){sel=k;render()}}));return}
   const ag=agentsOf(o),lay=layout(ag.length);let best=-1,bd=1e9;lay.forEach((L,i)=>{const d=Math.hypot(mx-L.x,my-(L.y+60));if(d<bd){bd=d;best=i}});
   if(bd<90){sel=ag[best].key;render()}});
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
