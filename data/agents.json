@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:20:41+05:30",
+ "generated_at": "2026-12-06T04:51:18+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,9 +131,9 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M93PVX2337B2G3MPCGXJR32K",
     "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
     "agent-01M92P0TJW2YX2MN8K8D284XKE",
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T04:20:41+05:30",
+   "last_active": "2026-12-06T04:51:18+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 04:20 IST.",
-   "status_as_of": "2026-12-06T04:20:41+05:30",
+   "status": "Working now. Last activity today 04:51 IST.",
+   "status_as_of": "2026-12-06T04:51:18+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -762,11 +762,11 @@
    "role": "Sellbird setup",
    "about": "The user wants Sellbird (https://github.com/ethanplusai/sellbird) properly installed and mapped. Do this: (1) clone and study the repo - its architecture, its agents/roles (finder, verifier, writer, s",
    "office": "core",
-   "state": "active",
-   "last_active": "2026-12-06T04:20:00+05:30",
+   "state": "off",
+   "last_active": "2026-12-06T04:25:50+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 04:20 IST.",
-   "status_as_of": "2026-12-06T04:20:00+05:30",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 04:25 IST.",
+   "status_as_of": "2026-12-06T04:25:50+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -962,10 +962,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "standing_by",
-   "last_active": "2026-12-06T04:02:57+05:30",
+   "last_active": "2026-12-06T04:25:58+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 04:02 IST.",
-   "status_as_of": "2026-12-06T04:02:57+05:30",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 04:25 IST.",
+   "status_as_of": "2026-12-06T04:25:58+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T04:20:41+05:30",
+   "at": "2026-12-06T04:51:18+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
