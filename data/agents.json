@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:16:47+05:30",
+ "generated_at": "2026-12-06T01:18:05+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -130,10 +130,10 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
-    "agent-01M93PVX2337B2G3MPCGXJR32K",
+    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M93PVX2337B2G3MPCGXJR32K",
     "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
     "agent-01M92P0TJW2YX2MN8K8D284XKE",
     "agent-01M33M3A8HTPHHSA56925Y89BX",
@@ -417,10 +417,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T01:16:47+05:30",
+   "last_active": "2026-12-06T01:18:05+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 01:16 IST.",
-   "status_as_of": "2026-12-06T01:16:47+05:30",
+   "status": "Working now. Last activity today 01:18 IST.",
+   "status_as_of": "2026-12-06T01:18:05+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -747,10 +747,10 @@
    "role": "Pitch deck builder (v2)",
    "about": "Builds a 7-slide Vadsen AI pitch deck as a PDF in a comic doodle style from Sujay's latest WhatsApp message.",
    "office": "core",
-   "state": "active",
+   "state": "off",
    "last_active": "2026-12-06T01:07:02+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 01:07 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 01:07 IST.",
    "status_as_of": "2026-12-06T01:07:02+05:30",
    "links": []
   },
@@ -762,10 +762,10 @@
    "about": "The user wants Sellbird (https://github.com/ethanplusai/sellbird) properly installed and mapped. Do this: (1) clone and study the repo - its architecture, its agents/roles (finder, verifier, writer, s",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T01:16:34+05:30",
+   "last_active": "2026-12-06T01:18:04+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 01:16 IST.",
-   "status_as_of": "2026-12-06T01:16:34+05:30",
+   "status": "Working now. Last activity today 01:18 IST.",
+   "status_as_of": "2026-12-06T01:18:04+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -946,10 +946,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-06T01:16:43+05:30",
+   "last_active": "2026-12-06T01:18:00+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 01:16 IST.",
-   "status_as_of": "2026-12-06T01:16:43+05:30",
+   "status": "Working now. Last activity today 01:18 IST.",
+   "status_as_of": "2026-12-06T01:18:00+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -980,7 +980,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T01:16:47+05:30",
+   "at": "2026-12-06T01:18:05+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
