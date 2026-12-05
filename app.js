@@ -3,7 +3,7 @@
 const SKIN=['#f1c9a5','#d9a06f','#b9794a','#8a5a3a','#f5d5b8'];
 const HAIR=['#2b1d14','#5a3a22','#c9a24a','#1b1b1b','#7a2e1f','#8f8f99'];
 const SHIRT=['#3b6cff','#e5484d','#30a46c','#f5a524','#8e4ec6','#12a594'];
-const COLORS={hiring:'#3b6cff',marketing:'#e93d82',video:'#f5a524',core:'#12a594'};
+const COLORS={hiring:'#3b6cff',marketing:'#e93d82',video:'#f5a524',core:'#12a594',study:'#8e4ec6',errands:'#30a46c'};
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 let DATA=null,HIRING=null,err=null,lastPoll=null,cur='hiring',sel=null;
 async function poll(){
@@ -21,7 +21,7 @@ function asOf(iso){if(!iso)return '';const d=new Date(iso),n=new Date(),f=x=>x.t
 const office=()=>DATA&&DATA.offices.find(o=>o.id===cur);
 const agentsOf=o=>o?o.agents.map(k=>DATA.agents[k]):[];
 const cv=document.getElementById('office'),cx=cv.getContext('2d');cx.imageSmoothingEnabled=false;
-const W=960,H=560;
+const W=960;let H=560;
 function rect(x,y,w,h,c){cx.fillStyle=c;cx.fillRect(Math.round(x),Math.round(y),w,h)}
 function person(x,y,seed,typing,t,sleeping){
   const sk=SKIN[hash('s'+seed)%5],hr=HAIR[hash('h'+seed)%6],sh=SHIRT[hash('c'+seed)%6];
@@ -41,14 +41,16 @@ function room(color,dim,t){
   rect(430,14,100,6,color);
   const hh=IST(new Date().toISOString());
   rect(880,20,52,52,'#e6ebf5');rect(883,23,46,46,'#0e1420');cx.fillStyle='#e6ebf5';cx.font='bold 12px monospace';cx.textAlign='center';cx.fillText(hh,906,52);
-  [[24,130],[920,130],[24,500],[920,500]].forEach(([px,py])=>{rect(px-8,py+14,16,14,'#7a4b2a');rect(px-10,py-6,20,20,'#2f8f4f');rect(px-5,py-14,10,10,'#3cb371')});
+  [[24,130],[920,130],[24,H-60],[920,H-60]].forEach(([px,py])=>{rect(px-8,py+14,16,14,'#7a4b2a');rect(px-10,py-6,20,20,'#2f8f4f');rect(px-5,py-14,10,10,'#3cb371')});
 }
+function colsFor(n){return n<=3?n:n<=8?4:6}
 function layout(n){
-  const res=[];const cols=Math.min(n,3),rows=Math.ceil(n/cols);
-  for(let i=0;i<n;i++){const c=i%cols,r=Math.floor(i/cols);const inRow=r<rows-1?cols:n-cols*(rows-1);const cw=(W-120)/Math.max(inRow,1);
-    res.push({x:60+cw*(c+0.5)+(inRow<cols?0:0),y:rows===1?210:150+r*200})}
+  const res=[],cols=Math.max(1,colsFor(n)),rows=Math.ceil(n/cols);
+  const cw=(W-80)/cols;
+  for(let i=0;i<n;i++){const c=i%cols,r=Math.floor(i/cols);res.push({x:40+cw*(c+0.5),y:rows===1?210:150+r*190})}
   return res;
 }
+function sizeFor(n){const rows=Math.ceil(n/Math.max(1,colsFor(n)));return Math.max(560,rows<=1?560:150+rows*190+10)}
 function drawDesk(L,a,sel,t,idx){
   const {x,y}=L,on=a.state==='active',wait=a.state==='standing_by';
   rect(x-16,y+30,32,20,'#2a3350');
@@ -58,24 +60,25 @@ function drawDesk(L,a,sel,t,idx){
   if(on)for(let k=0;k<3;k++)rect(x-12,y+44+k*5,6+((Math.floor(t*2)+k)%4)*4,2,'#9ecbff');
   if(a.state!=='off')person(x,y+2,a.id,on,t,wait);
   if(wait){cx.fillStyle='#fbbf24';cx.font='bold 12px monospace';cx.textAlign='left';const z=Math.floor(t)%3;cx.fillText('z'.repeat(z+1),x+16,y-6-z*4)}
-  cx.textAlign='center';cx.fillStyle=sel?'#fff':'#c8d2e6';cx.font='bold 12px monospace';
-  const nm=a.role.length>22?a.role.slice(0,21)+'.':a.role;cx.fillText(nm,x,y+112);
+  cx.textAlign='center';cx.fillStyle=sel?'#fff':'#c8d2e6';cx.font='bold 11px monospace';
+  const nm=a.role.length>19?a.role.slice(0,18)+'.':a.role;cx.fillText(nm,x,y+112);
   cx.fillStyle=on?'#4ade80':wait?'#fbbf24':'#7f8ba3';cx.font='10px monospace';cx.fillText(on?'WORKING':wait?'STANDING BY':'OFF',x,y+124);
   if(sel){cx.strokeStyle='#3b6cff';cx.lineWidth=2;cx.strokeRect(x-52,y-14,104,142)}
 }
 function frame(){
   const t=Date.now()/1000;cx.clearRect(0,0,W,H);
   const o=office();
+  if(o){const nh=sizeFor(o.agents.length);if(nh!==cv.height){cv.height=nh;H=nh;cx.imageSmoothingEnabled=false}}
   if(!DATA||!o){cx.fillStyle='#0b0f17';cx.fillRect(0,0,W,H);cx.fillStyle='#8a96ad';cx.font='14px monospace';cx.textAlign='center';cx.fillText(err?'Could not load agent data':'Loading agents...',W/2,H/2);requestAnimationFrame(frame);return}
   room(COLORS[o.id]||'#3b6cff',false,t);
   const ag=agentsOf(o),lay=layout(ag.length);
   // real links between agents in this office
   ag.forEach((a,i)=>(a.links||[]).forEach(l=>{const j=ag.findIndex(b=>b.key===l.to);if(j>=0){cx.strokeStyle='rgba(122,167,255,.35)';cx.setLineDash([6,6]);cx.lineWidth=2;cx.beginPath();cx.moveTo(lay[i].x,lay[i].y+60);cx.lineTo(lay[j].x,lay[j].y+60);cx.stroke();cx.setLineDash([])}}));
   ag.forEach((a,i)=>drawDesk(lay[i],a,a.key===sel,t,i));
-  if(!ag.length){cx.fillStyle='rgba(5,8,14,.72)';cx.fillRect(0,100,W,H-100);cx.fillStyle='#e6ebf5';cx.font='bold 20px monospace';cx.textAlign='center';cx.fillText('OFFICE OFF',W/2,290);cx.fillStyle='#8a96ad';cx.font='13px monospace';cx.fillText('No agent exists for this office right now.',W/2,318)}
+  if(!ag.length){cx.fillStyle='rgba(5,8,14,.72)';cx.fillRect(0,100,W,H-100);cx.fillStyle='#e6ebf5';cx.font='bold 20px monospace';cx.textAlign='center';cx.fillText('OFFICE EMPTY',W/2,290);cx.fillStyle='#8a96ad';cx.font='13px monospace';cx.fillText('No agent has ever worked in this office.',W/2,318)}
   requestAnimationFrame(frame);
 }
-cv.addEventListener('click',e=>{const o=office();if(!o)return;const r=cv.getBoundingClientRect(),mx=(e.clientX-r.left)*W/r.width,my=(e.clientY-r.top)*H/r.height;
+cv.addEventListener('click',e=>{const o=office();if(!o)return;const r=cv.getBoundingClientRect(),mx=(e.clientX-r.left)*W/r.width,my=(e.clientY-r.top)*cv.height/r.height;
   const ag=agentsOf(o),lay=layout(ag.length);let best=-1,bd=1e9;lay.forEach((L,i)=>{const d=Math.hypot(mx-L.x,my-(L.y+60));if(d<bd){bd=d;best=i}});
   if(bd<90){sel=ag[best].key;render()}});
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
@@ -92,7 +95,7 @@ function render(){
   document.getElementById('stats').innerHTML=`<div class="stat"><b>${ag.length}</b><span>real agents</span></div><div class="stat"><b>${cnt('active')}</b><span>working now</span></div><div class="stat"><b>${cnt('standing_by')}</b><span>standing by</span></div><div class="stat"><b>${cnt('off')}</b><span>off</span></div>`;
   document.getElementById('roster').innerHTML=ag.length?ag.map(a=>`<div class="card ${a.key===sel?'sel':''} ${a.state==='off'?'offc':''}" data-k="${a.key}"><div class="n"><b><span class="dot ${a.state==='active'?'on':a.state==='standing_by'?'wait':'off'}"></span>${esc(a.role)}</b><span class="tag real">${SL[a.state]}</span></div><div class="r">${esc(a.name)}</div><div class="t">${esc(a.status)}</div><div class="asof">${esc(asOf(a.status_as_of))}</div></div>`).join(''):`<div class="empty">This office is off. No agent exists for it right now, and nothing is simulated to fill it.</div>`;
   const a=ag.find(x=>x.key===sel);
-  document.getElementById('agentpanel').innerHTML=a?`<h3>${esc(a.role)}</h3><div class="r" style="color:#7f8ba3;font-size:12px">${esc(a.name)}</div><p>${esc(a.about)}</p><div><b>${SL[a.state]}.</b> ${esc(a.status)} <small style="color:#7f8ba3">${esc(asOf(a.status_as_of))}</small></div>`+
+  document.getElementById('agentpanel').innerHTML=a?`<h3>${esc(a.role)}</h3><div class="r" style="color:#7f8ba3;font-size:12px">${esc(a.name)}</div><p>${esc(a.about)}</p><div>${esc(a.status)} <small style="color:#7f8ba3">${esc(asOf(a.status_as_of))}</small></div>`+
     (a.last_active?`<div style="margin-top:6px;color:#aab6cc;font-size:12px">Last activity: ${esc(IST(a.last_active,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}))} IST</div>`:'')+
     (a.next_wake?`<div style="color:#aab6cc;font-size:12px">Next scheduled run: ${esc(IST(a.next_wake,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}))} IST</div>`:'')+
     ((a.links||[]).length?`<div class="links">Connected to: ${a.links.map(l=>{const t=DATA.agents[l.to];return `<span>${esc(t?t.role:l.to==='ledger'?'hiring ledger':l.to)}: ${esc(l.label)}</span>`}).join('')}</div>`:''):`<h3>No agents here</h3><p>This office is off.</p>`;
