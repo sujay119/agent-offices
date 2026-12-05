@@ -99,7 +99,7 @@ function drawRooms(o,t){
   cx.fillStyle='#e6ebf5';cx.font='bold 14px monospace';cx.textAlign='center';cx.fillText('SUJAY: YES / NO',sx+sw/2,sy+70);
   tiny('Only drafts that pass',sx+sw/2,sy+95);tiny('Review reach him.',sx+sw/2,sy+109);tiny('Relayed by main.',sx+sw/2,sy+123);tiny('Nothing posts without',sx+sw/2,sy+137);tiny('his approval.',sx+sw/2,sy+151);
   rooms.forEach((rm,i)=>{
-    const ag=rm.agents.map(k=>DATA.agents[k]),nOn=ag.filter(a=>a.state==='active').length,y0=BY(i);
+    const ag=rm.agents.map(k=>DATA.agents[k]),nOn=ag.filter(a=>a.state==='active').length,nLive=ag.filter(a=>a.state!=='merged').length,y0=BY(i);
     const col=nOn?'#4ade80':'#6b7690';
     for(let yy=0;yy<BH;yy+=30)for(let xx=0;xx<BW;xx+=30)rect(BX+xx,y0+yy,30,30,((xx+yy)/30)%2?(nOn?'#1d2a40':'#161d2c'):(nOn?'#18243a':'#131a28'));
     cx.strokeStyle=col;cx.lineWidth=3;cx.strokeRect(BX+1,y0+1,BW-2,BH-2);
