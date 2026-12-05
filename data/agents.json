@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:03:21+05:30",
+ "generated_at": "2026-12-05T17:11:21+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -47,6 +47,16 @@
     "agent-01M61QPQTEA9A6VZQ4R31AFNS0",
     "agent-01M5QM4K479BYZFWGJC0YSS26C",
     "agent-01M5NESEAVG196YR1YWAQNXPKA"
+   ]
+  },
+  {
+   "id": "twitter",
+   "title": "Twitter Company",
+   "desc": "Viral content team for Sujay's Twitter account: trend research, viral prediction and guerrilla writing.",
+   "agents": [
+    "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
+    "agent-01M9303ZM0VP7Z147S6G1FCQSP",
+    "agent-01M930412KNAVEKCBKEDWZ1ABY"
    ]
   },
   {
@@ -594,10 +604,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-05T15:03:21+05:30",
+   "last_active": "2026-12-05T17:11:21+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 15:03 IST.",
-   "status_as_of": "2026-12-05T15:03:21+05:30",
+   "status": "Working now. Last activity today 17:11 IST.",
+   "status_as_of": "2026-12-05T17:11:21+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -609,6 +619,62 @@
     }
    ]
   },
+  "agent-01M92ZVH9J9FM7K12ACDE5HCR1": {
+   "id": "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
+   "key": "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
+   "name": "Twitter viral content company",
+   "role": "Trend Scout",
+   "about": "Runs the Twitter content company: researches what is actually going viral on X (launchvideo.com and other creators), sets up the team and drafts 2 posts a day for Sujay. Nothing posts without his approval.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:11:21+05:30",
+   "next_wake": "2026-12-06T09:30:00+05:30",
+   "status": "Working now. Last activity today 17:11 IST.",
+   "status_as_of": "2026-12-05T17:11:21+05:30",
+   "links": [
+    {
+     "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
+     "label": "shares trend research"
+    },
+    {
+     "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
+     "label": "shares trend research"
+    }
+   ]
+  },
+  "agent-01M9303ZM0VP7Z147S6G1FCQSP": {
+   "id": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
+   "key": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
+   "name": "Viral prediction analyst",
+   "role": "Viral prediction analyst",
+   "about": "Studies what the X algorithm amplifies and predicts which topics in Sujay's niche (startups and open-source AI) will go viral in the next 24 to 48 hours. Reports daily.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:11:19+05:30",
+   "next_wake": "2026-12-06T09:45:00+05:30",
+   "status": "Working now. Last activity today 17:11 IST.",
+   "status_as_of": "2026-12-05T17:11:19+05:30",
+   "links": [
+    {
+     "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
+     "label": "shares predictions"
+    }
+   ]
+  },
+  "agent-01M930412KNAVEKCBKEDWZ1ABY": {
+   "id": "agent-01M930412KNAVEKCBKEDWZ1ABY",
+   "key": "agent-01M930412KNAVEKCBKEDWZ1ABY",
+   "name": "Guerrilla content writer",
+   "role": "Guerrilla content writer",
+   "about": "Studies real guerrilla marketing on X by startup founders and open-source AI builders, then drafts 2 posts a day from the scout's and predictor's research. Nothing posts without approval.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:11:19+05:30",
+   "next_wake": "2026-12-06T11:30:00+05:30",
+   "status": "Working now. Last activity today 17:11 IST.",
+   "status_as_of": "2026-12-05T17:11:19+05:30",
+   "links": []
+  },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
    "id": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
    "key": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -616,11 +682,11 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "standing_by",
-   "last_active": "2026-12-05T14:43:10+05:30",
+   "state": "active",
+   "last_active": "2026-12-05T17:11:12+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 14:43 IST.",
-   "status_as_of": "2026-12-05T14:43:10+05:30",
+   "status": "Working now. Last activity today 17:11 IST.",
+   "status_as_of": "2026-12-05T17:11:12+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -641,13 +707,17 @@
     {
      "to": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
      "label": "coordinates"
+    },
+    {
+     "to": "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
+     "label": "delegates the Twitter company"
     }
    ]
   }
  },
  "feed": [
   {
-   "at": "2026-12-05T15:03:21+05:30",
+   "at": "2026-12-05T17:11:21+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
