@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:18:05+05:30",
+ "generated_at": "2026-12-06T01:19:00+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -417,10 +417,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T01:18:05+05:30",
+   "last_active": "2026-12-06T01:19:00+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 01:18 IST.",
-   "status_as_of": "2026-12-06T01:18:05+05:30",
+   "status": "Working now. Last activity today 01:19 IST.",
+   "status_as_of": "2026-12-06T01:19:00+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -762,10 +762,10 @@
    "about": "The user wants Sellbird (https://github.com/ethanplusai/sellbird) properly installed and mapped. Do this: (1) clone and study the repo - its architecture, its agents/roles (finder, verifier, writer, s",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T01:18:04+05:30",
+   "last_active": "2026-12-06T01:18:58+05:30",
    "next_wake": null,
    "status": "Working now. Last activity today 01:18 IST.",
-   "status_as_of": "2026-12-06T01:18:04+05:30",
+   "status_as_of": "2026-12-06T01:18:58+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -928,15 +928,15 @@
    "key": "sellbird-linkedin",
    "name": "Sellbird LinkedIn agent",
    "role": "LinkedIn agent",
-   "about": "Exists in Sellbird but is kept disabled: automating LinkedIn breaks LinkedIn's terms of service.",
+   "about": "Enrichment only: finds names and emails. No automated DMs or connection requests, which LinkedIn bans.",
    "office": "sellbird",
-   "state": "disabled",
+   "state": "awaiting",
    "last_active": null,
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Disabled on purpose. Automating LinkedIn violates its terms of service.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Enrichment only (finds names and emails). No auto DMs or connection requests - banned by LinkedIn.",
+   "status_as_of": "2026-12-06T01:18:00+05:30"
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
    "id": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -946,10 +946,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-06T01:18:00+05:30",
+   "last_active": "2026-12-06T01:18:34+05:30",
    "next_wake": null,
    "status": "Working now. Last activity today 01:18 IST.",
-   "status_as_of": "2026-12-06T01:18:00+05:30",
+   "status_as_of": "2026-12-06T01:18:34+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -980,7 +980,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T01:18:05+05:30",
+   "at": "2026-12-06T01:19:00+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
