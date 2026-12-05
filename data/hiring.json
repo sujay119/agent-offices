@@ -1,0 +1,1551 @@
+{
+"generated": "2026-12-05",
+"note": "Real contacts from the daily hiring-contacts pipeline. Emails masked. Each was verified on a public source page the day it was added.",
+"days": {
+"2026-11-24": 41,
+"2026-11-25": 7,
+"2026-11-26": 6,
+"2026-11-27": 7,
+"2026-11-28": 9,
+"2026-11-29": 8,
+"2026-11-30": 14,
+"2026-12-01": 14,
+"2026-12-02": 10,
+"2026-12-03": 4,
+"2026-12-04": 17,
+"2026-12-05": 16
+},
+"total": 153,
+"contacts": [
+{
+"date": "2026-11-24",
+"name": "Ines Prates",
+"company": "HyLight",
+"role": "",
+"email": "i***@hylight.aero",
+"loc": "Paris, France",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Debdatta Singha",
+"company": "Orangewood Labs",
+"role": "",
+"email": "d***@orangewood.co",
+"loc": "Noida, India",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Adi Singh",
+"company": "Reason Machines",
+"role": "",
+"email": "a***@ara.so",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Rupesh Jeyaram",
+"company": "Revise Robotics",
+"role": "",
+"email": "r***@reviserobotics.com",
+"loc": "New York City, NY",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Edward Aryee",
+"company": "Laminar",
+"role": "",
+"email": "e***@laminar.com",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Sean Bolton",
+"company": "End Close",
+"role": "",
+"email": "s***@endclose.com",
+"loc": "Not stated on YC page",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Elton Shon",
+"company": "One Robot",
+"role": "",
+"email": "e***@onerobot.io",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Hemanth Sarabu",
+"company": "One Robot",
+"role": "",
+"email": "h***@onerobot.io",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Sven Myhre",
+"company": "Reason Machines",
+"role": "",
+"email": "s***@ara.so",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Kevin Gu",
+"company": "Thirdlayer",
+"role": "",
+"email": "k***@thirdlayer.inc",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Regina Lin",
+"company": "Thirdlayer",
+"role": "",
+"email": "r***@thirdlayer.inc",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Adnan Abbas",
+"company": "Unsiloed AI",
+"role": "",
+"email": "a***@unsiloed.ai",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Aman Mishra",
+"company": "Unsiloed AI",
+"role": "",
+"email": "a***@unsiloed.ai",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Antonio Monreal",
+"company": "Revise Robotics",
+"role": "",
+"email": "a***@reviserobotics.com",
+"loc": "New York City, NY",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Avi Peltz",
+"company": "Paradev",
+"role": "",
+"email": "a***@superset.sh",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Kiet Ho",
+"company": "Paradev",
+"role": "",
+"email": "k***@superset.sh",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Satya Patel",
+"company": "Paradev",
+"role": "",
+"email": "s***@superset.sh",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Dan Keene",
+"company": "Aseon Labs",
+"role": "",
+"email": "d***@aseon.com",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "George Kalligeros",
+"company": "Aseon Labs",
+"role": "",
+"email": "g***@aseonlabs.com",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Ray Wang",
+"company": "Flick",
+"role": "",
+"email": "r***@flick.art",
+"loc": "Santa Barbara, CA",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Zoey Zhang",
+"company": "Flick",
+"role": "",
+"email": "z***@flick.art",
+"loc": "Santa Barbara, CA",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Ruben Fiszel",
+"company": "Windmill",
+"role": "",
+"email": "r***@windmill.dev",
+"loc": "Paris, France",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Ben Kim",
+"company": "Nitrode",
+"role": "",
+"email": "b***@nitrode.com",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Sejoon Chang",
+"company": "Nitrode",
+"role": "",
+"email": "s***@nitrode.com",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Ali Khalatpour",
+"company": "Piris Labs",
+"role": "",
+"email": "a***@pirislabs.io",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Keyvan Moghadam",
+"company": "Piris Labs",
+"role": "",
+"email": "k***@pirislabs.io",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Raj Kadiyala",
+"company": "Laminar",
+"role": "",
+"email": "r***@sre.ai",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Carlos Georgescu",
+"company": "AfterQuery",
+"role": "",
+"email": "c***@afterquery.com",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Spencer Mateega",
+"company": "AfterQuery",
+"role": "",
+"email": "s***@afterquery.com",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Martin Bocken",
+"company": "HyLight",
+"role": "",
+"email": "m***@hylight.aero",
+"loc": "Paris, France",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Thomas Laporte",
+"company": "HyLight",
+"role": "",
+"email": "t***@hylight.aero",
+"loc": "Paris, France",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Chris Smith",
+"company": "COUNT",
+"role": "",
+"email": "c***@getcount.com",
+"loc": "Seattle / Wellington / remote",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Julia Zheng",
+"company": "Dyneti",
+"role": "",
+"email": "j***@dyneti.com",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Almo Sutedjo",
+"company": "Comena",
+"role": "",
+"email": "a***@comena.ai",
+"loc": "Germany",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Shreyans Jain",
+"company": "Manicule",
+"role": "",
+"email": "s***@manicule.dev",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Akash Bansal",
+"company": "Orangewood Labs",
+"role": "",
+"email": "a***@orangewood.co",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Jiehua Wu",
+"company": "Comena",
+"role": "",
+"email": "j***@comena.ai",
+"loc": "Germany",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Naman Bansal",
+"company": "Manicule",
+"role": "",
+"email": "n***@manicule.dev",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Aditya Bhatia",
+"company": "Orangewood Labs",
+"role": "",
+"email": "a***@orangewood.co",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Badis Zormati",
+"company": "Asendia AI",
+"role": "",
+"email": "b***@asendia.ai",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-24",
+"name": "Rihab Lajmi",
+"company": "Asendia AI",
+"role": "",
+"email": "r***@asendia.ai",
+"loc": "San Francisco",
+"source": "",
+"category": "core"
+},
+{
+"date": "2026-11-25",
+"name": "Ayush Garg",
+"company": "AnswerThis",
+"role": "Co-founder",
+"email": "a***@answerthis.io",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/answerthis",
+"category": "core"
+},
+{
+"date": "2026-11-25",
+"name": "Ryan Mccarroll",
+"company": "AnswerThis",
+"role": "Co-founder",
+"email": "r***@answerthis.io",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/answerthis",
+"category": "core"
+},
+{
+"date": "2026-11-25",
+"name": "Michael Baron",
+"company": "Aurorin CAD",
+"role": "Founder",
+"email": "m***@aurorincad.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/aurorin-cad",
+"category": "core"
+},
+{
+"date": "2026-11-25",
+"name": "Kai Cui",
+"company": "Allus AI",
+"role": "Co-founder",
+"email": "k***@allus.ai",
+"loc": "Cupertino, CA / Atlanta, GA, US",
+"source": "https://www.ycombinator.com/companies/allus-ai",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-25",
+"name": "Jun Kim",
+"company": "Aside",
+"role": "Co-founder",
+"email": "j***@asidehq.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/aside",
+"category": "exploratory"
+},
+{
+"date": "2026-11-25",
+"name": "Chanhee Lee",
+"company": "Aside",
+"role": "Co-founder",
+"email": "c***@asidehq.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/aside",
+"category": "exploratory"
+},
+{
+"date": "2026-11-25",
+"name": "Naveed Janmohamed",
+"company": "Anara (formerly Unriddle)",
+"role": "Founder",
+"email": "n***@unriddle.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/anara",
+"category": "exploratory"
+},
+{
+"date": "2026-11-26",
+"name": "Arjun Saluja",
+"company": "Booko",
+"role": "Co-founder",
+"email": "a***@bookoapp.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/booko",
+"category": "core"
+},
+{
+"date": "2026-11-26",
+"name": "Will Hall",
+"company": "Booko",
+"role": "Co-founder",
+"email": "w***@bookoapp.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/booko",
+"category": "core"
+},
+{
+"date": "2026-11-26",
+"name": "Kevin Calcado",
+"company": "Claim Health",
+"role": "Co-founder",
+"email": "k***@claimhealth.ai",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/claim-health",
+"category": "core"
+},
+{
+"date": "2026-11-26",
+"name": "Akkshay Khoslaa",
+"company": "Asha Health",
+"role": "Co-founder",
+"email": "a***@asha.health",
+"loc": "New York City, US (hiring in India)",
+"source": "https://www.ycombinator.com/companies/asha-health",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-26",
+"name": "Gokul Kumarresen",
+"company": "Asha Health",
+"role": "Co-founder",
+"email": "g***@asha.health",
+"loc": "New York City, US (hiring in India)",
+"source": "https://www.ycombinator.com/companies/asha-health",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-26",
+"name": "Ismail Jeilani",
+"company": "Brickwise",
+"role": "Founder",
+"email": "i***@brickwiseai.com",
+"loc": "London, UK",
+"source": "https://www.ycombinator.com/companies/brickwise",
+"category": "exploratory"
+},
+{
+"date": "2026-11-27",
+"name": "Brooke Hopkins",
+"company": "Coval",
+"role": "Co-founder",
+"email": "b***@coval.dev",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/coval",
+"category": "core"
+},
+{
+"date": "2026-11-27",
+"name": "Sebastian Völkl",
+"company": "Dalus",
+"role": "Co-founder",
+"email": "s***@dalus.io",
+"loc": "San Francisco, US / Munich, DE",
+"source": "https://www.ycombinator.com/companies/dalus",
+"category": "core"
+},
+{
+"date": "2026-11-27",
+"name": "Alexander Seutin",
+"company": "Drillbit",
+"role": "Co-founder",
+"email": "a***@drillbit.com",
+"loc": "Austin, TX, US",
+"source": "https://www.ycombinator.com/companies/drillbit",
+"category": "core"
+},
+{
+"date": "2026-11-27",
+"name": "Daniel Gibbon",
+"company": "Edexia",
+"role": "Co-founder",
+"email": "d***@edexia.com.au",
+"loc": "Brisbane, Australia",
+"source": "https://www.ycombinator.com/companies/edexia",
+"category": "core"
+},
+{
+"date": "2026-11-27",
+"name": "Charu Sharma",
+"company": "Fenrock AI",
+"role": "Co-founder",
+"email": "c***@fenrock.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/fenrock-ai",
+"category": "core"
+},
+{
+"date": "2026-11-27",
+"name": "Mark Ricciardi",
+"company": "Finosu",
+"role": "Co-founder",
+"email": "m***@finosu.com",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/finosu",
+"category": "core"
+},
+{
+"date": "2026-11-27",
+"name": "Adria Ferrier",
+"company": "Elayne",
+"role": "Co-founder",
+"email": "a***@meetelayne.com",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/elayne",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-28",
+"name": "Akhil Gupta",
+"company": "Fresco",
+"role": "Co-founder",
+"email": "a***@fresco-ai.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/fresco",
+"category": "core"
+},
+{
+"date": "2026-11-28",
+"name": "Arvind Veluvali",
+"company": "Fresco",
+"role": "Co-founder",
+"email": "a***@fresco-ai.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/fresco",
+"category": "core"
+},
+{
+"date": "2026-11-28",
+"name": "Jakob Knudsen",
+"company": "Foundation Industries",
+"role": "Founder",
+"email": "j***@foundation-industries.com",
+"loc": "Belmont, CA, US",
+"source": "https://www.ycombinator.com/companies/foundation-industries",
+"category": "core"
+},
+{
+"date": "2026-11-28",
+"name": "Jiehua Wu",
+"company": "Comena",
+"role": "CEO & co-founder",
+"email": "j***@comena.ai",
+"loc": "Munich, Germany",
+"source": "https://www.ycombinator.com/companies/comena",
+"category": "core"
+},
+{
+"date": "2026-11-28",
+"name": "Loki Cheema",
+"company": "Hemut",
+"role": "Founder",
+"email": "c***@hemut.com",
+"loc": "Fresno, US (hiring in Pune, India)",
+"source": "https://www.ycombinator.com/companies/hemut",
+"category": "core"
+},
+{
+"date": "2026-11-28",
+"name": "Christopher Grittner",
+"company": "Hey Telo",
+"role": "Co-founder",
+"email": "c***@heytelo.com",
+"loc": "Munich, Germany",
+"source": "https://www.ycombinator.com/companies/hey-telo",
+"category": "core"
+},
+{
+"date": "2026-11-28",
+"name": "Jerry Wu",
+"company": "Halluminate",
+"role": "Co-founder",
+"email": "j***@halluminate.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/halluminate",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-28",
+"name": "Wyatt Marshall",
+"company": "Halluminate",
+"role": "Co-founder",
+"email": "w***@halluminate.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/halluminate",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-28",
+"name": "Sumanyu Sharma",
+"company": "Hamming AI",
+"role": "Co-founder",
+"email": "s***@hamming.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/hamming-ai",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-29",
+"name": "Axel Peytavin",
+"company": "Innate",
+"role": "Co-founder",
+"email": "a***@innate.bot",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/innate",
+"category": "core"
+},
+{
+"date": "2026-11-29",
+"name": "Rishi Choudhary",
+"company": "Kastle",
+"role": "Co-founder",
+"email": "r***@kastle.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/kastle",
+"category": "core"
+},
+{
+"date": "2026-11-29",
+"name": "Xiangkai Zeng",
+"company": "Klavis AI",
+"role": "Co-founder",
+"email": "x***@klavis.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/klavis-ai",
+"category": "core"
+},
+{
+"date": "2026-11-29",
+"name": "Matthew Chen",
+"company": "Laurence",
+"role": "Co-founder",
+"email": "m***@trylaurence.com",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/laurence",
+"category": "core"
+},
+{
+"date": "2026-11-29",
+"name": "Bishesh Khadka",
+"company": "Imprezia",
+"role": "Founder",
+"email": "b***@imprezia.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/imprezia",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-29",
+"name": "Sky Yang",
+"company": "Imagine AI",
+"role": "Co-founder",
+"email": "s***@imagineai.me",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/imagine-ai",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-29",
+"name": "Chalmers Brown",
+"company": "Jarmin",
+"role": "Founder",
+"email": "c***@jarmin.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/jarmin",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-29",
+"name": "Ludovic Granger",
+"company": "Leadbay",
+"role": "CEO & co-founder",
+"email": "l***@leadbay.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/leadbay",
+"category": "exploratory"
+},
+{
+"date": "2026-11-30",
+"name": "Alberto Hojel",
+"company": "Lucid",
+"role": "Co-founder",
+"email": "a***@lucidsim.co",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/lucid",
+"category": "core"
+},
+{
+"date": "2026-11-30",
+"name": "Eva Herget",
+"company": "Misprint",
+"role": "Co-founder & CEO",
+"email": "e***@misprint.com",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/misprint",
+"category": "core"
+},
+{
+"date": "2026-11-30",
+"name": "Jonathan Jenkins",
+"company": "Misprint",
+"role": "Co-founder & CTO",
+"email": "j***@misprint.com",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/misprint",
+"category": "core"
+},
+{
+"date": "2026-11-30",
+"name": "Paul Li",
+"company": "MSPilot",
+"role": "Founder",
+"email": "p***@theopenbuilder.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/mspilot",
+"category": "core"
+},
+{
+"date": "2026-11-30",
+"name": "Priya Khandelwal",
+"company": "Nixo",
+"role": "Founder",
+"email": "p***@withnixo.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/nixo",
+"category": "core"
+},
+{
+"date": "2026-11-30",
+"name": "Arlan Rakhmetzhanov",
+"company": "Nozomio",
+"role": "Founder",
+"email": "a***@nozomio.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/nozomio",
+"category": "core"
+},
+{
+"date": "2026-11-30",
+"name": "Alexander Dungate",
+"company": "OnDeck AI",
+"role": "Founder",
+"email": "a***@ondeck-ai.com",
+"loc": "Denver, US",
+"source": "https://www.ycombinator.com/companies/ondeck-ai",
+"category": "core"
+},
+{
+"date": "2026-11-30",
+"name": "Daniel Farrell",
+"company": "Onlook",
+"role": "Founder",
+"email": "d***@onlook.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/onlook",
+"category": "core"
+},
+{
+"date": "2026-11-30",
+"name": "Jacob Wright",
+"company": "MadeThis",
+"role": "Founder",
+"email": "j***@madethis.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/madethis",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-30",
+"name": "Georges Casassovici",
+"company": "Novoflow",
+"role": "Co-founder",
+"email": "g***@novoflow.io",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/novoflow",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-30",
+"name": "Mathieu Rihet",
+"company": "Novoflow",
+"role": "Co-founder",
+"email": "m***@novoflow.io",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/novoflow",
+"category": "junior-fit"
+},
+{
+"date": "2026-11-30",
+"name": "Om Agarwal",
+"company": "Minerva",
+"role": "Founder",
+"email": "o***@tryminerva.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/minerva",
+"category": "exploratory"
+},
+{
+"date": "2026-11-30",
+"name": "Moses Im",
+"company": "Fairway Health (Mosaic)",
+"role": "Founder",
+"email": "m***@fairwayhealth.co",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/mosaic",
+"category": "exploratory"
+},
+{
+"date": "2026-11-30",
+"name": "Claire Gouze",
+"company": "nao Labs",
+"role": "Co-founder",
+"email": "c***@getnao.io",
+"loc": "Paris, France",
+"source": "https://www.ycombinator.com/companies/nao-labs",
+"category": "exploratory"
+},
+{
+"date": "2026-12-01",
+"name": "Kasey Zhang",
+"company": "Osmosis",
+"role": "Co-founder",
+"email": "k***@gulp.ai",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/osmosis",
+"category": "core"
+},
+{
+"date": "2026-12-01",
+"name": "Santosh Vallabhaneni",
+"company": "Rovi Health",
+"role": "Founder",
+"email": "s***@rovihealth.com",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/rovi-health",
+"category": "core"
+},
+{
+"date": "2026-12-01",
+"name": "Nathan Belaye",
+"company": "Sira",
+"role": "Founder",
+"email": "n***@sira.team",
+"loc": "Seattle, US",
+"source": "https://www.ycombinator.com/companies/sira",
+"category": "core"
+},
+{
+"date": "2026-12-01",
+"name": "Riya Jagetia",
+"company": "Socratix AI",
+"role": "Co-founder",
+"email": "r***@getsocratix.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/socratix-ai",
+"category": "core"
+},
+{
+"date": "2026-12-01",
+"name": "Satya Vasanth",
+"company": "Socratix AI",
+"role": "Co-founder",
+"email": "s***@getsocratix.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/socratix-ai",
+"category": "core"
+},
+{
+"date": "2026-12-01",
+"name": "Antonio Vespoli",
+"company": "Smooth (Circlemind)",
+"role": "Co-founder & CEO",
+"email": "a***@circlemind.co",
+"loc": "London, United Kingdom",
+"source": "https://www.ycombinator.com/companies/smooth",
+"category": "core"
+},
+{
+"date": "2026-12-01",
+"name": "Radu Mazilu",
+"company": "PermitPortal",
+"role": "Founder",
+"email": "r***@permitportalapp.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/permitportal",
+"category": "junior-fit"
+},
+{
+"date": "2026-12-01",
+"name": "Lev Kokotov",
+"company": "PgDog",
+"role": "Founder",
+"email": "l***@pgdog.dev",
+"loc": "Chicago, US",
+"source": "https://www.ycombinator.com/companies/pgdog",
+"category": "junior-fit"
+},
+{
+"date": "2026-12-01",
+"name": "Malay Shah",
+"company": "Poka Labs",
+"role": "Co-founder",
+"email": "m***@pokalabs.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/poka-labs",
+"category": "junior-fit"
+},
+{
+"date": "2026-12-01",
+"name": "Alex Mehregan",
+"company": "Opalite Health",
+"role": "Co-founder",
+"email": "a***@opalitehealth.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/opalite-health",
+"category": "exploratory"
+},
+{
+"date": "2026-12-01",
+"name": "Cathleen Kuo",
+"company": "Opalite Health",
+"role": "Co-founder",
+"email": "c***@opalitehealth.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/opalite-health",
+"category": "exploratory"
+},
+{
+"date": "2026-12-01",
+"name": "Lalit Kundu",
+"company": "Pelica",
+"role": "Founder",
+"email": "l***@pelica.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/pelica",
+"category": "exploratory"
+},
+{
+"date": "2026-12-01",
+"name": "Bill Ulammandakh",
+"company": "ProHostAI",
+"role": "Founder",
+"email": "b***@prohost.ai",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/prohostai",
+"category": "exploratory"
+},
+{
+"date": "2026-12-01",
+"name": "Akshay Chalana",
+"company": "Saphira AI",
+"role": "Founder",
+"email": "a***@saphira.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/saphira-ai",
+"category": "exploratory"
+},
+{
+"date": "2026-12-02",
+"name": "Rishabh Dhariwal",
+"company": "Zarna",
+"role": "Co-founder",
+"email": "r***@zarnaai.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/zarna",
+"category": "core"
+},
+{
+"date": "2026-12-02",
+"name": "Vivan Agrawal",
+"company": "Zarna",
+"role": "Co-founder",
+"email": "v***@zarnaai.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/zarna",
+"category": "core"
+},
+{
+"date": "2026-12-02",
+"name": "Hrishi Joshi",
+"company": "Zarna",
+"role": "Co-founder",
+"email": "h***@zarnaai.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/zarna",
+"category": "core"
+},
+{
+"date": "2026-12-02",
+"name": "Rakesh Mehta",
+"company": "Zarna",
+"role": "Co-founder",
+"email": "r***@zarnaai.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/zarna",
+"category": "core"
+},
+{
+"date": "2026-12-02",
+"name": "Sergio Charles",
+"company": "Darwin Robotics (Thesis)",
+"role": "Founder",
+"email": "s***@darwinrobotics.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/thesis",
+"category": "core"
+},
+{
+"date": "2026-12-02",
+"name": "Aaron Chew",
+"company": "Synthetic Society",
+"role": "Co-founder",
+"email": "a***@syntheticsociety.ai",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/synthetic-society",
+"category": "core"
+},
+{
+"date": "2026-12-02",
+"name": "Daniil Bekirov",
+"company": "Sparkles",
+"role": "Co-founder",
+"email": "d***@sparkles.dev",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/sparkles",
+"category": "exploratory"
+},
+{
+"date": "2026-12-02",
+"name": "Tej Seelamsetty",
+"company": "Tivara",
+"role": "Co-founder",
+"email": "t***@tivara.com",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/tivara",
+"category": "exploratory"
+},
+{
+"date": "2026-12-02",
+"name": "Alex Mac",
+"company": "truthsystems",
+"role": "Co-founder",
+"email": "a***@truthsystems.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/truthsystems",
+"category": "exploratory"
+},
+{
+"date": "2026-12-02",
+"name": "Nam Nguyen",
+"company": "truthsystems",
+"role": "Co-founder",
+"email": "n***@truthsystems.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/truthsystems",
+"category": "exploratory"
+},
+{
+"date": "2026-12-03",
+"name": "Nicholas Rudder",
+"company": "Sphere",
+"role": "Founder",
+"email": "n***@getsphere.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/sphere",
+"category": "core"
+},
+{
+"date": "2026-12-03",
+"name": "Sohan Choudhury",
+"company": "Flint",
+"role": "Co-founder",
+"email": "s***@flintk12.com",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/flint-2",
+"category": "junior-fit"
+},
+{
+"date": "2026-12-03",
+"name": "Nicholas Donahue",
+"company": "Drafted",
+"role": "Co-founder",
+"email": "n***@drafted.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/drafted",
+"category": "exploratory"
+},
+{
+"date": "2026-12-03",
+"name": "Akash Sharma",
+"company": "Vellum",
+"role": "Co-founder",
+"email": "a***@vellum.ai",
+"loc": "New York City, US",
+"source": "https://www.ycombinator.com/companies/vellum",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Onur Kardesler",
+"company": "Spine",
+"role": "Founder/CEO",
+"email": "o***@joinspine.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/spine",
+"category": "core"
+},
+{
+"date": "2026-12-04",
+"name": "Surya Pandiaraju",
+"company": "Preload",
+"role": "Founder",
+"email": "s***@preload.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/preload",
+"category": "core"
+},
+{
+"date": "2026-12-04",
+"name": "Niklas Marxer",
+"company": "horizontal.",
+"role": "Co-founder / Managing Director",
+"email": "n***@horizontal-tech.com",
+"loc": "Munich, Germany",
+"source": "https://horizontal-tech.com/imprint",
+"category": "core"
+},
+{
+"date": "2026-12-04",
+"name": "Slavko Kovacevic",
+"company": "DeepMark",
+"role": "Founder/CEO",
+"email": "s***@deepmark.me",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/deepmark",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Arnav Balyan",
+"company": "OpenLake Technologies",
+"role": "Founder/CEO",
+"email": "a***@openlakehq.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/openlake-technologies",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Wilhelm Hedenskog",
+"company": "Petrichor",
+"role": "Founder/CEO",
+"email": "w***@petrichorbio.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/petrichor",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Charlie Weise",
+"company": "RATLOG",
+"role": "Founder/CEO",
+"email": "c***@ratlog.space",
+"loc": "Dresden, Germany",
+"source": "https://www.ycombinator.com/companies/ratlog",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Dan McGee",
+"company": "Graphide",
+"role": "Founder/CEO",
+"email": "d***@graphide.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/graphide",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Issa Nassar",
+"company": "Databuddy",
+"role": "Founder",
+"email": "i***@databuddy.cc",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/databuddy",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Ryan Ning",
+"company": "Simulithic",
+"role": "Founder/CEO",
+"email": "r***@simulithic.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/simulithic",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Melanie Chen",
+"company": "Kiwi",
+"role": "Founder/CEO",
+"email": "m***@withkiwi.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/kiwi",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Vedant Gaur",
+"company": "Latent",
+"role": "Co-founder",
+"email": "v***@runlatent.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/trylatent",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Akshay Manglik",
+"company": "Pomerado",
+"role": "Founder/CEO",
+"email": "a***@pomerado.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/pomerado",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Quddus Pativada",
+"company": "Index Law",
+"role": "Founder/CEO",
+"email": "q***@indexlaw.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/index-law",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Nour Zahzah",
+"company": "Gradon",
+"role": "Founder/CEO",
+"email": "n***@heygradon.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/gradon",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Aouss Sbai",
+"company": "Altair Health",
+"role": "Founder/CEO",
+"email": "a***@altair-health.com",
+"loc": "Austin, US",
+"source": "https://www.ycombinator.com/companies/altair-health",
+"category": "exploratory"
+},
+{
+"date": "2026-12-04",
+"name": "Rohit Naras",
+"company": "Applied Kinetics",
+"role": "Founder/CEO",
+"email": "r***@appliedkinetics.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/applied-kinetics",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Akshay Narisetti",
+"company": "Pocket",
+"role": "Founder/CEO",
+"email": "a***@heypocket.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/pocket",
+"category": "core"
+},
+{
+"date": "2026-12-05",
+"name": "Raj Patel",
+"company": "Human Archive",
+"role": "Founder/CEO",
+"email": "r***@humanarchive.ai",
+"loc": "San Francisco, US / India",
+"source": "https://www.ycombinator.com/companies/human-archive",
+"category": "core"
+},
+{
+"date": "2026-12-05",
+"name": "Ilya Valmianski",
+"company": "Signals",
+"role": "Founder/CEO",
+"email": "i***@returnsignals.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/signals",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Alejandro Zaniolo",
+"company": "Signals",
+"role": "Co-founder",
+"email": "a***@returnsignals.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/signals",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Luke Johnston",
+"company": "Cajal",
+"role": "Founder/CTO",
+"email": "l***@caj.al",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/cajal-technologies",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Daniel Pearson",
+"company": "Wideframe",
+"role": "Founder/CEO",
+"email": "d***@wideframe.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/wideframe",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Mark Pothen",
+"company": "Beacon Health",
+"role": "Founder/CEO",
+"email": "m***@beaconhealth.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/beacon-health",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Alisa Rae",
+"company": "Lucent",
+"role": "Founder/CEO",
+"email": "a***@lucenthq.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/lucent",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "William Namgyal",
+"company": "Luel",
+"role": "Founder/CEO",
+"email": "w***@luel.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/luel",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Inigo Lenderking",
+"company": "Luel",
+"role": "Founder/COO",
+"email": "i***@luel.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/luel",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Yash Rathod",
+"company": "Origin",
+"role": "Founder/CEO",
+"email": "y***@origin.bio",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/origin-bio",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Neel Sharma",
+"company": "Sentrial",
+"role": "Founder/CEO",
+"email": "n***@sentrial.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/sentrial",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Otso Veistera",
+"company": "The Token Company",
+"role": "Founder/CEO",
+"email": "o***@thetokencompany.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/the-token-company",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Sherwood Callaway",
+"company": "Sazabi",
+"role": "Founder/CEO",
+"email": "s***@sazabi.ai",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/sazabi",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Bobby Zhong",
+"company": "Burt",
+"role": "Founder/CEO",
+"email": "b***@trainburt.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/burt",
+"category": "exploratory"
+},
+{
+"date": "2026-12-05",
+"name": "Thomas Dowling",
+"company": "FullSeam",
+"role": "Founder/CEO",
+"email": "t***@fullseam.com",
+"loc": "San Francisco, US",
+"source": "https://www.ycombinator.com/companies/fullseam",
+"category": "exploratory"
+}
+]
+}
