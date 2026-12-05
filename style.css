@@ -18,8 +18,18 @@ canvas{display:block;width:100%;height:auto;image-rendering:pixelated;cursor:poi
 .card{background:#111827;border:1px solid #1f2a40;border-radius:10px;padding:9px 10px;cursor:pointer}.card.sel{border-color:#3b6cff}
 .card .n{display:flex;justify-content:space-between;gap:6px}.card b{font-size:13px}.card .r{font-size:11px;color:#7f8ba3}
 .card .t{font-size:12px;margin-top:4px;color:#cfd8ea}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:#4ade80;animation:p 1.6s infinite}
-.dot.walk{background:#60a5fa}@keyframes p{50%{opacity:.35}}
+.dot.wait{background:#fbbf24;animation:none}.dot.off{background:#475069;animation:none}.dot.on{background:#4ade80}@keyframes p{50%{opacity:.35}}
 .panel{background:#111827;border:1px solid #1f2a40;border-radius:10px;padding:12px;margin-bottom:12px}
 .panel h3{margin:0 0 8px;font-size:14px}.panel .out{background:#0b1220;border:1px solid #1d2840;border-radius:8px;padding:8px;font:12px/1.4 ui-monospace,Menlo,monospace;color:#bfe3c8;margin-top:6px;word-break:break-word}
 ul{list-style:none;margin:0;padding:0;max-height:540px;overflow:auto}li{padding:7px 0;border-bottom:1px solid #1a2438;font-size:12.5px}li small{color:#7f8ba3;display:block}
 footer{padding:10px 16px 24px;color:#6b7690;font-size:11.5px;max-width:1500px;margin:auto}
+
+.card .t{font-size:12px;margin-top:4px;color:#cfd8ea}.card .asof{font-size:11px;color:#7f8ba3;margin-top:4px}
+.card.offc{opacity:.6}
+.empty{padding:22px;color:#8a96ad;border:1px dashed #243049;border-radius:10px;margin-top:10px}
+.bars{display:flex;gap:4px;align-items:flex-end;height:70px;margin:8px 0}.bars div{flex:1;background:#3b6cff;border-radius:3px 3px 0 0;min-width:6px;position:relative}
+.bars div span{position:absolute;top:-14px;left:0;right:0;text-align:center;font-size:9px;color:#8a96ad}
+.bl{display:flex;gap:4px;font-size:9px;color:#6b7690}.bl span{flex:1;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:left;padding:4px 6px;border-bottom:1px solid #1a2438}th{color:#7f8ba3;font-weight:600}
+.links{margin:6px 0 0;font-size:12px;color:#aab6cc}.links span{display:inline-block;background:#0b1220;border:1px solid #1d2840;border-radius:6px;padding:2px 6px;margin:2px 4px 2px 0}
+.tag.real{background:#12361f;color:#4ade80;border:1px solid #1f6b3a}
