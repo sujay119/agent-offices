@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vadsen Agent Offices</title>
+<meta name="description" content="Three live AI agent offices: hiring, marketing and video.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top">
+  <div class="brand"><span class="logo">V</span><div><b>Vadsen Agent Offices</b><small id="clock">--:-- IST · open 24/7</small></div></div>
+  <nav id="tabs"></nav>
+</header>
+<main>
+  <section class="stage">
+    <div class="stage-head">
+      <div><h1 id="oname"></h1><p id="odesc"></p></div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="legend"><span class="tag real">REAL</span> recorded data from the hiring pipeline &nbsp; <span class="tag sim">SIM</span> simulated activity, not real work</div>
+    <div class="canvas-wrap"><canvas id="office" width="960" height="560"></canvas></div>
+    <div class="roster" id="roster"></div>
+  </section>
+  <aside class="side">
+    <div class="panel" id="agentpanel"></div>
+    <div class="panel"><h3>Live output feed</h3><ul id="feed"></ul></div>
+  </aside>
+</main>
+<footer>Simulated agent activity is generated in your browser from a fixed schedule so every viewer sees the same office. Hiring-office REAL items come from data/hiring.json (emails masked), re-fetched every 60 s. <span id="polled"></span></footer>
+<script src="app.js"></script>
+</body></html>
