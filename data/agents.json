@@ -1,0 +1,201 @@
+{
+ "generated_at": "2026-12-05T14:30:55+05:30",
+ "source": "tools tasks list, linked todo updates, agent activity log",
+ "offices": [
+  {
+   "id": "hiring",
+   "title": "Startup & Hiring Office",
+   "desc": "Finds small funded startups and verified founder contacts for Sujay's job search.",
+   "agents": [
+    "leads"
+   ]
+  },
+  {
+   "id": "marketing",
+   "title": "Online Marketing Office",
+   "desc": "No marketing agent exists right now, so this office is off.",
+   "agents": []
+  },
+  {
+   "id": "video",
+   "title": "Video Creation Agency",
+   "desc": "No video agent is running right now, so this office is off.",
+   "agents": []
+  },
+  {
+   "id": "core",
+   "title": "Instinct Core",
+   "desc": "The coordinator, the platform agents and the agent that builds this page.",
+   "agents": [
+    "main",
+    "dash",
+    "i2i",
+    "mail",
+    "pvc"
+   ]
+  }
+ ],
+ "agents": {
+  "leads": {
+   "id": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "key": "leads",
+   "name": "Daily startup job leads and Apollo contacts",
+   "role": "Daily leads agent",
+   "about": "Every morning (about 09:15 IST) finds small funded startups, checks a public source for each founder or hiring email, removes duplicates, builds the daily contacts PDF and logs each contact on the ledger. No outbound emails, no purchases.",
+   "state": "active",
+   "last_active": "2026-12-05T14:27:08+05:30",
+   "next_wake": "2026-12-06T09:15:00+05:30",
+   "next_wake_note": "recurring \"cron(15 9 * * ? *)\" in Asia/Kolkata (next Sunday, December 6, 2026, 9:15:00 AM IST), threshold 10 min",
+   "status": "Dec 5 batch delivered 09:17: 16 contacts (Pocket, Human Archive junior-fit incl India INR roles; 14 exploratory YC W26/F26). 197 addresses on ledger.",
+   "status_as_of": "2026-12-05T09:17:42+05:30",
+   "links": [
+    {
+     "to": "ledger",
+     "label": "writes ledger data/hiring.json"
+    }
+   ]
+  },
+  "main": {
+   "id": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+   "key": "main",
+   "name": "Main agent",
+   "role": "Coordinator",
+   "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents below. Owns every message that reaches him.",
+   "state": "active",
+   "last_active": "2026-12-05T14:28:01+05:30",
+   "next_wake": null,
+   "next_wake_note": null,
+   "status": "Last active today 14:28 IST.",
+   "status_as_of": "2026-12-05T14:28:01+05:30",
+   "links": [
+    {
+     "to": "leads",
+     "label": "delegates daily leads"
+    },
+    {
+     "to": "dash",
+     "label": "delegates this dashboard"
+    },
+    {
+     "to": "i2i",
+     "label": "coordinates peers"
+    },
+    {
+     "to": "mail",
+     "label": "mail notices"
+    },
+    {
+     "to": "pvc",
+     "label": "follow-ups"
+    }
+   ]
+  },
+  "i2i": {
+   "id": "agent-01M33M3AC2F525PWN2DTT220X6",
+   "key": "i2i",
+   "name": "Instinct-to-Instinct agent",
+   "role": "Peer coordination",
+   "about": "Platform agent. Handles messages and plans with other people's Instincts that Sujay has connected.",
+   "state": "off",
+   "last_active": null,
+   "next_wake": null,
+   "next_wake_note": null,
+   "status": "Off. No schedule, wakes only when something arrives for it.",
+   "status_as_of": null,
+   "links": []
+  },
+  "mail": {
+   "id": "agent-01M33M3A8HTPHHSA56925Y89BX",
+   "key": "mail",
+   "name": "Agent Mail notification manager",
+   "role": "Mail notifications",
+   "about": "Platform agent. Watches the agent's own mailbox notifications and reports on them.",
+   "state": "off",
+   "last_active": "2026-12-02T22:03:15+05:30",
+   "next_wake": null,
+   "next_wake_note": null,
+   "status": "Off. No schedule, wakes only when something arrives for it.",
+   "status_as_of": "2026-12-02T22:03:15+05:30",
+   "links": []
+  },
+  "pvc": {
+   "id": "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+   "key": "pvc",
+   "name": "Proactive value creation agent",
+   "role": "Proactive follow-ups",
+   "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
+   "state": "standing_by",
+   "last_active": "2026-12-04T07:18:44+05:30",
+   "next_wake": "2026-12-05T21:29:55+05:30",
+   "next_wake_note": "recurring every 480 minutes, platform-chosen fire times (next Saturday, December 5, 2026, 9:29:55 PM IST)",
+   "status": "Standing by. Next run today 21:29 IST.",
+   "status_as_of": "2026-12-04T07:18:44+05:30",
+   "links": []
+  },
+  "dash": {
+   "id": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
+   "key": "dash",
+   "name": "Office dashboard agent",
+   "role": "Dashboard publisher",
+   "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
+   "state": "active",
+   "last_active": "2026-12-05T14:30:55+05:30",
+   "next_wake": "2026-12-05T15:00:55+05:30",
+   "next_wake_note": "refreshes about every 30 minutes",
+   "status": "Refreshed this page at 14:30 IST from the live agent list. Next refresh about 15:00.",
+   "status_as_of": "2026-12-05T14:30:55+05:30",
+   "links": [
+    {
+     "to": "main",
+     "label": "reports to main"
+    },
+    {
+     "to": "leads",
+     "label": "reads its todo and ledger"
+    }
+   ]
+  }
+ },
+ "feed": [
+  {
+   "at": "2026-12-05T14:30:55+05:30",
+   "agent": "dash",
+   "text": "Dashboard refreshed from the live agent list."
+  },
+  {
+   "at": "2026-12-05T09:17:42+05:30",
+   "agent": "leads",
+   "text": "Dec 5 batch delivered 09:17: 16 contacts (Pocket, Human Archive junior-fit incl India INR roles; 14 exploratory YC W26/F26). 197 addresses on ledger."
+  },
+  {
+   "at": "2026-12-04T09:23:38+05:30",
+   "agent": "leads",
+   "text": "Dec 4 batch delivered 09:23: 17 contacts (Spine, Preload, horizontal. junior-fit; 14 YC F26 exploratory). New tactic: newly-launched YC pages via web search, better yield."
+  },
+  {
+   "at": "2026-12-03T09:21:52+05:30",
+   "agent": "leads",
+   "text": "Dec 3 batch delivered 09:21 (4 emails: Sphere junior-fit, Flint limited, Drafted + Vellum exploratory). Post-workbook phase: re-verify old leads + new YC launches."
+  },
+  {
+   "at": "2026-12-02T19:45:35+05:30",
+   "agent": "leads",
+   "text": "He replied Dec 2 19:45 (new Dograh request); delivered all 3 pending PDFs (Nov 30, Dec 1, Dec 2) in the reopened window."
+  },
+  {
+   "at": "2026-12-02T09:20:25+05:30",
+   "agent": "leads",
+   "text": "Dec 2 batch ready 09:20 (10 founder emails: Zarna x4 intern any-exp + Darwin Robotics + Synthetic Society junior-fit; Sparkles, Tivara, truthsystems exploratory). Workbook first full pass complete (A-Zettascale); task pivots to re-verifying old leads + new YC..."
+  },
+  {
+   "at": "2026-12-01T09:17:41+05:30",
+   "agent": "leads",
+   "text": "Dec 1 batch ready 09:17 (14 founder emails: Osmosis, Rovi Health, Sira, Socratix AI, Smooth junior-fit; PermitPortal, PgDog, Poka Labs limited; Opalite Health, Pelica, ProHostAI, Saphira AI exploratory). Window still closed (he never replied to Nov 30 knock;..."
+  },
+  {
+   "at": "2026-11-30T09:21:23+05:30",
+   "agent": "leads",
+   "text": "Nov 30 batch ready 09:21 (14 founder emails: Lucid, Misprint, MSPilot, Nixo, Nozomio, OnDeck AI, Onlook junior-fit; MadeThis, Novoflow limited; Minerva, Fairway Health, nao Labs exploratory). WhatsApp window closed; knocked with update_ready. Deliver PDF at..."
+  }
+ ]
+}
