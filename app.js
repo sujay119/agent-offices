@@ -3,7 +3,7 @@
 const SKIN=['#f1c9a5','#d9a06f','#b9794a','#8a5a3a','#f5d5b8'];
 const HAIR=['#2b1d14','#5a3a22','#c9a24a','#1b1b1b','#7a2e1f','#8f8f99'];
 const SHIRT=['#3b6cff','#e5484d','#30a46c','#f5a524','#8e4ec6','#12a594'];
-const COLORS={hiring:'#3b6cff',marketing:'#e93d82',video:'#f5a524',core:'#12a594',study:'#8e4ec6',errands:'#30a46c'};
+const COLORS={sellbird:'#e5a00d',hiring:'#3b6cff',marketing:'#e93d82',video:'#f5a524',core:'#12a594',study:'#8e4ec6',errands:'#30a46c'};
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 let DATA=null,HIRING=null,err=null,lastPoll=null,cur='hiring',sel=null;
 async function poll(){
@@ -62,7 +62,7 @@ function drawDesk(L,a,sel,t,idx){
   if(wait){cx.fillStyle='#fbbf24';cx.font='bold 12px monospace';cx.textAlign='left';const z=Math.floor(t)%3;cx.fillText('z'.repeat(z+1),x+16,y-6-z*4)}
   cx.textAlign='center';cx.fillStyle=sel?'#fff':'#c8d2e6';cx.font='bold 11px monospace';
   const nm=a.role.length>19?a.role.slice(0,18)+'.':a.role;cx.fillText(nm,x,y+112);
-  cx.fillStyle=on?'#4ade80':wait?'#fbbf24':'#7f8ba3';cx.font='10px monospace';cx.fillText(on?'WORKING':wait?'STANDING BY':'OFF',x,y+124);
+  cx.fillStyle=on?'#4ade80':(wait||a.state==='awaiting')?'#fbbf24':a.state==='disabled'?'#f87171':'#7f8ba3';cx.font='10px monospace';cx.fillText(on?'WORKING':wait?'STANDING BY':a.state==='awaiting'?'AWAITING SETUP':a.state==='disabled'?'DISABLED':'OFF',x,y+124);
   if(a.roles){cx.font='10px monospace';cx.fillStyle='#9fb3d9';a.roles.forEach((r,k)=>cx.fillText('• '+r,x,y+138+k*13))}
   if(sel){cx.strokeStyle='#3b6cff';cx.lineWidth=2;cx.strokeRect(x-52,y-14,104,a.roles?208:142)}
 }
@@ -137,7 +137,7 @@ cv.addEventListener('click',e=>{const o=office();if(!o)return;const r=cv.getBoun
   const ag=agentsOf(o),lay=layout(ag.length);let best=-1,bd=1e9;lay.forEach((L,i)=>{const d=Math.hypot(mx-L.x,my-(L.y+60));if(d<bd){bd=d;best=i}});
   if(bd<90){sel=ag[best].key;render()}});
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-const SL={active:'Working now',standing_by:'Standing by',off:'Off',merged:'Merged into lead'};
+const SL={active:'Working now',standing_by:'Standing by',off:'Off',awaiting:'Awaiting setup',disabled:'Disabled',merged:'Merged into lead'};
 function render(){
   const ist=IST(new Date().toISOString());document.getElementById('clock').textContent=ist+' IST'+(DATA?' · data built '+IST(DATA.generated_at)+' IST':'');
   if(!DATA){document.getElementById('polled').textContent=err?'Data load failed ('+err+').':'';return}
@@ -147,8 +147,8 @@ function render(){
   const ag=agentsOf(o);
   if(!ag.find(a=>a.key===sel))sel=ag.length?ag[0].key:null;
   const cnt=s=>ag.filter(a=>a.state===s).length;
-  document.getElementById('stats').innerHTML=`<div class="stat"><b>${ag.filter(a=>a.state!=='merged').length}</b><span>real agents${cnt('merged')?' ('+cnt('merged')+' merged into leads)':''}</span></div><div class="stat"><b>${cnt('active')}</b><span>working now</span></div><div class="stat"><b>${cnt('standing_by')}</b><span>standing by</span></div><div class="stat"><b>${cnt('off')}</b><span>off</span></div>`;
-  document.getElementById('roster').innerHTML=ag.length?ag.map(a=>`<div class="card ${a.key===sel?'sel':''} ${a.state==='off'?'offc':''}" data-k="${a.key}"><div class="n"><b><span class="dot ${a.state==='active'?'on':a.state==='standing_by'?'wait':'off'}"></span>${esc(a.role)}</b><span class="tag real">${SL[a.state]}</span></div><div class="r">${esc(a.name)}</div><div class="t">${esc(a.status)}</div><div class="asof">${esc(asOf(a.status_as_of))}</div>${a.roles?`<div class="links">${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div>`:''}</div>`).join(''):`<div class="empty">This office is off. No agent exists for it right now, and nothing is simulated to fill it.</div>`;
+  document.getElementById('stats').innerHTML=`<div class="stat"><b>${ag.filter(a=>a.state!=='merged').length}</b><span>${o.unit||'real agents'}${cnt('merged')?' ('+cnt('merged')+' merged into leads)':''}</span></div><div class="stat"><b>${cnt('active')}</b><span>working now</span></div><div class="stat"><b>${cnt('standing_by')}</b><span>standing by</span></div><div class="stat"><b>${cnt('off')}</b><span>off</span></div>${cnt('awaiting')?`<div class="stat"><b>${cnt('awaiting')}</b><span>awaiting setup</span></div>`:''}${cnt('disabled')?`<div class="stat"><b>${cnt('disabled')}</b><span>disabled</span></div>`:''}`;
+  document.getElementById('roster').innerHTML=ag.length?ag.map(a=>`<div class="card ${a.key===sel?'sel':''} ${a.state==='off'?'offc':''}" data-k="${a.key}"><div class="n"><b><span class="dot ${a.state==='active'?'on':(a.state==='standing_by'||a.state==='awaiting')?'wait':'off'}"></span>${esc(a.role)}</b><span class="tag real">${SL[a.state]}</span></div><div class="r">${esc(a.name)}</div><div class="t">${esc(a.status)}</div><div class="asof">${esc(asOf(a.status_as_of))}</div>${a.roles?`<div class="links">${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div>`:''}</div>`).join(''):`<div class="empty">This office is off. No agent exists for it right now, and nothing is simulated to fill it.</div>`;
   const a=ag.find(x=>x.key===sel);
   document.getElementById('agentpanel').innerHTML=a?`<h3>${esc(a.role)}</h3><div class="r" style="color:#7f8ba3;font-size:12px">${esc(a.name)}</div><p>${esc(a.about)}</p>${a.roles?`<div class="links">5 roles: ${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div><div style="font-size:11px;color:#7f8ba3;margin:4px 0 8px">${esc(a.roles_note||'')}</div>`:''}<div>${esc(a.status)} <small style="color:#7f8ba3">${esc(asOf(a.status_as_of))}</small></div>`+
     (a.last_active?`<div style="margin-top:6px;color:#aab6cc;font-size:12px">Last activity: ${esc(IST(a.last_active,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}))} IST</div>`:'')+
