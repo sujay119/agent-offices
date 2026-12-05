@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T02:18:13+05:30",
+ "generated_at": "2026-12-06T02:48:50+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T02:18:13+05:30",
+   "last_active": "2026-12-06T02:48:50+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 02:18 IST.",
-   "status_as_of": "2026-12-06T02:18:13+05:30",
+   "status": "Working now. Last activity today 02:48 IST.",
+   "status_as_of": "2026-12-06T02:48:50+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -763,10 +763,10 @@
    "about": "The user wants Sellbird (https://github.com/ethanplusai/sellbird) properly installed and mapped. Do this: (1) clone and study the repo - its architecture, its agents/roles (finder, verifier, writer, s",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T02:13:27+05:30",
-   "next_wake": "2026-12-06T02:28:21+05:30",
-   "status": "Working now. Last activity today 02:13 IST.",
-   "status_as_of": "2026-12-06T02:13:27+05:30",
+   "last_active": "2026-12-06T02:47:07+05:30",
+   "next_wake": "2026-12-06T03:02:07+05:30",
+   "status": "Working now. Last activity today 02:47 IST.",
+   "status_as_of": "2026-12-06T02:47:07+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -962,10 +962,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-06T02:13:35+05:30",
+   "last_active": "2026-12-06T02:47:18+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 02:13 IST.",
-   "status_as_of": "2026-12-06T02:13:35+05:30",
+   "status": "Working now. Last activity today 02:47 IST.",
+   "status_as_of": "2026-12-06T02:47:18+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T02:18:13+05:30",
+   "at": "2026-12-06T02:48:50+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
