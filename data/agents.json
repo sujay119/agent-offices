@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:19:38+05:30",
+ "generated_at": "2026-12-05T17:31:28+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -8,30 +8,6 @@
    "desc": "Finds small funded startups and verified founder contacts for Sujay's job search.",
    "agents": [
     "agent-01M7ZKQFH2JTFJ878V5PC711K3"
-   ]
-  },
-  {
-   "id": "marketing",
-   "title": "Marketing & Product",
-   "desc": "Vadsen AI research, teardowns, decks and apps built for Sujay's company.",
-   "agents": [
-    "agent-01M92NYXTW5F16FZDCP0E2RM3A",
-    "agent-01M915F1E78ADNRM32DGHB1GXN",
-    "agent-01M8Y4N73S3BPPX073N5TP4AAC",
-    "agent-01M8HGVRGJ4ZMVNY23EXSGHMAF",
-    "agent-01M8EZXBGYRB8B6HTTXWXZ86KJ",
-    "agent-01M8ETXR1R87N0789RBF97GSNM",
-    "agent-01M8EGSG28J1QXD46W0MMT2AFR",
-    "agent-01M8EFV0VYYPK0Z9Y7AVPKDH0X",
-    "agent-01M89HVCB310TZWQECCZA2GNXT",
-    "agent-01M89GT8KKZ8XWH78GPAR15P3V",
-    "agent-01M89GKV54109824C4T0ZFP4NQ",
-    "agent-01M88JPK9M1V3F7AACXRHPA8RF",
-    "agent-01M6KW2PE2KG884DC5V6EYN9ZV",
-    "agent-01M6KVR4VT585DV1BC9515J3C5",
-    "agent-01M5VPX94EHK6WR37D8XQM62K5",
-    "agent-01M5VJ8JX81Y678CT9DEV52N62",
-    "agent-01M5T7DRY0RWFAJKQJ3S1XZW6A"
    ]
   },
   {
@@ -55,23 +31,78 @@
    "desc": "Pipeline: Research, then Prediction, then Copywriting, then Review (scored together with Psychology & Distribution), then Sujay's yes or no, relayed by main. Nothing posts without his approval.",
    "agents": [
     "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
+    "agent-01M9313RG243KTT923EMW3JPNK",
+    "agent-01M9313ST3EKQ2KH4ECSYRQ8QC",
+    "agent-01M9313V75R20ZTSW0W7B6GC59",
+    "agent-01M9313W8N7CX1RNQ8YA6CXVAZ",
     "agent-01M9303ZM0VP7Z147S6G1FCQSP",
+    "agent-01M9313XENDXP3E24ZG6SY5WF2",
+    "agent-01M9314PK8DDY830Z9030ZSSY9",
+    "agent-01M9314QNHFXH2MGVR5CAHCWKN",
+    "agent-01M9314S34XYDMJ4TM5Q6AAD4A",
     "agent-01M930412KNAVEKCBKEDWZ1ABY",
+    "agent-01M9314T41WF432680BA2B15MV",
+    "agent-01M9314V1469QVC47M7KPVJ6D2",
+    "agent-01M9314W2TGQ2XD0GKN6ET7JG5",
+    "agent-01M9314X1QX61TG479Y20SHEHS",
     "agent-01M930HC041GRJ6P5GW24DGZSH",
-    "agent-01M930JG7B9NARP95ZC0J81JMZ"
-   ]
-  },
-  {
-   "id": "errands",
-   "title": "Personal Errands",
-   "desc": "One-off personal tasks.",
-   "agents": [
-    "agent-01M8VHRSBEVHG9HBFVX8HCQVJ3",
-    "agent-01M61QW4X46D6N8K2AZEVDAF56",
-    "agent-01M5KMKM74DJTDXA5FEQ68ESWT",
-    "agent-01M4933PBTVC0SAVPZH1TD5W80",
-    "agent-01M492M1KAFVVF30F3HAD7YKWR",
-    "agent-01M48YYWWNWW60DVJXZYYXJ9KF"
+    "agent-01M9314XWGJWT5Q7WA7MQYBESK",
+    "agent-01M9314Z014V5JSRZCSPBWPX80",
+    "agent-01M931504BX4YSHA70QBJZB915",
+    "agent-01M9315146SDGANBDFPV50ASH2",
+    "agent-01M930JG7B9NARP95ZC0J81JMZ",
+    "agent-01M93152D4GS0K0XXX5A3M4QEW",
+    "agent-01M931543SDQBC56AQ4N8M8B76"
+   ],
+   "rooms": [
+    {
+     "title": "Room 1: Trend Scout",
+     "agents": [
+      "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
+      "agent-01M9313RG243KTT923EMW3JPNK",
+      "agent-01M9313ST3EKQ2KH4ECSYRQ8QC",
+      "agent-01M9313V75R20ZTSW0W7B6GC59",
+      "agent-01M9313W8N7CX1RNQ8YA6CXVAZ"
+     ]
+    },
+    {
+     "title": "Room 2: Prediction",
+     "agents": [
+      "agent-01M9303ZM0VP7Z147S6G1FCQSP",
+      "agent-01M9313XENDXP3E24ZG6SY5WF2",
+      "agent-01M9314PK8DDY830Z9030ZSSY9",
+      "agent-01M9314QNHFXH2MGVR5CAHCWKN",
+      "agent-01M9314S34XYDMJ4TM5Q6AAD4A"
+     ]
+    },
+    {
+     "title": "Room 3: Copywriting",
+     "agents": [
+      "agent-01M930412KNAVEKCBKEDWZ1ABY",
+      "agent-01M9314T41WF432680BA2B15MV",
+      "agent-01M9314V1469QVC47M7KPVJ6D2",
+      "agent-01M9314W2TGQ2XD0GKN6ET7JG5",
+      "agent-01M9314X1QX61TG479Y20SHEHS"
+     ]
+    },
+    {
+     "title": "Room 4: Review",
+     "agents": [
+      "agent-01M930HC041GRJ6P5GW24DGZSH",
+      "agent-01M9314XWGJWT5Q7WA7MQYBESK",
+      "agent-01M9314Z014V5JSRZCSPBWPX80",
+      "agent-01M931504BX4YSHA70QBJZB915",
+      "agent-01M9315146SDGANBDFPV50ASH2"
+     ]
+    },
+    {
+     "title": "Room 5: Psychology & Distribution",
+     "agents": [
+      "agent-01M930JG7B9NARP95ZC0J81JMZ",
+      "agent-01M93152D4GS0K0XXX5A3M4QEW",
+      "agent-01M931543SDQBC56AQ4N8M8B76"
+     ]
+    }
    ]
   },
   {
@@ -89,76 +120,6 @@
   }
  ],
  "agents": {
-  "agent-01M492M1KAFVVF30F3HAD7YKWR": {
-   "id": "agent-01M492M1KAFVVF30F3HAD7YKWR",
-   "key": "agent-01M492M1KAFVVF30F3HAD7YKWR",
-   "name": "Dogs PPT",
-   "role": "Slide builder",
-   "about": "Made a slide deck about dogs.",
-   "office": "errands",
-   "state": "off",
-   "last_active": "2026-10-06T22:34:43+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Tue 06 Oct 22:34 IST.",
-   "status_as_of": "2026-10-06T22:34:43+05:30",
-   "links": []
-  },
-  "agent-01M48YYWWNWW60DVJXZYYXJ9KF": {
-   "id": "agent-01M48YYWWNWW60DVJXZYYXJ9KF",
-   "key": "agent-01M48YYWWNWW60DVJXZYYXJ9KF",
-   "name": "Hyderabad-Delhi flights",
-   "role": "Flight finder",
-   "about": "Searched Hyderabad to Delhi flights for Sujay.",
-   "office": "errands",
-   "state": "off",
-   "last_active": "2026-10-06T21:34:45+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Tue 06 Oct 21:34 IST.",
-   "status_as_of": "2026-10-06T21:34:45+05:30",
-   "links": []
-  },
-  "agent-01M4933PBTVC0SAVPZH1TD5W80": {
-   "id": "agent-01M4933PBTVC0SAVPZH1TD5W80",
-   "key": "agent-01M4933PBTVC0SAVPZH1TD5W80",
-   "name": "Milk order Moulali",
-   "role": "Grocery orderer",
-   "about": "Ordered milk for delivery in Moulali.",
-   "office": "errands",
-   "state": "off",
-   "last_active": "2026-10-07T07:17:50+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Wed 07 Oct 07:17 IST.",
-   "status_as_of": "2026-10-07T07:17:50+05:30",
-   "links": []
-  },
-  "agent-01M5VJ8JX81Y678CT9DEV52N62": {
-   "id": "agent-01M5VJ8JX81Y678CT9DEV52N62",
-   "key": "agent-01M5VJ8JX81Y678CT9DEV52N62",
-   "name": "AI Receptionist doc",
-   "role": "AI receptionist writer",
-   "about": "Wrote a document on the AI receptionist voice agent Sujay's company sells.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-10-26T13:07:59+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Mon 26 Oct 13:07 IST.",
-   "status_as_of": "2026-10-26T13:07:59+05:30",
-   "links": []
-  },
-  "agent-01M5KMKM74DJTDXA5FEQ68ESWT": {
-   "id": "agent-01M5KMKM74DJTDXA5FEQ68ESWT",
-   "key": "agent-01M5KMKM74DJTDXA5FEQ68ESWT",
-   "name": "Halloween signal check",
-   "role": "Signal checker",
-   "about": "Checked a Halloween-related signal for Sujay.",
-   "office": "errands",
-   "state": "off",
-   "last_active": "2026-10-23T11:14:32+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Fri 23 Oct 11:14 IST.",
-   "status_as_of": "2026-10-23T11:14:32+05:30",
-   "links": []
-  },
   "agent-01M33M3AC2F525PWN2DTT220X6": {
    "id": "agent-01M33M3AC2F525PWN2DTT220X6",
    "key": "agent-01M33M3AC2F525PWN2DTT220X6",
@@ -185,20 +146,6 @@
    "next_wake": null,
    "status": "Off. Finished its task. Last activity Sat 24 Oct 20:25 IST.",
    "status_as_of": "2026-10-24T20:25:30+05:30",
-   "links": []
-  },
-  "agent-01M5VPX94EHK6WR37D8XQM62K5": {
-   "id": "agent-01M5VPX94EHK6WR37D8XQM62K5",
-   "key": "agent-01M5VPX94EHK6WR37D8XQM62K5",
-   "name": "WhatsApp auto-reply setup research",
-   "role": "WhatsApp automation researcher",
-   "about": "Researched how to set up WhatsApp auto-replies cheaply.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-10-26T14:28:52+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Mon 26 Oct 14:28 IST.",
-   "status_as_of": "2026-10-26T14:28:52+05:30",
    "links": []
   },
   "agent-01M5QM4K479BYZFWGJC0YSS26C": {
@@ -229,34 +176,6 @@
    "status_as_of": "2026-12-04T07:18:44+05:30",
    "links": []
   },
-  "agent-01M5T7DRY0RWFAJKQJ3S1XZW6A": {
-   "id": "agent-01M5T7DRY0RWFAJKQJ3S1XZW6A",
-   "key": "agent-01M5T7DRY0RWFAJKQJ3S1XZW6A",
-   "name": "Invoice tracker mock",
-   "role": "Invoice tracker designer",
-   "about": "Built a mock-up of an invoice tracker for the company's invoices.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-10-26T00:38:58+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Mon 26 Oct 00:38 IST.",
-   "status_as_of": "2026-10-26T00:38:58+05:30",
-   "links": []
-  },
-  "agent-01M61QW4X46D6N8K2AZEVDAF56": {
-   "id": "agent-01M61QW4X46D6N8K2AZEVDAF56",
-   "key": "agent-01M61QW4X46D6N8K2AZEVDAF56",
-   "name": "Cute waste crafts age 10",
-   "role": "Craft ideas",
-   "about": "Found cute waste-material craft ideas for a 10-year-old.",
-   "office": "errands",
-   "state": "off",
-   "last_active": "2026-10-28T22:41:03+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Wed 28 Oct 22:41 IST.",
-   "status_as_of": "2026-10-28T22:41:03+05:30",
-   "links": []
-  },
   "agent-01M61QPQTEA9A6VZQ4R31AFNS0": {
    "id": "agent-01M61QPQTEA9A6VZQ4R31AFNS0",
    "key": "agent-01M61QPQTEA9A6VZQ4R31AFNS0",
@@ -269,34 +188,6 @@
    "next_wake": null,
    "status": "Off. Finished its task. Last activity Wed 28 Oct 22:39 IST.",
    "status_as_of": "2026-10-28T22:39:40+05:30",
-   "links": []
-  },
-  "agent-01M6KVR4VT585DV1BC9515J3C5": {
-   "id": "agent-01M6KVR4VT585DV1BC9515J3C5",
-   "key": "agent-01M6KVR4VT585DV1BC9515J3C5",
-   "name": "Vadsen AI pitch deck",
-   "role": "Pitch deck builder",
-   "about": "Built the Vadsen AI pitch deck.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-04T23:38:15+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Wed 04 Nov 23:38 IST.",
-   "status_as_of": "2026-11-04T23:38:15+05:30",
-   "links": []
-  },
-  "agent-01M6KW2PE2KG884DC5V6EYN9ZV": {
-   "id": "agent-01M6KW2PE2KG884DC5V6EYN9ZV",
-   "key": "agent-01M6KW2PE2KG884DC5V6EYN9ZV",
-   "name": "restyle Vadsen deck minimal",
-   "role": "Deck restyler",
-   "about": "Restyled the Vadsen deck into a minimal look.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-04T23:52:19+05:30",
-   "next_wake": null,
-   "status": "Off. Finished its task. Last activity Wed 04 Nov 23:52 IST.",
-   "status_as_of": "2026-11-04T23:52:19+05:30",
    "links": []
   },
   "agent-01M7JTK2FA1KXJPFFJ672RYNPV": {
@@ -388,118 +279,6 @@
     }
    ]
   },
-  "agent-01M88JPK9M1V3F7AACXRHPA8RF": {
-   "id": "agent-01M88JPK9M1V3F7AACXRHPA8RF",
-   "key": "agent-01M88JPK9M1V3F7AACXRHPA8RF",
-   "name": "Vadsen AI investor tech PDF",
-   "role": "Investor PDF writer",
-   "about": "Produced a technical PDF about Vadsen AI for investors.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-25T10:59:09+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Wed 25 Nov 10:59 IST.",
-   "status_as_of": "2026-11-25T10:59:09+05:30",
-   "links": []
-  },
-  "agent-01M8EGSG28J1QXD46W0MMT2AFR": {
-   "id": "agent-01M8EGSG28J1QXD46W0MMT2AFR",
-   "key": "agent-01M8EGSG28J1QXD46W0MMT2AFR",
-   "name": "Nugget technical deep-dive",
-   "role": "Nugget researcher",
-   "about": "Researched how Zomato built Nugget, its stack, and wrote a level-by-level build roadmap.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-27T18:22:08+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Fri 27 Nov 18:22 IST.",
-   "status_as_of": "2026-11-27T18:22:08+05:30",
-   "links": []
-  },
-  "agent-01M8EFV0VYYPK0Z9Y7AVPKDH0X": {
-   "id": "agent-01M8EFV0VYYPK0Z9Y7AVPKDH0X",
-   "key": "agent-01M8EFV0VYYPK0Z9Y7AVPKDH0X",
-   "name": "Omnichannel AI CX research",
-   "role": "CX platform researcher",
-   "about": "Researched all-in-one AI customer-success platforms and wrote an implementation document.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-27T18:04:29+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Fri 27 Nov 18:04 IST.",
-   "status_as_of": "2026-11-27T18:04:29+05:30",
-   "links": []
-  },
-  "agent-01M89GKV54109824C4T0ZFP4NQ": {
-   "id": "agent-01M89GKV54109824C4T0ZFP4NQ",
-   "key": "agent-01M89GKV54109824C4T0ZFP4NQ",
-   "name": "Low-compute voice models research",
-   "role": "Voice-model researcher",
-   "about": "Wrote a briefing PDF on voice AI models that run on very low compute.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-25T19:41:19+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Wed 25 Nov 19:41 IST.",
-   "status_as_of": "2026-11-25T19:41:19+05:30",
-   "links": []
-  },
-  "agent-01M89GT8KKZ8XWH78GPAR15P3V": {
-   "id": "agent-01M89GT8KKZ8XWH78GPAR15P3V",
-   "key": "agent-01M89GT8KKZ8XWH78GPAR15P3V",
-   "name": "Small LLM benchmarks briefing",
-   "role": "LLM benchmark researcher",
-   "about": "Wrote a briefing PDF on small LLM benchmarks, speed and fine-tunability.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-25T19:44:42+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Wed 25 Nov 19:44 IST.",
-   "status_as_of": "2026-11-25T19:44:42+05:30",
-   "links": []
-  },
-  "agent-01M89HVCB310TZWQECCZA2GNXT": {
-   "id": "agent-01M89HVCB310TZWQECCZA2GNXT",
-   "key": "agent-01M89HVCB310TZWQECCZA2GNXT",
-   "name": "Phone-runnable models briefing",
-   "role": "Phone-model researcher",
-   "about": "Wrote a briefing on AI models that can run on a phone.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-25T20:02:11+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Wed 25 Nov 20:02 IST.",
-   "status_as_of": "2026-11-25T20:02:11+05:30",
-   "links": []
-  },
-  "agent-01M8EZXBGYRB8B6HTTXWXZ86KJ": {
-   "id": "agent-01M8EZXBGYRB8B6HTTXWXZ86KJ",
-   "key": "agent-01M8EZXBGYRB8B6HTTXWXZ86KJ",
-   "name": "InteraOne-style app build",
-   "role": "Support app builder",
-   "about": "Studied the InteraOne repo and built Sujay's omnichannel AI customer-success app.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-28T16:26:53+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 28 Nov 16:26 IST.",
-   "status_as_of": "2026-11-28T16:26:53+05:30",
-   "links": []
-  },
-  "agent-01M8ETXR1R87N0789RBF97GSNM": {
-   "id": "agent-01M8ETXR1R87N0789RBF97GSNM",
-   "key": "agent-01M8ETXR1R87N0789RBF97GSNM",
-   "name": "Omnichannel AI demo app",
-   "role": "Demo app builder",
-   "about": "Built a tap-through demo of the omnichannel AI customer-success app (ride-hailing support cases).",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-27T21:24:36+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Fri 27 Nov 21:24 IST.",
-   "status_as_of": "2026-11-27T21:24:36+05:30",
-   "links": []
-  },
   "agent-01M33M3A8HTPHHSA56925Y89BX": {
    "id": "agent-01M33M3A8HTPHHSA56925Y89BX",
    "key": "agent-01M33M3A8HTPHHSA56925Y89BX",
@@ -514,102 +293,85 @@
    "status_as_of": "2026-12-02T22:03:15+05:30",
    "links": []
   },
-  "agent-01M8HGVRGJ4ZMVNY23EXSGHMAF": {
-   "id": "agent-01M8HGVRGJ4ZMVNY23EXSGHMAF",
-   "key": "agent-01M8HGVRGJ4ZMVNY23EXSGHMAF",
-   "name": "Fix vadsen-ai 502",
-   "role": "Vadsen app fixer",
-   "about": "Diagnosed and fixed the HTTP 502 on the Vadsen AI app hosted on Render.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-11-28T22:17:42+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sat 28 Nov 22:17 IST.",
-   "status_as_of": "2026-11-28T22:17:42+05:30",
-   "links": []
-  },
-  "agent-01M8VHRSBEVHG9HBFVX8HCQVJ3": {
-   "id": "agent-01M8VHRSBEVHG9HBFVX8HCQVJ3",
-   "key": "agent-01M8VHRSBEVHG9HBFVX8HCQVJ3",
-   "name": "Dograh Gmail login",
-   "role": "Dograh sign-in",
-   "about": "Signed Sujay into dograh.com with his Gmail through the cloud browser.",
-   "office": "errands",
-   "state": "off",
-   "last_active": "2026-12-02T20:06:05+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Wed 02 Dec 20:06 IST.",
-   "status_as_of": "2026-12-02T20:06:05+05:30",
-   "links": []
-  },
-  "agent-01M8Y4N73S3BPPX073N5TP4AAC": {
-   "id": "agent-01M8Y4N73S3BPPX073N5TP4AAC",
-   "key": "agent-01M8Y4N73S3BPPX073N5TP4AAC",
-   "name": "Qwen rebrand on Kaggle",
-   "role": "Model rebrand research",
-   "about": "Worked out how to rebrand an open-weight Qwen model under Sujay's name using Kaggle's free tier.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-12-03T19:56:13+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Thu 03 Dec 19:56 IST.",
-   "status_as_of": "2026-12-03T19:56:13+05:30",
-   "links": []
-  },
-  "agent-01M915F1E78ADNRM32DGHB1GXN": {
-   "id": "agent-01M915F1E78ADNRM32DGHB1GXN",
-   "key": "agent-01M915F1E78ADNRM32DGHB1GXN",
-   "name": "REM teardown of launchvideo.com",
-   "role": "Marketing teardown",
-   "about": "Used the open-source REM tool to reverse-engineer the marketing of launchvideo.com and wrote the teardown.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-12-05T00:07:51+05:30",
-   "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 00:07 IST.",
-   "status_as_of": "2026-12-05T00:07:51+05:30",
-   "links": []
-  },
   "agent-01M930JG7B9NARP95ZC0J81JMZ": {
    "id": "agent-01M930JG7B9NARP95ZC0J81JMZ",
    "key": "agent-01M930JG7B9NARP95ZC0J81JMZ",
    "name": "Psychology and distribution team",
-   "role": "Team 5: Psychology & Distribution",
-   "about": "Judges each draft on how a scroller's brain and attention react, which emotional triggers work without tripping mute signals, the best format mix and distribution channels. Scores drafts with the Review team.",
+   "role": "Psychology (lead)",
+   "about": "Team 5 lead. Judges how a scroller's brain and attention react to each draft, plus the best format mix and distribution planning. Scores drafts with Review.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-05T17:19:27+05:30",
+   "last_active": "2026-12-05T17:30:08+05:30",
    "next_wake": "2026-12-06T11:00:00+05:30",
-   "status": "Working now. Last activity today 17:19 IST.",
-   "status_as_of": "2026-12-05T17:19:27+05:30",
+   "status": "Working now: sending a report. Last activity today 17:30 IST.",
+   "status_as_of": "2026-12-05T17:30:08+05:30",
    "links": [
     {
      "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
      "label": "scores drafts with Review"
     }
    ],
-   "roles": [
-    "Brain patterns",
-    "Attention-span fit",
-    "Emotional triggers",
-    "Format mix",
-    "Distribution channels"
-   ],
-   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
+   "doing": "sending a report"
   },
-  "agent-01M92NYXTW5F16FZDCP0E2RM3A": {
-   "id": "agent-01M92NYXTW5F16FZDCP0E2RM3A",
-   "key": "agent-01M92NYXTW5F16FZDCP0E2RM3A",
-   "name": "Munder Difflin teardown",
-   "role": "Product teardown",
-   "about": "Studied munderdiffl.in (an agentic workspace product): what it is, how it markets and grows, and what Sujay can copy.",
-   "office": "marketing",
-   "state": "off",
-   "last_active": "2026-12-05T14:14:47+05:30",
+  "agent-01M9313ST3EKQ2KH4ECSYRQ8QC": {
+   "id": "agent-01M9313ST3EKQ2KH4ECSYRQ8QC",
+   "key": "agent-01M9313ST3EKQ2KH4ECSYRQ8QC",
+   "name": "T1 Post cracker",
+   "role": "Post cracker",
+   "about": "Team 1. Takes apart why a viral post worked: hook, structure, format and timing.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:28:31+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 14:14 IST.",
-   "status_as_of": "2026-12-05T14:14:47+05:30",
-   "links": []
+   "status": "Working now. Last activity today 17:28 IST.",
+   "status_as_of": "2026-12-05T17:28:31+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9313XENDXP3E24ZG6SY5WF2": {
+   "id": "agent-01M9313XENDXP3E24ZG6SY5WF2",
+   "key": "agent-01M9313XENDXP3E24ZG6SY5WF2",
+   "name": "T2 Company fit",
+   "role": "Company fit",
+   "about": "Team 2. Scores how well each candidate fits Sujay's company and niche.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:28:34+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:28 IST.",
+   "status_as_of": "2026-12-05T17:28:34+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9314Z014V5JSRZCSPBWPX80": {
+   "id": "agent-01M9314Z014V5JSRZCSPBWPX80",
+   "key": "agent-01M9314Z014V5JSRZCSPBWPX80",
+   "name": "T4 Fit reviewer",
+   "role": "Fit reviewer",
+   "about": "Team 4. Reviews drafts for fit with Sujay's voice and company.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:11+05:30",
+   "next_wake": null,
+   "status": "Working now: sending a report. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:11+05:30",
+   "links": [],
+   "doing": "sending a report"
+  },
+  "agent-01M931504BX4YSHA70QBJZB915": {
+   "id": "agent-01M931504BX4YSHA70QBJZB915",
+   "key": "agent-01M931504BX4YSHA70QBJZB915",
+   "name": "T4 Facts reviewer",
+   "role": "Facts reviewer",
+   "about": "Team 4. Reviews drafts for factual accuracy.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:10+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:10+05:30",
+   "links": [],
+   "doing": null
   },
   "agent-01M92P0TJW2YX2MN8K8D284XKE": {
    "id": "agent-01M92P0TJW2YX2MN8K8D284XKE",
@@ -633,10 +395,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-05T17:19:38+05:30",
+   "last_active": "2026-12-05T17:31:28+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 17:19 IST.",
-   "status_as_of": "2026-12-05T17:19:38+05:30",
+   "status": "Working now. Last activity today 17:31 IST.",
+   "status_as_of": "2026-12-05T17:31:28+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -648,72 +410,238 @@
     }
    ]
   },
+  "agent-01M9313V75R20ZTSW0W7B6GC59": {
+   "id": "agent-01M9313V75R20ZTSW0W7B6GC59",
+   "key": "agent-01M9313V75R20ZTSW0W7B6GC59",
+   "name": "T1 Ideator",
+   "role": "Ideator",
+   "about": "Team 1. Turns the research into post ideas for Sujay's niche.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:28:33+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:28 IST.",
+   "status_as_of": "2026-12-05T17:28:33+05:30",
+   "links": [],
+   "doing": null
+  },
   "agent-01M92ZVH9J9FM7K12ACDE5HCR1": {
    "id": "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
    "key": "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
    "name": "Twitter viral content company",
-   "role": "Team 1: Research",
-   "about": "Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators) and compiles it for the next team.",
+   "role": "Trend Scout (lead)",
+   "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-05T17:19:38+05:30",
+   "last_active": "2026-12-05T17:27:24+05:30",
    "next_wake": "2026-12-06T09:30:00+05:30",
-   "status": "Working now. Last activity today 17:19 IST.",
-   "status_as_of": "2026-12-05T17:19:38+05:30",
+   "status": "Working now: sending a report. Last activity today 17:27 IST.",
+   "status_as_of": "2026-12-05T17:27:24+05:30",
    "links": [
     {
      "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
      "label": "hands off to the next team"
     }
    ],
-   "roles": [
-    "Scroller",
-    "Researcher",
-    "Post cracker",
-    "Ideator",
-    "Compiler"
-   ],
-   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
+   "doing": "sending a report"
+  },
+  "agent-01M9314S34XYDMJ4TM5Q6AAD4A": {
+   "id": "agent-01M9314S34XYDMJ4TM5Q6AAD4A",
+   "key": "agent-01M9314S34XYDMJ4TM5Q6AAD4A",
+   "name": "T2 Risk",
+   "role": "Risk",
+   "about": "Team 2. Flags risks in each candidate: facts, backlash, policy.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:04+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:04+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9313W8N7CX1RNQ8YA6CXVAZ": {
+   "id": "agent-01M9313W8N7CX1RNQ8YA6CXVAZ",
+   "key": "agent-01M9313W8N7CX1RNQ8YA6CXVAZ",
+   "name": "T1 Compiler",
+   "role": "Compiler",
+   "about": "Team 1. Compiles the team's findings into the candidate list for Prediction.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:28:33+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:28 IST.",
+   "status_as_of": "2026-12-05T17:28:33+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M931543SDQBC56AQ4N8M8B76": {
+   "id": "agent-01M931543SDQBC56AQ4N8M8B76",
+   "key": "agent-01M931543SDQBC56AQ4N8M8B76",
+   "name": "T5 Emotional triggers",
+   "role": "Emotional triggers",
+   "about": "Team 5. Judges which emotional triggers a draft pulls, without tripping mute signals.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:18+05:30",
+   "next_wake": null,
+   "status": "Working now: sending a report. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:18+05:30",
+   "links": [],
+   "doing": "sending a report"
+  },
+  "agent-01M9315146SDGANBDFPV50ASH2": {
+   "id": "agent-01M9315146SDGANBDFPV50ASH2",
+   "key": "agent-01M9315146SDGANBDFPV50ASH2",
+   "name": "T4 Polish reviewer",
+   "role": "Polish reviewer",
+   "about": "Team 4. Reviews drafts for wording and polish.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:11+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:11+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9314V1469QVC47M7KPVJ6D2": {
+   "id": "agent-01M9314V1469QVC47M7KPVJ6D2",
+   "key": "agent-01M9314V1469QVC47M7KPVJ6D2",
+   "name": "T3 Company combiner",
+   "role": "Company combiner",
+   "about": "Team 3. Works Sujay's company into each draft naturally.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:05+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:05+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9314QNHFXH2MGVR5CAHCWKN": {
+   "id": "agent-01M9314QNHFXH2MGVR5CAHCWKN",
+   "key": "agent-01M9314QNHFXH2MGVR5CAHCWKN",
+   "name": "T2 Audience",
+   "role": "Audience",
+   "about": "Team 2. Scores who each candidate reaches and whether they are Sujay's audience.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:06+05:30",
+   "next_wake": null,
+   "status": "Working now: sending a report. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:06+05:30",
+   "links": [],
+   "doing": "sending a report"
+  },
+  "agent-01M93152D4GS0K0XXX5A3M4QEW": {
+   "id": "agent-01M93152D4GS0K0XXX5A3M4QEW",
+   "key": "agent-01M93152D4GS0K0XXX5A3M4QEW",
+   "name": "T5 Attention span",
+   "role": "Attention span",
+   "about": "Team 5. Judges whether a draft holds a scroller's attention.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:13+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:13+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9314X1QX61TG479Y20SHEHS": {
+   "id": "agent-01M9314X1QX61TG479Y20SHEHS",
+   "key": "agent-01M9314X1QX61TG479Y20SHEHS",
+   "name": "T3 Verifier",
+   "role": "Verifier",
+   "about": "Team 3. Checks every claim and link in the drafts.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:07+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:07+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9314W2TGQ2XD0GKN6ET7JG5": {
+   "id": "agent-01M9314W2TGQ2XD0GKN6ET7JG5",
+   "key": "agent-01M9314W2TGQ2XD0GKN6ET7JG5",
+   "name": "T3 Comparator",
+   "role": "Comparator",
+   "about": "Team 3. Compares draft versions against each other and against what went viral.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:06+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:06+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9314PK8DDY830Z9030ZSSY9": {
+   "id": "agent-01M9314PK8DDY830Z9030ZSSY9",
+   "key": "agent-01M9314PK8DDY830Z9030ZSSY9",
+   "name": "T2 Timing",
+   "role": "Timing",
+   "about": "Team 2. Scores whether now is the right time to post each candidate.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:00+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:00+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9314XWGJWT5Q7WA7MQYBESK": {
+   "id": "agent-01M9314XWGJWT5Q7WA7MQYBESK",
+   "key": "agent-01M9314XWGJWT5Q7WA7MQYBESK",
+   "name": "T4 Virality reviewer",
+   "role": "Virality reviewer",
+   "about": "Team 4. Reviews drafts for viral potential.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:18+05:30",
+   "next_wake": null,
+   "status": "Working now: sending a report. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:18+05:30",
+   "links": [],
+   "doing": "sending a report"
   },
   "agent-01M9303ZM0VP7Z147S6G1FCQSP": {
    "id": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
    "key": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
    "name": "Viral prediction analyst",
-   "role": "Team 2: Prediction",
-   "about": "Predicts which topics in Sujay's niche (startups, open-source AI) will go viral in the next 24 to 48 hours, scored on five angles.",
+   "role": "Prediction (lead)",
+   "about": "Team 2 lead. Predicts which topics in Sujay's niche (startups, open-source AI) will go viral in the next 24 to 48 hours and ranks the candidates.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-05T17:18:36+05:30",
+   "last_active": "2026-12-05T17:30:20+05:30",
    "next_wake": "2026-12-06T09:45:00+05:30",
-   "status": "Working now. Last activity today 17:18 IST.",
-   "status_as_of": "2026-12-05T17:18:36+05:30",
+   "status": "Working now: sending a report. Last activity today 17:30 IST.",
+   "status_as_of": "2026-12-05T17:30:20+05:30",
    "links": [
     {
      "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
      "label": "hands off to the next team"
     }
    ],
-   "roles": [
-    "Virality",
-    "Company fit",
-    "Timing",
-    "Audience",
-    "Risk"
-   ],
-   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
+   "doing": "sending a report"
   },
   "agent-01M930HC041GRJ6P5GW24DGZSH": {
    "id": "agent-01M930HC041GRJ6P5GW24DGZSH",
    "key": "agent-01M930HC041GRJ6P5GW24DGZSH",
    "name": "Viral review council",
-   "role": "Team 4: Review",
-   "about": "Reviews every draft before it reaches Sujay. Approves with a score or sends back precise fixes. Nothing reaches him without passing.",
+   "role": "Review (lead)",
+   "about": "Team 4 lead. Reviews every draft before it reaches Sujay. Approves with a score or sends back precise fixes.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-05T17:19:35+05:30",
+   "last_active": "2026-12-05T17:31:28+05:30",
    "next_wake": "2026-12-06T11:15:00+05:30",
-   "status": "Working now. Last activity today 17:19 IST.",
-   "status_as_of": "2026-12-05T17:19:35+05:30",
+   "status": "Working now: reading web pages. Last activity today 17:31 IST.",
+   "status_as_of": "2026-12-05T17:31:28+05:30",
    "links": [
     {
      "to": "agent-01M930JG7B9NARP95ZC0J81JMZ",
@@ -724,41 +652,57 @@
      "label": "approved drafts go to main, then to Sujay for yes or no"
     }
    ],
-   "roles": [
-    "Hook",
-    "Virality",
-    "Fit",
-    "Facts",
-    "Polish"
-   ],
-   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
+   "doing": "reading web pages"
+  },
+  "agent-01M9313RG243KTT923EMW3JPNK": {
+   "id": "agent-01M9313RG243KTT923EMW3JPNK",
+   "key": "agent-01M9313RG243KTT923EMW3JPNK",
+   "name": "T1 Researcher",
+   "role": "Researcher",
+   "about": "Team 1. Does deep research on whatever topic the scout hands over: real numbers with source URLs, the story behind it, what others said. Never drafts posts.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:28:29+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:28 IST.",
+   "status_as_of": "2026-12-05T17:28:29+05:30",
+   "links": [],
+   "doing": null
+  },
+  "agent-01M9314T41WF432680BA2B15MV": {
+   "id": "agent-01M9314T41WF432680BA2B15MV",
+   "key": "agent-01M9314T41WF432680BA2B15MV",
+   "name": "T3 Image prompts",
+   "role": "Image prompts",
+   "about": "Team 3. Writes image prompts to go with the drafts.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:29:03+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 17:29 IST.",
+   "status_as_of": "2026-12-05T17:29:03+05:30",
+   "links": [],
+   "doing": null
   },
   "agent-01M930412KNAVEKCBKEDWZ1ABY": {
    "id": "agent-01M930412KNAVEKCBKEDWZ1ABY",
    "key": "agent-01M930412KNAVEKCBKEDWZ1ABY",
    "name": "Guerrilla content writer",
-   "role": "Team 3: Copywriting",
-   "about": "Writes the daily 2 post drafts in a guerrilla marketing style from the research and predictions.",
+   "role": "Copywriting (lead)",
+   "about": "Team 3 lead. Writes the daily 2 post drafts in a guerrilla marketing style from the research and prediction ranking.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-05T17:18:55+05:30",
+   "last_active": "2026-12-05T17:31:17+05:30",
    "next_wake": "2026-12-06T10:45:00+05:30",
-   "status": "Working now. Last activity today 17:18 IST.",
-   "status_as_of": "2026-12-05T17:18:55+05:30",
+   "status": "Working now: sending a report. Last activity today 17:31 IST.",
+   "status_as_of": "2026-12-05T17:31:17+05:30",
    "links": [
     {
      "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
      "label": "hands off to the next team"
     }
    ],
-   "roles": [
-    "Image prompts",
-    "Company combiner",
-    "Drafter",
-    "Comparator",
-    "Verifier"
-   ],
-   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
+   "doing": "sending a report"
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
    "id": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -768,10 +712,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-05T17:19:38+05:30",
+   "last_active": "2026-12-05T17:31:26+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 17:19 IST.",
-   "status_as_of": "2026-12-05T17:19:38+05:30",
+   "status": "Working now. Last activity today 17:31 IST.",
+   "status_as_of": "2026-12-05T17:31:26+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -802,7 +746,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-05T17:19:38+05:30",
+   "at": "2026-12-05T17:31:28+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
