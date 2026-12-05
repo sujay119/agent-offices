@@ -58,7 +58,7 @@ function drawDesk(L,a,sel,t,idx){
   rect(x-18,y+38,36,26,'#0b1220');
   rect(x-15,y+41,30,18,on?(Math.floor(t*3)%2?'#1f6feb':'#2f81f7'):wait?'#1c2c4d':'#0d111b');rect(x-3,y+64,6,5,'#0b1220');
   if(on)for(let k=0;k<3;k++)rect(x-12,y+44+k*5,6+((Math.floor(t*2)+k)%4)*4,2,'#9ecbff');
-  if(a.state!=='off')person(x,y+2,a.id,on,t,wait);
+  if(a.state==='active'||a.state==='standing_by')person(x,y+2,a.id,on,t,wait);
   if(wait){cx.fillStyle='#fbbf24';cx.font='bold 12px monospace';cx.textAlign='left';const z=Math.floor(t)%3;cx.fillText('z'.repeat(z+1),x+16,y-6-z*4)}
   cx.textAlign='center';cx.fillStyle=sel?'#fff':'#c8d2e6';cx.font='bold 11px monospace';
   const nm=a.role.length>19?a.role.slice(0,18)+'.':a.role;cx.fillText(nm,x,y+112);
@@ -77,14 +77,14 @@ function deskArt(x,y,a,t,sc){
   rect(-16,30,32,20,'#2a3350');rect(-48,52,96,34,'#7a5230');rect(-48,52,96,5,'#a06a3c');rect(-44,86,6,12,'#4e3320');rect(38,86,6,12,'#4e3320');
   rect(-18,38,36,26,'#0b1220');rect(-15,41,30,18,on?(Math.floor(t*3)%2?'#1f6feb':'#2f81f7'):wait?'#1c2c4d':'#0d111b');rect(-3,64,6,5,'#0b1220');
   if(on)for(let k=0;k<3;k++)rect(-12,44+k*5,6+((Math.floor(t*2)+k)%4)*4,2,'#9ecbff');
-  if(a.state!=='off')person(0,2,a.id,on,t,wait);
+  if(a.state==='active'||a.state==='standing_by')person(0,2,a.id,on,t,wait);
   cx.restore();
 }
 function drawRooms(o,t){
   const rooms=o.rooms||[];
   rect(0,0,W,H,'#0e1420');
   cx.fillStyle='#e6ebf5';cx.font='bold 13px monospace';cx.textAlign='center';cx.fillText('PIPELINE: Trend Scout > Prediction > Copywriting > Review (scored with Psychology) > Sujay yes/no',W/2,28);
-  tiny('Every desk is a real Instinct agent. Green = working now, grey = off. Nothing is simulated.',W/2,46,'#7f8ba3');
+  tiny('Every desk is a real Instinct agent. Green = working now, grey = off or merged into its lead. Nothing is simulated.',W/2,46,'#7f8ba3');
   const BL='rgba(122,167,255,.9)',YL='rgba(251,191,36,.9)',GR='rgba(74,222,128,.9)';
   // arrows between rooms
   for(let i=0;i<3;i++){const y1=BY(i)+BH+2,y2=BY(i+1)-2;arrow(BX+120,y1,BX+120,y2,BL)}
@@ -105,15 +105,15 @@ function drawRooms(o,t){
     cx.strokeStyle=col;cx.lineWidth=3;cx.strokeRect(BX+1,y0+1,BW-2,BH-2);
     rect(BX,y0,BW,24,nOn?'#17382a':'#1c2232');
     cx.fillStyle='#e6ebf5';cx.font='bold 12px monospace';cx.textAlign='left';cx.fillText(rm.title,BX+10,y0+16);
-    cx.textAlign='right';cx.fillStyle=col;cx.fillText(nOn+' of '+ag.length+' working',BX+BW-10,y0+16);
+    cx.textAlign='right';cx.fillStyle=col;cx.fillText(nOn+' of '+nLive+' working',BX+BW-10,y0+16);
     ag.forEach((a,k)=>{
       const dx=DX(k),on=a.state==='active',wait=a.state==='standing_by',c=on?'#4ade80':wait?'#fbbf24':'#7f8ba3';
       if(a.key===sel){cx.strokeStyle='#3b6cff';cx.lineWidth=2;cx.strokeRect(dx-64,y0+28,128,BH-32)}
       deskArt(dx,y0+32,a,t,0.72);
-      if(!on&&!wait){cx.fillStyle='rgba(5,8,14,.5)';cx.fillRect(dx-60,y0+30,120,80)}
+      if(!on&&!wait){cx.fillStyle=a.state==='merged'?'rgba(5,8,14,.65)':'rgba(5,8,14,.5)';cx.fillRect(dx-60,y0+30,120,80)}
       cx.textAlign='center';cx.fillStyle=on?'#e6ebf5':'#8a96ad';cx.font='bold 11px monospace';cx.fillText(a.role.length>17?a.role.slice(0,16)+'.':a.role,dx,y0+122);
-      cx.fillStyle=c;cx.font='bold 10px monospace';cx.fillText(on?'WORKING':wait?'STANDING BY':'OFF',dx,y0+135);
-      const dn=on?(a.doing||'active'):wait?'waiting':'idle';cx.fillStyle=on?'#9fb3d9':'#6b7690';cx.font='9px monospace';cx.fillText(dn.length>22?dn.slice(0,21)+'.':dn,dx,y0+148);
+      cx.fillStyle=c;cx.font='bold 10px monospace';cx.fillText(on?'WORKING':wait?'STANDING BY':a.state==='merged'?'MERGED':'OFF',dx,y0+135);
+      const dn=on?(a.doing||'active'):wait?'waiting':a.state==='merged'?'into team lead':'idle';cx.fillStyle=on?'#9fb3d9':'#6b7690';cx.font='9px monospace';cx.fillText(dn.length>22?dn.slice(0,21)+'.':dn,dx,y0+148);
       cx.fillStyle='#6b7690';cx.fillText(a.last_active?'as of '+IST(a.last_active):'',dx,y0+160);
     });
   });
@@ -137,17 +137,17 @@ cv.addEventListener('click',e=>{const o=office();if(!o)return;const r=cv.getBoun
   const ag=agentsOf(o),lay=layout(ag.length);let best=-1,bd=1e9;lay.forEach((L,i)=>{const d=Math.hypot(mx-L.x,my-(L.y+60));if(d<bd){bd=d;best=i}});
   if(bd<90){sel=ag[best].key;render()}});
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-const SL={active:'Working now',standing_by:'Standing by',off:'Off'};
+const SL={active:'Working now',standing_by:'Standing by',off:'Off',merged:'Merged into lead'};
 function render(){
   const ist=IST(new Date().toISOString());document.getElementById('clock').textContent=ist+' IST'+(DATA?' · data built '+IST(DATA.generated_at)+' IST':'');
   if(!DATA){document.getElementById('polled').textContent=err?'Data load failed ('+err+').':'';return}
   const o=office();
-  document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.length})</button>`).join('');
+  document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.filter(k=>DATA.agents[k].state!=='merged').length})</button>`).join('');
   document.getElementById('oname').textContent=o.title;document.getElementById('odesc').textContent=o.desc;
   const ag=agentsOf(o);
   if(!ag.find(a=>a.key===sel))sel=ag.length?ag[0].key:null;
   const cnt=s=>ag.filter(a=>a.state===s).length;
-  document.getElementById('stats').innerHTML=`<div class="stat"><b>${ag.length}</b><span>real agents</span></div><div class="stat"><b>${cnt('active')}</b><span>working now</span></div><div class="stat"><b>${cnt('standing_by')}</b><span>standing by</span></div><div class="stat"><b>${cnt('off')}</b><span>off</span></div>`;
+  document.getElementById('stats').innerHTML=`<div class="stat"><b>${ag.filter(a=>a.state!=='merged').length}</b><span>real agents${cnt('merged')?' ('+cnt('merged')+' merged into leads)':''}</span></div><div class="stat"><b>${cnt('active')}</b><span>working now</span></div><div class="stat"><b>${cnt('standing_by')}</b><span>standing by</span></div><div class="stat"><b>${cnt('off')}</b><span>off</span></div>`;
   document.getElementById('roster').innerHTML=ag.length?ag.map(a=>`<div class="card ${a.key===sel?'sel':''} ${a.state==='off'?'offc':''}" data-k="${a.key}"><div class="n"><b><span class="dot ${a.state==='active'?'on':a.state==='standing_by'?'wait':'off'}"></span>${esc(a.role)}</b><span class="tag real">${SL[a.state]}</span></div><div class="r">${esc(a.name)}</div><div class="t">${esc(a.status)}</div><div class="asof">${esc(asOf(a.status_as_of))}</div>${a.roles?`<div class="links">${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div>`:''}</div>`).join(''):`<div class="empty">This office is off. No agent exists for it right now, and nothing is simulated to fill it.</div>`;
   const a=ag.find(x=>x.key===sel);
   document.getElementById('agentpanel').innerHTML=a?`<h3>${esc(a.role)}</h3><div class="r" style="color:#7f8ba3;font-size:12px">${esc(a.name)}</div><p>${esc(a.about)}</p>${a.roles?`<div class="links">5 roles: ${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div><div style="font-size:11px;color:#7f8ba3;margin:4px 0 8px">${esc(a.roles_note||'')}</div>`:''}<div>${esc(a.status)} <small style="color:#7f8ba3">${esc(asOf(a.status_as_of))}</small></div>`+
