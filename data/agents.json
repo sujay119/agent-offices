@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:11:21+05:30",
+ "generated_at": "2026-12-05T17:19:38+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -52,11 +52,13 @@
   {
    "id": "twitter",
    "title": "Twitter Company",
-   "desc": "Viral content team for Sujay's Twitter account: trend research, viral prediction and guerrilla writing.",
+   "desc": "Pipeline: Research, then Prediction, then Copywriting, then Review (scored together with Psychology & Distribution), then Sujay's yes or no, relayed by main. Nothing posts without his approval.",
    "agents": [
     "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
     "agent-01M9303ZM0VP7Z147S6G1FCQSP",
-    "agent-01M930412KNAVEKCBKEDWZ1ABY"
+    "agent-01M930412KNAVEKCBKEDWZ1ABY",
+    "agent-01M930HC041GRJ6P5GW24DGZSH",
+    "agent-01M930JG7B9NARP95ZC0J81JMZ"
    ]
   },
   {
@@ -568,6 +570,33 @@
    "status_as_of": "2026-12-05T00:07:51+05:30",
    "links": []
   },
+  "agent-01M930JG7B9NARP95ZC0J81JMZ": {
+   "id": "agent-01M930JG7B9NARP95ZC0J81JMZ",
+   "key": "agent-01M930JG7B9NARP95ZC0J81JMZ",
+   "name": "Psychology and distribution team",
+   "role": "Team 5: Psychology & Distribution",
+   "about": "Judges each draft on how a scroller's brain and attention react, which emotional triggers work without tripping mute signals, the best format mix and distribution channels. Scores drafts with the Review team.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:19:27+05:30",
+   "next_wake": "2026-12-06T11:00:00+05:30",
+   "status": "Working now. Last activity today 17:19 IST.",
+   "status_as_of": "2026-12-05T17:19:27+05:30",
+   "links": [
+    {
+     "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
+     "label": "scores drafts with Review"
+    }
+   ],
+   "roles": [
+    "Brain patterns",
+    "Attention-span fit",
+    "Emotional triggers",
+    "Format mix",
+    "Distribution channels"
+   ],
+   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
+  },
   "agent-01M92NYXTW5F16FZDCP0E2RM3A": {
    "id": "agent-01M92NYXTW5F16FZDCP0E2RM3A",
    "key": "agent-01M92NYXTW5F16FZDCP0E2RM3A",
@@ -604,10 +633,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-05T17:11:21+05:30",
+   "last_active": "2026-12-05T17:19:38+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 17:11 IST.",
-   "status_as_of": "2026-12-05T17:11:21+05:30",
+   "status": "Working now. Last activity today 17:19 IST.",
+   "status_as_of": "2026-12-05T17:19:38+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -623,57 +652,113 @@
    "id": "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
    "key": "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
    "name": "Twitter viral content company",
-   "role": "Trend Scout",
-   "about": "Runs the Twitter content company: researches what is actually going viral on X (launchvideo.com and other creators), sets up the team and drafts 2 posts a day for Sujay. Nothing posts without his approval.",
+   "role": "Team 1: Research",
+   "about": "Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators) and compiles it for the next team.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-05T17:11:21+05:30",
+   "last_active": "2026-12-05T17:19:38+05:30",
    "next_wake": "2026-12-06T09:30:00+05:30",
-   "status": "Working now. Last activity today 17:11 IST.",
-   "status_as_of": "2026-12-05T17:11:21+05:30",
+   "status": "Working now. Last activity today 17:19 IST.",
+   "status_as_of": "2026-12-05T17:19:38+05:30",
    "links": [
     {
      "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
-     "label": "shares trend research"
-    },
-    {
-     "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
-     "label": "shares trend research"
+     "label": "hands off to the next team"
     }
-   ]
+   ],
+   "roles": [
+    "Scroller",
+    "Researcher",
+    "Post cracker",
+    "Ideator",
+    "Compiler"
+   ],
+   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
   },
   "agent-01M9303ZM0VP7Z147S6G1FCQSP": {
    "id": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
    "key": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
    "name": "Viral prediction analyst",
-   "role": "Viral prediction analyst",
-   "about": "Studies what the X algorithm amplifies and predicts which topics in Sujay's niche (startups and open-source AI) will go viral in the next 24 to 48 hours. Reports daily.",
+   "role": "Team 2: Prediction",
+   "about": "Predicts which topics in Sujay's niche (startups, open-source AI) will go viral in the next 24 to 48 hours, scored on five angles.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-05T17:11:19+05:30",
+   "last_active": "2026-12-05T17:18:36+05:30",
    "next_wake": "2026-12-06T09:45:00+05:30",
-   "status": "Working now. Last activity today 17:11 IST.",
-   "status_as_of": "2026-12-05T17:11:19+05:30",
+   "status": "Working now. Last activity today 17:18 IST.",
+   "status_as_of": "2026-12-05T17:18:36+05:30",
    "links": [
     {
      "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
-     "label": "shares predictions"
+     "label": "hands off to the next team"
     }
-   ]
+   ],
+   "roles": [
+    "Virality",
+    "Company fit",
+    "Timing",
+    "Audience",
+    "Risk"
+   ],
+   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
+  },
+  "agent-01M930HC041GRJ6P5GW24DGZSH": {
+   "id": "agent-01M930HC041GRJ6P5GW24DGZSH",
+   "key": "agent-01M930HC041GRJ6P5GW24DGZSH",
+   "name": "Viral review council",
+   "role": "Team 4: Review",
+   "about": "Reviews every draft before it reaches Sujay. Approves with a score or sends back precise fixes. Nothing reaches him without passing.",
+   "office": "twitter",
+   "state": "active",
+   "last_active": "2026-12-05T17:19:35+05:30",
+   "next_wake": "2026-12-06T11:15:00+05:30",
+   "status": "Working now. Last activity today 17:19 IST.",
+   "status_as_of": "2026-12-05T17:19:35+05:30",
+   "links": [
+    {
+     "to": "agent-01M930JG7B9NARP95ZC0J81JMZ",
+     "label": "sends drafts to be scored with Psychology"
+    },
+    {
+     "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+     "label": "approved drafts go to main, then to Sujay for yes or no"
+    }
+   ],
+   "roles": [
+    "Hook",
+    "Virality",
+    "Fit",
+    "Facts",
+    "Polish"
+   ],
+   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
   },
   "agent-01M930412KNAVEKCBKEDWZ1ABY": {
    "id": "agent-01M930412KNAVEKCBKEDWZ1ABY",
    "key": "agent-01M930412KNAVEKCBKEDWZ1ABY",
    "name": "Guerrilla content writer",
-   "role": "Guerrilla content writer",
-   "about": "Studies real guerrilla marketing on X by startup founders and open-source AI builders, then drafts 2 posts a day from the scout's and predictor's research. Nothing posts without approval.",
+   "role": "Team 3: Copywriting",
+   "about": "Writes the daily 2 post drafts in a guerrilla marketing style from the research and predictions.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-05T17:11:19+05:30",
-   "next_wake": "2026-12-06T11:30:00+05:30",
-   "status": "Working now. Last activity today 17:11 IST.",
-   "status_as_of": "2026-12-05T17:11:19+05:30",
-   "links": []
+   "last_active": "2026-12-05T17:18:55+05:30",
+   "next_wake": "2026-12-06T10:45:00+05:30",
+   "status": "Working now. Last activity today 17:18 IST.",
+   "status_as_of": "2026-12-05T17:18:55+05:30",
+   "links": [
+    {
+     "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
+     "label": "hands off to the next team"
+    }
+   ],
+   "roles": [
+    "Image prompts",
+    "Company combiner",
+    "Drafter",
+    "Comparator",
+    "Verifier"
+   ],
+   "roles_note": "These 5 roles run inside this one agent. They are not separate agents."
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
    "id": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -683,10 +768,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-05T17:11:12+05:30",
+   "last_active": "2026-12-05T17:19:38+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 17:11 IST.",
-   "status_as_of": "2026-12-05T17:11:12+05:30",
+   "status": "Working now. Last activity today 17:19 IST.",
+   "status_as_of": "2026-12-05T17:19:38+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -710,14 +795,14 @@
     },
     {
      "to": "agent-01M92ZVH9J9FM7K12ACDE5HCR1",
-     "label": "delegates the Twitter company"
+     "label": "starts the pipeline"
     }
    ]
   }
  },
  "feed": [
   {
-   "at": "2026-12-05T17:11:21+05:30",
+   "at": "2026-12-05T17:19:38+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
