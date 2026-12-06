@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:13:27+05:30",
+ "generated_at": "2026-12-07T00:15:49+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,8 +131,8 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M93PVX2337B2G3MPCGXJR32K",
     "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
@@ -195,7 +195,7 @@
    "state": "standing_by",
    "last_active": "2026-12-06T21:39:59+05:30",
    "next_wake": "2026-12-07T05:31:33+05:30",
-   "status": "Standing by. Next run Mon 07 Dec 05:31 IST.",
+   "status": "Standing by. Next run today 05:31 IST.",
    "status_as_of": "2026-12-06T21:39:59+05:30",
    "links": []
   },
@@ -293,7 +293,7 @@
    "state": "standing_by",
    "last_active": "2026-12-06T09:21:48+05:30",
    "next_wake": "2026-12-07T09:15:00+05:30",
-   "status": "Dec 6 batch delivered: 18 contacts (4 junior-fit with live new-grad-ok roles incl. Zatanna + Verdun, 14 exploratory YC F26 founders), zero Apollo credits, PDF 7 pages. Next re-verifications: Dec 2 leads Dec 7, Dec 4 leads Dec 9.  Next run Mon 07 Dec 09:15 IST.",
+   "status": "Dec 6 batch delivered: 18 contacts (4 junior-fit with live new-grad-ok roles incl. Zatanna + Verdun, 14 exploratory YC F26 founders), zero Apollo credits, PDF 7 pages. Next re-verifications: Dec 2 leads Dec 7, Dec 4 leads Dec 9.  Next run today 09:15 IST.",
    "status_as_of": "2026-12-06T09:18:57+05:30",
    "links": [
     {
@@ -326,7 +326,7 @@
    "state": "standing_by",
    "last_active": "2026-12-06T11:59:27+05:30",
    "next_wake": "2026-12-07T11:00:00+05:30",
-   "status": "Standing by. Next run Mon 07 Dec 11:00 IST.",
+   "status": "Standing by. Next run today 11:00 IST.",
    "status_as_of": "2026-12-06T11:59:27+05:30",
    "links": [
     {
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T22:13:27+05:30",
+   "last_active": "2026-12-07T00:15:49+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 22:13 IST.",
-   "status_as_of": "2026-12-06T22:13:27+05:30",
+   "status": "Working now. Last activity today 00:15 IST.",
+   "status_as_of": "2026-12-07T00:15:49+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -458,7 +458,7 @@
    "state": "standing_by",
    "last_active": "2026-12-06T15:11:21+05:30",
    "next_wake": "2026-12-07T09:30:00+05:30",
-   "status": "Standing by. Next run Mon 07 Dec 09:30 IST.",
+   "status": "Standing by. Next run today 09:30 IST.",
    "status_as_of": "2026-12-06T15:11:21+05:30",
    "links": [
     {
@@ -643,7 +643,7 @@
    "state": "standing_by",
    "last_active": "2026-12-06T10:34:13+05:30",
    "next_wake": "2026-12-07T10:00:00+05:30",
-   "status": "Standing by. Next run Mon 07 Dec 10:00 IST.",
+   "status": "Standing by. Next run today 10:00 IST.",
    "status_as_of": "2026-12-06T10:34:13+05:30",
    "links": [
     {
@@ -663,7 +663,7 @@
    "state": "standing_by",
    "last_active": "2026-12-06T11:46:52+05:30",
    "next_wake": "2026-12-07T11:15:00+05:30",
-   "status": "Standing by. Next run Mon 07 Dec 11:15 IST.",
+   "status": "Standing by. Next run today 11:15 IST.",
    "status_as_of": "2026-12-06T11:46:52+05:30",
    "links": [
     {
@@ -717,7 +717,7 @@
    "state": "standing_by",
    "last_active": "2026-12-06T11:54:59+05:30",
    "next_wake": "2026-12-07T10:45:00+05:30",
-   "status": "Standing by. Next run Mon 07 Dec 10:45 IST.",
+   "status": "Standing by. Next run today 10:45 IST.",
    "status_as_of": "2026-12-06T11:54:59+05:30",
    "links": [
     {
@@ -751,7 +751,7 @@
    "state": "off",
    "last_active": "2026-12-06T01:07:02+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 01:07 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sun 06 Dec 01:07 IST.",
    "status_as_of": "2026-12-06T01:07:02+05:30",
    "links": []
   },
@@ -765,7 +765,7 @@
    "state": "off",
    "last_active": "2026-12-06T04:25:50+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 04:25 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Sun 06 Dec 04:25 IST.",
    "status_as_of": "2026-12-06T04:25:50+05:30",
    "links": []
   },
@@ -961,11 +961,11 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "standing_by",
-   "last_active": "2026-12-06T21:14:12+05:30",
+   "state": "active",
+   "last_active": "2026-12-07T00:07:37+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 21:14 IST.",
-   "status_as_of": "2026-12-06T21:14:12+05:30",
+   "status": "Working now. Last activity today 00:07 IST.",
+   "status_as_of": "2026-12-07T00:07:37+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T22:13:27+05:30",
+   "at": "2026-12-07T00:15:49+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
