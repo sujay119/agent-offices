@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:15:49+05:30",
+ "generated_at": "2026-12-07T00:49:31+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T00:15:49+05:30",
+   "last_active": "2026-12-07T00:49:31+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 00:15 IST.",
-   "status_as_of": "2026-12-07T00:15:49+05:30",
+   "status": "Working now. Last activity today 00:49 IST.",
+   "status_as_of": "2026-12-07T00:49:31+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -961,10 +961,10 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-07T00:07:37+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 00:07 IST.",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 00:07 IST.",
    "status_as_of": "2026-12-07T00:07:37+05:30",
    "links": [
     {
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-07T00:15:49+05:30",
+   "at": "2026-12-07T00:49:31+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
