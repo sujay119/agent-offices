@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:43:20+05:30",
+ "generated_at": "2026-12-06T22:13:27+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -192,10 +192,10 @@
    "role": "Proactive follow-ups",
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-06T21:39:59+05:30",
    "next_wake": "2026-12-07T05:31:33+05:30",
-   "status": "Working now. Last activity today 21:39 IST.",
+   "status": "Standing by. Next run Mon 07 Dec 05:31 IST.",
    "status_as_of": "2026-12-06T21:39:59+05:30",
    "links": []
   },
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T21:43:20+05:30",
+   "last_active": "2026-12-06T22:13:27+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 21:43 IST.",
-   "status_as_of": "2026-12-06T21:43:20+05:30",
+   "status": "Working now. Last activity today 22:13 IST.",
+   "status_as_of": "2026-12-06T22:13:27+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T21:43:20+05:30",
+   "at": "2026-12-06T22:13:27+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
