@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:28:14+05:30",
+ "generated_at": "2026-12-06T10:58:52+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T10:28:14+05:30",
+   "last_active": "2026-12-06T10:58:52+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:28 IST.",
-   "status_as_of": "2026-12-06T10:28:14+05:30",
+   "status": "Working now. Last activity today 10:58 IST.",
+   "status_as_of": "2026-12-06T10:58:52+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -641,17 +641,17 @@
    "about": "Team 2 lead. Predicts which topics in Sujay's niche (startups, open-source AI) will go viral in the next 24 to 48 hours and ranks the candidates.",
    "office": "twitter",
    "state": "standing_by",
-   "last_active": "2026-12-06T10:05:42+05:30",
-   "next_wake": "2026-12-06T09:45:00+05:30",
-   "status": "Standing by. Next run today 09:45 IST.",
-   "status_as_of": "2026-12-06T10:05:42+05:30",
+   "last_active": "2026-12-06T10:34:13+05:30",
+   "next_wake": "2026-12-07T10:00:00+05:30",
+   "status": "Standing by. Next run Mon 07 Dec 10:00 IST.",
+   "status_as_of": "2026-12-06T10:34:13+05:30",
    "links": [
     {
      "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
      "label": "hands off to the next team"
     }
    ],
-   "doing": "sending a report"
+   "doing": "running a command"
   },
   "agent-01M930HC041GRJ6P5GW24DGZSH": {
    "id": "agent-01M930HC041GRJ6P5GW24DGZSH",
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T10:28:14+05:30",
+   "at": "2026-12-06T10:58:52+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
