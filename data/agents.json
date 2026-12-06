@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:02:53+05:30",
+ "generated_at": "2026-12-06T14:34:41+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T14:02:53+05:30",
+   "last_active": "2026-12-06T14:34:41+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 14:02 IST.",
-   "status_as_of": "2026-12-06T14:02:53+05:30",
+   "status": "Working now. Last activity today 14:34 IST.",
+   "status_as_of": "2026-12-06T14:34:41+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T14:02:53+05:30",
+   "at": "2026-12-06T14:34:41+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
