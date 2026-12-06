@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:57:34+05:30",
+ "generated_at": "2026-12-06T10:28:14+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-06T09:57:34+05:30",
+   "last_active": "2026-12-06T10:28:14+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 09:57 IST.",
-   "status_as_of": "2026-12-06T09:57:34+05:30",
+   "status": "Working now. Last activity today 10:28 IST.",
+   "status_as_of": "2026-12-06T10:28:14+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -455,18 +455,18 @@
    "role": "Trend Scout (lead)",
    "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
-   "state": "active",
-   "last_active": "2026-12-06T09:57:28+05:30",
-   "next_wake": "2026-12-06T09:30:00+05:30",
-   "status": "Working now: running a command. Last activity today 09:57 IST.",
-   "status_as_of": "2026-12-06T09:57:28+05:30",
+   "state": "standing_by",
+   "last_active": "2026-12-06T10:14:08+05:30",
+   "next_wake": "2026-12-06T15:00:00+05:30",
+   "status": "Standing by. Next run today 15:00 IST.",
+   "status_as_of": "2026-12-06T10:14:08+05:30",
    "links": [
     {
      "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
      "label": "hands off to the next team"
     }
    ],
-   "doing": "running a command"
+   "doing": "sending a report"
   },
   "agent-01M9314S34XYDMJ4TM5Q6AAD4A": {
    "id": "agent-01M9314S34XYDMJ4TM5Q6AAD4A",
@@ -641,10 +641,10 @@
    "about": "Team 2 lead. Predicts which topics in Sujay's niche (startups, open-source AI) will go viral in the next 24 to 48 hours and ranks the candidates.",
    "office": "twitter",
    "state": "standing_by",
-   "last_active": "2026-12-05T17:55:21+05:30",
+   "last_active": "2026-12-06T10:05:42+05:30",
    "next_wake": "2026-12-06T09:45:00+05:30",
    "status": "Standing by. Next run today 09:45 IST.",
-   "status_as_of": "2026-12-05T17:55:21+05:30",
+   "status_as_of": "2026-12-06T10:05:42+05:30",
    "links": [
     {
      "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
@@ -962,10 +962,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "standing_by",
-   "last_active": "2026-12-06T09:40:32+05:30",
+   "last_active": "2026-12-06T10:18:03+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 09:40 IST.",
-   "status_as_of": "2026-12-06T09:40:32+05:30",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 10:18 IST.",
+   "status_as_of": "2026-12-06T10:18:03+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-06T09:57:34+05:30",
+   "at": "2026-12-06T10:28:14+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
