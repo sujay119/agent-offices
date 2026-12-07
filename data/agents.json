@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:34:57+05:30",
+ "generated_at": "2026-12-07T21:42:42+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,8 +131,8 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M97R7F09QH8MECGFTCWY0P1P",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M93PVX2337B2G3MPCGXJR32K",
@@ -193,11 +193,11 @@
    "role": "Proactive follow-ups",
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
-   "state": "standing_by",
-   "last_active": "2026-12-07T13:38:17+05:30",
-   "next_wake": "2026-12-07T21:32:13+05:30",
-   "status": "Standing by. Next run today 21:32 IST.",
-   "status_as_of": "2026-12-07T13:38:17+05:30",
+   "state": "active",
+   "last_active": "2026-12-07T21:39:28+05:30",
+   "next_wake": "2026-12-08T05:32:29+05:30",
+   "status": "Working now. Last activity today 21:39 IST.",
+   "status_as_of": "2026-12-07T21:39:28+05:30",
    "links": []
   },
   "agent-01M61QPQTEA9A6VZQ4R31AFNS0": {
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T15:34:57+05:30",
+   "last_active": "2026-12-07T21:42:42+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 15:34 IST.",
-   "status_as_of": "2026-12-07T15:34:57+05:30",
+   "status": "Working now. Last activity today 21:42 IST.",
+   "status_as_of": "2026-12-07T21:42:42+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-07T15:34:57+05:30",
+   "at": "2026-12-07T21:42:42+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
