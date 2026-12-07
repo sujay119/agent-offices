@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:36:05+05:30",
+ "generated_at": "2026-12-07T14:03:01+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,9 +131,9 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M97R7F09QH8MECGFTCWY0P1P",
-    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+    "agent-01M97R7F09QH8MECGFTCWY0P1P",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M93PVX2337B2G3MPCGXJR32K",
     "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
@@ -193,11 +193,11 @@
    "role": "Proactive follow-ups",
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
-   "state": "active",
-   "last_active": "2026-12-07T13:32:14+05:30",
+   "state": "standing_by",
+   "last_active": "2026-12-07T13:38:17+05:30",
    "next_wake": "2026-12-07T21:32:13+05:30",
-   "status": "Working now. Last activity today 13:32 IST.",
-   "status_as_of": "2026-12-07T13:32:14+05:30",
+   "status": "Standing by. Next run today 21:32 IST.",
+   "status_as_of": "2026-12-07T13:38:17+05:30",
    "links": []
   },
   "agent-01M61QPQTEA9A6VZQ4R31AFNS0": {
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T13:36:05+05:30",
+   "last_active": "2026-12-07T14:03:01+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:36 IST.",
-   "status_as_of": "2026-12-07T13:36:05+05:30",
+   "status": "Working now. Last activity today 14:03 IST.",
+   "status_as_of": "2026-12-07T14:03:01+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -777,11 +777,11 @@
    "role": "Sellbird operator",
    "about": "Standing operator for Sellbird, the open-source outreach tool installed for Sujay. Runs and maintains the Vadsen client-outreach components, carrying on from the previous setup agent.",
    "office": "core",
-   "state": "active",
-   "last_active": "2026-12-07T13:36:05+05:30",
+   "state": "off",
+   "last_active": "2026-12-07T13:36:06+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:36 IST.",
-   "status_as_of": "2026-12-07T13:36:05+05:30",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 13:36 IST.",
+   "status_as_of": "2026-12-07T13:36:06+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -976,11 +976,11 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "active",
-   "last_active": "2026-12-07T13:36:00+05:30",
+   "state": "standing_by",
+   "last_active": "2026-12-07T13:37:42+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:36 IST.",
-   "status_as_of": "2026-12-07T13:36:00+05:30",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 13:37 IST.",
+   "status_as_of": "2026-12-07T13:37:42+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-07T13:36:05+05:30",
+   "at": "2026-12-07T14:03:01+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
