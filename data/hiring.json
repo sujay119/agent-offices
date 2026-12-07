@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "note": "Real contacts from the daily hiring-contacts pipeline. Emails masked. Each was verified on a public source page the day it was added.",
   "days": {
     "2026-11-24": 48,
@@ -14,9 +14,10 @@
     "2026-12-03": 4,
     "2026-12-04": 17,
     "2026-12-05": 16,
-    "2026-12-06": 18
+    "2026-12-06": 18,
+    "2026-12-07": 13
   },
-  "total": 178,
+  "total": 191,
   "contacts": [
     {
       "date": "2026-11-24",
@@ -1797,6 +1798,136 @@
       "loc": "San Francisco, US",
       "source": "https://pypi.org/project/harness-use/",
       "category": "core"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Charlie Jessett",
+      "company": "Streamline Systems",
+      "role": "Founder/CEO",
+      "email": "c***@streamlinesystems.ltd",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/streamline-systems",
+      "category": "core"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Janak Sunil",
+      "company": "Specific Labs",
+      "role": "Founder/CEO",
+      "email": "j***@withspecific.com",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/specific-labs",
+      "category": "core"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Joel Santiago-Baretti",
+      "company": "Kairox Systems",
+      "role": "Founder/CEO",
+      "email": "j***@kairoxsys.com",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/kairox-systems",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Sam Cogan",
+      "company": "ChemPilot.ai",
+      "role": "Founder/CEO",
+      "email": "s***@chempilot.ai",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/chempilotai",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Joseph Risson",
+      "company": "Viraj Aero",
+      "role": "Founder/CEO",
+      "email": "j***@viraj-aero.com",
+      "loc": "France (per company description)",
+      "source": "https://www.ycombinator.com/companies/viraj-aero",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Mathilde Bouilloux",
+      "company": "Viraj Aero",
+      "role": "Co-founder",
+      "email": "m***@viraj-aero.com",
+      "loc": "France (per company description)",
+      "source": "https://www.ycombinator.com/companies/viraj-aero",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Diva Shah",
+      "company": "Evardi",
+      "role": "Founder/CEO",
+      "email": "d***@evardi.ai",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/evardi",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Nooshin Behroyan",
+      "company": "HillStar",
+      "role": "Founder/CEO",
+      "email": "n***@hillstar.ai",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/hillstar",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "David Miller",
+      "company": "Melty",
+      "role": "Founder",
+      "email": "d***@melty.gg",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/melty-gg",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Yudai Matsuoka",
+      "company": "Asakana",
+      "role": "Founder/President",
+      "email": "y***@asakana.co",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/asakana",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Shirley (Shiyi) Peng",
+      "company": "AnyAlpha",
+      "role": "Founder/CEO",
+      "email": "s***@anyalpha.ai",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/anyalpha",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Vincent Chen",
+      "company": "Panta",
+      "role": "Founder/CEO",
+      "email": "v***@pantainsure.com",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/panta",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Kazel Koh",
+      "company": "Collar",
+      "role": "Founder/CEO",
+      "email": "k***@usecollarai.com",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/collar",
+      "category": "exploratory"
     }
   ]
 }
