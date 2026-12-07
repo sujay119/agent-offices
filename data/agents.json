@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:31:07+05:30",
+ "generated_at": "2026-12-07T13:32:39+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,8 +131,9 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+    "agent-01M97R7F09QH8MECGFTCWY0P1P",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M93PVX2337B2G3MPCGXJR32K",
     "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
@@ -192,11 +193,11 @@
    "role": "Proactive follow-ups",
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
-   "state": "standing_by",
-   "last_active": "2026-12-07T05:56:33+05:30",
-   "next_wake": "2026-12-07T13:31:49+05:30",
-   "status": "Standing by. Next run today 13:31 IST.",
-   "status_as_of": "2026-12-07T05:56:33+05:30",
+   "state": "active",
+   "last_active": "2026-12-07T13:32:14+05:30",
+   "next_wake": "2026-12-07T21:32:13+05:30",
+   "status": "Working now. Last activity today 13:32 IST.",
+   "status_as_of": "2026-12-07T13:32:14+05:30",
    "links": []
   },
   "agent-01M61QPQTEA9A6VZQ4R31AFNS0": {
@@ -418,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T12:31:07+05:30",
+   "last_active": "2026-12-07T13:32:39+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 12:31 IST.",
-   "status_as_of": "2026-12-07T12:31:07+05:30",
+   "status": "Working now. Last activity today 13:32 IST.",
+   "status_as_of": "2026-12-07T13:32:39+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -769,6 +770,20 @@
    "status_as_of": "2026-12-06T04:25:50+05:30",
    "links": []
   },
+  "agent-01M97R7F09QH8MECGFTCWY0P1P": {
+   "id": "agent-01M97R7F09QH8MECGFTCWY0P1P",
+   "key": "agent-01M97R7F09QH8MECGFTCWY0P1P",
+   "name": "Sellbird operator",
+   "role": "Sellbird operator",
+   "about": "Standing operator for Sellbird, the open-source outreach tool installed for Sujay. Runs and maintains the Vadsen client-outreach components, carrying on from the previous setup agent.",
+   "office": "core",
+   "state": "active",
+   "last_active": "2026-12-07T13:32:34+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 13:32 IST.",
+   "status_as_of": "2026-12-07T13:32:34+05:30",
+   "links": []
+  },
   "sellbird-scout": {
    "id": "sellbird-scout",
    "key": "sellbird-scout",
@@ -961,11 +976,11 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "standing_by",
-   "last_active": "2026-12-07T11:07:58+05:30",
+   "state": "active",
+   "last_active": "2026-12-07T13:30:34+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 11:07 IST.",
-   "status_as_of": "2026-12-07T11:07:58+05:30",
+   "status": "Working now. Last activity today 13:30 IST.",
+   "status_as_of": "2026-12-07T13:30:34+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -996,9 +1011,14 @@
  },
  "feed": [
   {
-   "at": "2026-12-07T12:31:07+05:30",
+   "at": "2026-12-07T13:32:39+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
+  },
+  {
+   "at": "2026-12-07T13:02:04+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "13:02: he replied to the knock, Dec 7 PDF delivered (13 contacts, dashboard total 191). Next batch wake Dec 8 09:40."
   },
   {
    "at": "2026-12-07T09:24:09+05:30",
@@ -1029,11 +1049,6 @@
    "at": "2026-12-04T09:23:38+05:30",
    "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
    "text": "Dec 4 batch delivered 09:23: 17 contacts (Spine, Preload, horizontal. junior-fit; 14 YC F26 exploratory). New tactic: newly-launched YC pages via web search, better yield."
-  },
-  {
-   "at": "2026-12-03T09:21:52+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Dec 3 batch delivered 09:21 (4 emails: Sphere junior-fit, Flint limited, Drafted + Vellum exploratory). Post-workbook phase: re-verify old leads + new YC launches."
   }
  ]
 }
