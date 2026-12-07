@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T10:28:27+05:30",
+ "generated_at": "2026-12-07T11:29:42+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -418,10 +418,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T10:28:27+05:30",
+   "last_active": "2026-12-07T11:29:42+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:28 IST.",
-   "status_as_of": "2026-12-07T10:28:27+05:30",
+   "status": "Working now. Last activity today 11:29 IST.",
+   "status_as_of": "2026-12-07T11:29:42+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -715,10 +715,10 @@
    "about": "Team 3 lead. Writes the daily 2 post drafts in a guerrilla marketing style from the research and prediction ranking.",
    "office": "twitter",
    "state": "standing_by",
-   "last_active": "2026-12-06T11:54:59+05:30",
-   "next_wake": "2026-12-07T10:45:00+05:30",
-   "status": "Standing by. Next run today 10:45 IST.",
-   "status_as_of": "2026-12-06T11:54:59+05:30",
+   "last_active": "2026-12-07T11:07:57+05:30",
+   "next_wake": "2026-12-08T10:45:00+05:30",
+   "status": "Standing by. Next run Tue 08 Dec 10:45 IST.",
+   "status_as_of": "2026-12-07T11:07:57+05:30",
    "links": [
     {
      "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
@@ -962,10 +962,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "standing_by",
-   "last_active": "2026-12-07T10:04:26+05:30",
+   "last_active": "2026-12-07T11:07:58+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 10:04 IST.",
-   "status_as_of": "2026-12-07T10:04:26+05:30",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 11:07 IST.",
+   "status_as_of": "2026-12-07T11:07:58+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -996,7 +996,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-07T10:28:27+05:30",
+   "at": "2026-12-07T11:29:42+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
