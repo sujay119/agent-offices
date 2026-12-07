@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:32:39+05:30",
+ "generated_at": "2026-12-07T13:34:25+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -132,8 +132,8 @@
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
     "agent-01M97R7F09QH8MECGFTCWY0P1P",
-    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M93PVX2337B2G3MPCGXJR32K",
     "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T13:32:39+05:30",
+   "last_active": "2026-12-07T13:34:25+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:32 IST.",
-   "status_as_of": "2026-12-07T13:32:39+05:30",
+   "status": "Working now. Last activity today 13:34 IST.",
+   "status_as_of": "2026-12-07T13:34:25+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -778,10 +778,10 @@
    "about": "Standing operator for Sellbird, the open-source outreach tool installed for Sujay. Runs and maintains the Vadsen client-outreach components, carrying on from the previous setup agent.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T13:32:34+05:30",
+   "last_active": "2026-12-07T13:34:24+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:32 IST.",
-   "status_as_of": "2026-12-07T13:32:34+05:30",
+   "status": "Working now. Last activity today 13:34 IST.",
+   "status_as_of": "2026-12-07T13:34:24+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -791,13 +791,13 @@
    "role": "Scout",
    "about": "Scores prospects 1 to 100 on how well they fit the ideal customer profile (ICP).",
    "office": "sellbird",
-   "state": "awaiting",
-   "last_active": null,
+   "state": "off",
+   "last_active": "2026-12-07T13:34:00+05:30",
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Done for this campaign: prospecting complete - 107 named leads across 174 companies, delivered in 8 PDF batches.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-writer": {
    "id": "sellbird-writer",
@@ -811,8 +811,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Installed. Gmail connected; the remaining signups (Reoon, TinyFish) are in progress by the Sellbird operator.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-sender": {
    "id": "sellbird-sender",
@@ -826,8 +826,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Blocked: sending needs Sujay's per-email approvals and a postal address.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-handler": {
    "id": "sellbird-handler",
@@ -841,8 +841,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Installed. Gmail connected; the remaining signups (Reoon, TinyFish) are in progress by the Sellbird operator.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-analyst": {
    "id": "sellbird-analyst",
@@ -856,8 +856,8 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Installed. Gmail connected; the remaining signups (Reoon, TinyFish) are in progress by the Sellbird operator.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-finder": {
    "id": "sellbird-finder",
@@ -866,13 +866,13 @@
    "role": "Finder",
    "about": "Discovers businesses that match the ICP.",
    "office": "sellbird",
-   "state": "awaiting",
-   "last_active": null,
+   "state": "off",
+   "last_active": "2026-12-07T13:34:00+05:30",
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Done for this campaign: prospecting complete - 107 named leads across 174 companies, delivered in 8 PDF batches.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-profiler": {
    "id": "sellbird-profiler",
@@ -881,13 +881,13 @@
    "role": "Profiler",
    "about": "Reads company websites for buying signals.",
    "office": "sellbird",
-   "state": "awaiting",
-   "last_active": null,
+   "state": "off",
+   "last_active": "2026-12-07T13:34:00+05:30",
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Done for this campaign: prospecting complete - 107 named leads across 174 companies, delivered in 8 PDF batches.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-enrich": {
    "id": "sellbird-enrich",
@@ -896,13 +896,13 @@
    "role": "People / Enrich",
    "about": "Finds the decision makers at each company.",
    "office": "sellbird",
-   "state": "awaiting",
-   "last_active": null,
+   "state": "off",
+   "last_active": "2026-12-07T13:34:00+05:30",
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Done for this campaign: prospecting complete - 107 named leads across 174 companies, delivered in 8 PDF batches.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-verifier": {
    "id": "sellbird-verifier",
@@ -911,13 +911,13 @@
    "role": "Verifier",
    "about": "Verifies email addresses.",
    "office": "sellbird",
-   "state": "awaiting",
-   "last_active": null,
+   "state": "active",
+   "last_active": "2026-12-07T13:34:00+05:30",
    "next_wake": null,
-   "doing": null,
+   "doing": "validating emails through Reoon",
    "links": [],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Working now: validating the 106 pattern-guess emails through Reoon. Results will come as two PDFs (valid and invalid).",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-gate": {
    "id": "sellbird-gate",
@@ -936,8 +936,8 @@
      "label": "approved emails go to the Sender"
     }
    ],
-   "status": "Installed, awaiting Sujay's Gmail and signups.",
-   "status_as_of": "2026-12-06T01:16:00+05:30"
+   "status": "Blocked: sending needs Sujay's per-email approvals and a postal address. Nothing sends without his click.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "sellbird-linkedin": {
    "id": "sellbird-linkedin",
@@ -962,12 +962,12 @@
    "about": "Formats every outreach deliverable (prospect lists, review batches) into clean PDFs for Sujay.",
    "office": "sellbird",
    "state": "active",
-   "last_active": "2026-12-06T01:34:00+05:30",
+   "last_active": "2026-12-07T13:34:00+05:30",
    "next_wake": null,
-   "doing": "producing the first PDF",
+   "doing": "formatting the validation PDFs",
    "links": [],
-   "status": "Working now: producing the first PDF, going out to Sujay (reported by main).",
-   "status_as_of": "2026-12-06T01:34:00+05:30"
+   "status": "Working now: 8 prospecting batch PDFs delivered; the two validation PDFs (valid and invalid) are next.",
+   "status_as_of": "2026-12-07T13:34:00+05:30"
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
    "id": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -977,10 +977,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-07T13:30:34+05:30",
+   "last_active": "2026-12-07T13:34:11+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:30 IST.",
-   "status_as_of": "2026-12-07T13:30:34+05:30",
+   "status": "Working now. Last activity today 13:34 IST.",
+   "status_as_of": "2026-12-07T13:34:11+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-07T13:32:39+05:30",
+   "at": "2026-12-07T13:34:25+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
