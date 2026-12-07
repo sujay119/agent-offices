@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:34:25+05:30",
+ "generated_at": "2026-12-07T13:36:05+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -108,7 +108,7 @@
   {
    "id": "sellbird",
    "title": "Sellbird - Vadsen client outreach",
-   "desc": "Open-source outreach tool installed for Sujay. Each desk is a real Sellbird component, not an Instinct agent. None can run until Sujay's Gmail and signups are connected, and nothing sends without his click.",
+   "desc": "Open-source outreach tool installed for Sujay. Each desk is a real Sellbird component, not an Instinct agent. Gmail is connected and the remaining signups are in progress; nothing sends without his click.",
    "agents": [
     "sellbird-scout",
     "sellbird-writer",
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T13:34:25+05:30",
+   "last_active": "2026-12-07T13:36:05+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:34 IST.",
-   "status_as_of": "2026-12-07T13:34:25+05:30",
+   "status": "Working now. Last activity today 13:36 IST.",
+   "status_as_of": "2026-12-07T13:36:05+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -778,10 +778,10 @@
    "about": "Standing operator for Sellbird, the open-source outreach tool installed for Sujay. Runs and maintains the Vadsen client-outreach components, carrying on from the previous setup agent.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-07T13:34:24+05:30",
+   "last_active": "2026-12-07T13:36:05+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:34 IST.",
-   "status_as_of": "2026-12-07T13:34:24+05:30",
+   "status": "Working now. Last activity today 13:36 IST.",
+   "status_as_of": "2026-12-07T13:36:05+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -977,10 +977,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-07T13:34:11+05:30",
+   "last_active": "2026-12-07T13:36:00+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 13:34 IST.",
-   "status_as_of": "2026-12-07T13:34:11+05:30",
+   "status": "Working now. Last activity today 13:36 IST.",
+   "status_as_of": "2026-12-07T13:36:00+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-07T13:34:25+05:30",
+   "at": "2026-12-07T13:36:05+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
