@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "note": "Real contacts from the daily hiring-contacts pipeline. Emails masked. Each was verified on a public source page the day it was added.",
   "days": {
     "2026-11-24": 48,
@@ -15,9 +15,10 @@
     "2026-12-04": 17,
     "2026-12-05": 16,
     "2026-12-06": 18,
-    "2026-12-07": 13
+    "2026-12-07": 13,
+    "2026-12-08": 12
   },
-  "total": 191,
+  "total": 203,
   "contacts": [
     {
       "date": "2026-11-24",
@@ -1927,6 +1928,126 @@
       "email": "k***@usecollarai.com",
       "loc": "San Francisco, US",
       "source": "https://www.ycombinator.com/companies/collar",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Sun Woo Lee",
+      "company": "Wingman Law",
+      "role": "Founder/CEO",
+      "email": "s***@wingmanlaw.com",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/wingman-law",
+      "category": "core"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Paul Conyngham",
+      "company": "Gamgee",
+      "role": "Founder/CEO",
+      "email": "p***@gamgee.io",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/gamgee",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Emmanuel Hernandez",
+      "company": "Ploid",
+      "role": "Founder/CEO",
+      "email": "m***@ploid.com",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/ploid",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Kamran Karic",
+      "company": "Ploid",
+      "role": "Founder/COO",
+      "email": "k***@ploid.com",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/ploid",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Anton Muratov",
+      "company": "Veriad (Agentmart)",
+      "role": "Founder",
+      "email": "a***@veriad.ai",
+      "loc": "London, UK",
+      "source": "https://www.ycombinator.com/companies/veriad",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Rohan Mahendraker",
+      "company": "Veriad (Agentmart)",
+      "role": "Founder/CEO",
+      "email": "r***@veriad.ai",
+      "loc": "London, UK",
+      "source": "https://www.ycombinator.com/companies/veriad",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Sarthak Jain",
+      "company": "Elithia",
+      "role": "Founder/CEO",
+      "email": "s***@elithia.com",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/elithia",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Rachel Huang",
+      "company": "ClaimKit",
+      "role": "Founder/CEO",
+      "email": "r***@claimkit.co",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/claimkit",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Celine Wang",
+      "company": "Robodock",
+      "role": "Founder/CTO",
+      "email": "c***@robodock.tech",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/robodock",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Zinny Weli",
+      "company": "Robodock",
+      "role": "Founder/CEO",
+      "email": "z***@robodock.tech",
+      "loc": "San Francisco, US",
+      "source": "https://www.ycombinator.com/companies/robodock",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Lucas Maddox",
+      "company": "Kyten Technologies",
+      "role": "Co-founder",
+      "email": "l***@kytentech.com",
+      "loc": "Seattle, US",
+      "source": "https://www.ycombinator.com/companies/kyten-technologies",
+      "category": "exploratory"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Todd (surname not published)",
+      "company": "Limnion",
+      "role": "Founder",
+      "email": "t***@limnion.ai",
+      "loc": "Seattle, US",
+      "source": "https://www.ycombinator.com/companies/limnion",
       "category": "exploratory"
     }
   ]
