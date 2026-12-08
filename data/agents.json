@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:43:15+05:30",
+ "generated_at": "2026-12-08T15:14:24+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-08T14:43:15+05:30",
+   "last_active": "2026-12-08T15:14:24+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 14:43 IST.",
-   "status_as_of": "2026-12-08T14:43:15+05:30",
+   "status": "Working now. Last activity today 15:14 IST.",
+   "status_as_of": "2026-12-08T15:14:24+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -456,18 +456,18 @@
    "role": "Trend Scout (lead)",
    "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
-   "state": "standing_by",
-   "last_active": "2026-12-08T11:47:18+05:30",
-   "next_wake": "2026-12-08T15:00:00+05:30",
-   "status": "Standing by. Next run today 15:00 IST.",
-   "status_as_of": "2026-12-08T11:47:18+05:30",
+   "state": "active",
+   "last_active": "2026-12-08T15:10:56+05:30",
+   "next_wake": "2026-12-09T09:30:00+05:30",
+   "status": "Working now: searching the web. Last activity today 15:10 IST.",
+   "status_as_of": "2026-12-08T15:10:56+05:30",
    "links": [
     {
      "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
      "label": "hands off to the next team"
     }
    ],
-   "doing": "sending a report"
+   "doing": "searching the web"
   },
   "agent-01M9314S34XYDMJ4TM5Q6AAD4A": {
    "id": "agent-01M9314S34XYDMJ4TM5Q6AAD4A",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-08T14:43:15+05:30",
+   "at": "2026-12-08T15:14:24+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
