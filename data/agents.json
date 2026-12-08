@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:07:25+05:30",
+ "generated_at": "2026-12-08T12:38:49+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -324,10 +324,10 @@
    "role": "Psychology (lead)",
    "about": "Team 5 lead. Judges how a scroller's brain and attention react to each draft, plus the best format mix and distribution planning. Scores drafts with Review.",
    "office": "twitter",
-   "state": "active",
+   "state": "off",
    "last_active": "2026-12-08T12:00:37+05:30",
    "next_wake": null,
-   "status": "Working now: sending a report. Last activity today 12:00 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 12:00 IST.",
    "status_as_of": "2026-12-08T12:00:37+05:30",
    "links": [
     {
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-08T12:07:25+05:30",
+   "last_active": "2026-12-08T12:38:49+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 12:07 IST.",
-   "status_as_of": "2026-12-08T12:07:25+05:30",
+   "status": "Working now. Last activity today 12:38 IST.",
+   "status_as_of": "2026-12-08T12:38:49+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -976,10 +976,10 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-08T12:00:37+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 12:00 IST.",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 12:00 IST.",
    "status_as_of": "2026-12-08T12:00:37+05:30",
    "links": [
     {
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-08T12:07:25+05:30",
+   "at": "2026-12-08T12:38:49+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
