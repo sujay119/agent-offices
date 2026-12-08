@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:52:47+05:30",
+ "generated_at": "2026-12-08T09:31:34+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,8 +131,8 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M97R7F09QH8MECGFTCWY0P1P",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M93PVX2337B2G3MPCGXJR32K",
@@ -194,10 +194,10 @@
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
    "state": "standing_by",
-   "last_active": "2026-12-08T05:37:29+05:30",
+   "last_active": "2026-12-08T06:07:53+05:30",
    "next_wake": "2026-12-08T13:32:46+05:30",
    "status": "Standing by. Next run today 13:32 IST.",
-   "status_as_of": "2026-12-08T05:37:29+05:30",
+   "status_as_of": "2026-12-08T06:07:53+05:30",
    "links": []
   },
   "agent-01M61QPQTEA9A6VZQ4R31AFNS0": {
@@ -292,10 +292,10 @@
    "about": "Every morning (about 09:15 IST) finds small funded startups, checks a public source for each founder or hiring email, removes duplicates, builds the daily contacts PDF and logs each contact on the ledger. No outbound emails, no purchases.",
    "office": "hiring",
    "state": "standing_by",
-   "last_active": "2026-12-07T09:25:10+05:30",
-   "next_wake": "2026-12-08T09:15:00+05:30",
-   "status": "Dec 7 batch ready (13 contacts: 2 junior-fit + 11 exploratory YC founders, all with named emails; Apollo credits still 0). Delivery blocked: WhatsApp 24h window closed (he's been silent since Dec 6 01:34). Sent update_ready knock 09:22; will deliver on his...  Next run today 09:15 IST.",
-   "status_as_of": "2026-12-07T09:22:06+05:30",
+   "last_active": "2026-12-08T09:19:21+05:30",
+   "next_wake": "2026-12-09T09:15:00+05:30",
+   "status": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly.  Next run Wed 09 Dec 09:15 IST.",
+   "status_as_of": "2026-12-08T09:18:08+05:30",
    "links": [
     {
      "to": "ledger",
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-08T05:52:47+05:30",
+   "last_active": "2026-12-08T09:31:34+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 05:52 IST.",
-   "status_as_of": "2026-12-08T05:52:47+05:30",
+   "status": "Working now. Last activity today 09:31 IST.",
+   "status_as_of": "2026-12-08T09:31:34+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -977,10 +977,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "standing_by",
-   "last_active": "2026-12-07T21:51:34+05:30",
+   "last_active": "2026-12-08T09:19:19+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity Mon 07 Dec 21:51 IST.",
-   "status_as_of": "2026-12-07T21:51:34+05:30",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 09:19 IST.",
+   "status_as_of": "2026-12-08T09:19:19+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1011,9 +1011,19 @@
  },
  "feed": [
   {
-   "at": "2026-12-08T05:52:47+05:30",
+   "at": "2026-12-08T09:31:34+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
+  },
+  {
+   "at": "2026-12-08T09:19:17+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Dec 8 dashboard sync live: hiring.json total 203 contacts, verified on the live site."
+  },
+  {
+   "at": "2026-12-08T09:18:08+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly."
   },
   {
    "at": "2026-12-07T13:02:04+05:30",
@@ -1039,16 +1049,6 @@
    "at": "2026-12-06T09:18:57+05:30",
    "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
    "text": "Dec 6 batch delivered: 18 contacts (4 junior-fit with live new-grad-ok roles incl. Zatanna + Verdun, 14 exploratory YC F26 founders), zero Apollo credits, PDF 7 pages. Next re-verifications: Dec 2 leads Dec 7, Dec 4 leads Dec 9."
-  },
-  {
-   "at": "2026-12-05T09:17:42+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Dec 5 batch delivered 09:17: 16 contacts (Pocket, Human Archive junior-fit incl India INR roles; 14 exploratory YC W26/F26). 197 addresses on ledger."
-  },
-  {
-   "at": "2026-12-04T09:23:38+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Dec 4 batch delivered 09:23: 17 contacts (Spine, Preload, horizontal. junior-fit; 14 YC F26 exploratory). New tactic: newly-launched YC pages via web search, better yield."
   }
  ]
 }
