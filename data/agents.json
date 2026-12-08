@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:36:20+05:30",
+ "generated_at": "2026-12-08T12:07:25+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -324,11 +324,11 @@
    "role": "Psychology (lead)",
    "about": "Team 5 lead. Judges how a scroller's brain and attention react to each draft, plus the best format mix and distribution planning. Scores drafts with Review.",
    "office": "twitter",
-   "state": "standing_by",
-   "last_active": "2026-12-07T11:58:43+05:30",
-   "next_wake": "2026-12-08T11:00:00+05:30",
-   "status": "Standing by. Next run today 11:00 IST.",
-   "status_as_of": "2026-12-07T11:58:43+05:30",
+   "state": "active",
+   "last_active": "2026-12-08T12:00:37+05:30",
+   "next_wake": null,
+   "status": "Working now: sending a report. Last activity today 12:00 IST.",
+   "status_as_of": "2026-12-08T12:00:37+05:30",
    "links": [
     {
      "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-08T11:36:20+05:30",
+   "last_active": "2026-12-08T12:07:25+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 11:36 IST.",
-   "status_as_of": "2026-12-08T11:36:20+05:30",
+   "status": "Working now. Last activity today 12:07 IST.",
+   "status_as_of": "2026-12-08T12:07:25+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -457,10 +457,10 @@
    "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
    "state": "standing_by",
-   "last_active": "2026-12-08T11:08:59+05:30",
+   "last_active": "2026-12-08T11:47:18+05:30",
    "next_wake": "2026-12-08T15:00:00+05:30",
    "status": "Standing by. Next run today 15:00 IST.",
-   "status_as_of": "2026-12-08T11:08:59+05:30",
+   "status_as_of": "2026-12-08T11:47:18+05:30",
    "links": [
     {
      "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
@@ -662,10 +662,10 @@
    "about": "Team 4 lead. Reviews every draft before it reaches Sujay. Approves with a score or sends back precise fixes.",
    "office": "twitter",
    "state": "standing_by",
-   "last_active": "2026-12-07T11:46:30+05:30",
-   "next_wake": "2026-12-08T11:15:00+05:30",
-   "status": "Standing by. Next run today 11:15 IST.",
-   "status_as_of": "2026-12-07T11:46:30+05:30",
+   "last_active": "2026-12-08T11:47:21+05:30",
+   "next_wake": "2026-12-09T11:15:00+05:30",
+   "status": "Standing by. Next run Wed 09 Dec 11:15 IST.",
+   "status_as_of": "2026-12-08T11:47:21+05:30",
    "links": [
     {
      "to": "agent-01M930JG7B9NARP95ZC0J81JMZ",
@@ -676,7 +676,7 @@
      "label": "approved drafts go to main, then to Sujay for yes or no"
     }
    ],
-   "doing": "looking up context"
+   "doing": "sending a report"
   },
   "agent-01M9313RG243KTT923EMW3JPNK": {
    "id": "agent-01M9313RG243KTT923EMW3JPNK",
@@ -976,11 +976,11 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "standing_by",
-   "last_active": "2026-12-08T11:09:07+05:30",
+   "state": "active",
+   "last_active": "2026-12-08T12:00:37+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 11:09 IST.",
-   "status_as_of": "2026-12-08T11:09:07+05:30",
+   "status": "Working now. Last activity today 12:00 IST.",
+   "status_as_of": "2026-12-08T12:00:37+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-08T11:36:20+05:30",
+   "at": "2026-12-08T12:07:25+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
