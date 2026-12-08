@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:12:18+05:30",
+ "generated_at": "2026-12-08T14:43:15+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -193,10 +193,10 @@
    "role": "Proactive follow-ups",
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-08T14:11:56+05:30",
    "next_wake": "2026-12-08T21:33:30+05:30",
-   "status": "Working now. Last activity today 14:11 IST.",
+   "status": "Standing by. Next run today 21:33 IST.",
    "status_as_of": "2026-12-08T14:11:56+05:30",
    "links": []
   },
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-08T14:12:18+05:30",
+   "last_active": "2026-12-08T14:43:15+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 14:12 IST.",
-   "status_as_of": "2026-12-08T14:12:18+05:30",
+   "status": "Working now. Last activity today 14:43 IST.",
+   "status_as_of": "2026-12-08T14:43:15+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -976,10 +976,10 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-08T14:08:53+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 14:08 IST.",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 14:08 IST.",
    "status_as_of": "2026-12-08T14:08:53+05:30",
    "links": [
     {
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-08T14:12:18+05:30",
+   "at": "2026-12-08T14:43:15+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
