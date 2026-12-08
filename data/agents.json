@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:38:49+05:30",
+ "generated_at": "2026-12-08T13:42:10+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -195,8 +195,8 @@
    "office": "core",
    "state": "standing_by",
    "last_active": "2026-12-08T06:07:53+05:30",
-   "next_wake": "2026-12-08T13:32:46+05:30",
-   "status": "Standing by. Next run today 13:32 IST.",
+   "next_wake": "2026-12-08T21:33:30+05:30",
+   "status": "Standing by. Next run today 21:33 IST.",
    "status_as_of": "2026-12-08T06:07:53+05:30",
    "links": []
   },
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-08T12:38:49+05:30",
+   "last_active": "2026-12-08T13:42:10+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 12:38 IST.",
-   "status_as_of": "2026-12-08T12:38:49+05:30",
+   "status": "Working now. Last activity today 13:42 IST.",
+   "status_as_of": "2026-12-08T13:42:10+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-08T12:38:49+05:30",
+   "at": "2026-12-08T13:42:10+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
