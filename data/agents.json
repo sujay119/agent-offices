@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:45:04+05:30",
+ "generated_at": "2026-12-08T20:21:16+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,8 +131,8 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M97R7F09QH8MECGFTCWY0P1P",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
     "agent-01M93PVX2337B2G3MPCGXJR32K",
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-08T15:45:04+05:30",
+   "last_active": "2026-12-08T20:21:16+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 15:45 IST.",
-   "status_as_of": "2026-12-08T15:45:04+05:30",
+   "status": "Working now. Last activity today 20:21 IST.",
+   "status_as_of": "2026-12-08T20:21:16+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -457,17 +457,17 @@
    "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
    "state": "standing_by",
-   "last_active": "2026-12-08T15:10:56+05:30",
+   "last_active": "2026-12-08T20:03:54+05:30",
    "next_wake": "2026-12-09T09:30:00+05:30",
    "status": "Standing by. Next run Wed 09 Dec 09:30 IST.",
-   "status_as_of": "2026-12-08T15:10:56+05:30",
+   "status_as_of": "2026-12-08T20:03:54+05:30",
    "links": [
     {
      "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
      "label": "hands off to the next team"
     }
    ],
-   "doing": "searching the web"
+   "doing": "sending a report"
   },
   "agent-01M9314S34XYDMJ4TM5Q6AAD4A": {
    "id": "agent-01M9314S34XYDMJ4TM5Q6AAD4A",
@@ -977,10 +977,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "standing_by",
-   "last_active": "2026-12-08T14:08:53+05:30",
+   "last_active": "2026-12-08T20:03:58+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 14:08 IST.",
-   "status_as_of": "2026-12-08T14:08:53+05:30",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 20:03 IST.",
+   "status_as_of": "2026-12-08T20:03:58+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-08T15:45:04+05:30",
+   "at": "2026-12-08T20:21:16+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
