@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:40:37+05:30",
+ "generated_at": "2026-12-09T11:11:15+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-09T10:40:37+05:30",
+   "last_active": "2026-12-09T11:11:15+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:40 IST.",
-   "status_as_of": "2026-12-09T10:40:37+05:30",
+   "status": "Working now. Last activity today 11:11 IST.",
+   "status_as_of": "2026-12-09T11:11:15+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -715,18 +715,18 @@
    "role": "Copywriting (lead)",
    "about": "Team 3 lead. Writes the daily 2 post drafts in a guerrilla marketing style from the research and prediction ranking.",
    "office": "twitter",
-   "state": "standing_by",
-   "last_active": "2026-12-08T11:08:34+05:30",
-   "next_wake": "2026-12-09T10:45:00+05:30",
-   "status": "Standing by. Next run today 10:45 IST.",
-   "status_as_of": "2026-12-08T11:08:34+05:30",
+   "state": "active",
+   "last_active": "2026-12-09T11:07:23+05:30",
+   "next_wake": "2026-12-10T10:45:00+05:30",
+   "status": "Working now: looking up context. Last activity today 11:07 IST.",
+   "status_as_of": "2026-12-09T11:07:23+05:30",
    "links": [
     {
      "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
      "label": "hands off to the next team"
     }
    ],
-   "doing": "sending a report"
+   "doing": "looking up context"
   },
   "agent-01M93PSRKGRKHAP6KRKJY2M3NR": {
    "id": "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-09T10:40:37+05:30",
+   "at": "2026-12-09T11:11:15+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
