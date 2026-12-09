@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:54:15+05:30",
+ "generated_at": "2026-12-09T21:25:01+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -132,8 +132,10 @@
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
-    "agent-01M9DP3NHPT87YGFXGR78P9JFE",
+    "agent-01M9DPMCJE9VFXANNR8EZQ29EB",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M9DPW4KJDR8ZEXTKEQR81SRY",
+    "agent-01M9DP3NHPT87YGFXGR78P9JFE",
     "agent-01M9DNE2BVDVMRDYDPJ496DAXW",
     "agent-01M97R7F09QH8MECGFTCWY0P1P",
     "agent-01M93VCATX7KEP17DC76GJS8K6",
@@ -421,10 +423,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-09T20:54:15+05:30",
+   "last_active": "2026-12-09T21:25:01+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 20:54 IST.",
-   "status_as_of": "2026-12-09T20:54:15+05:30",
+   "status": "Working now. Last activity today 21:25 IST.",
+   "status_as_of": "2026-12-09T21:25:01+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -786,6 +788,20 @@
    "status_as_of": "2026-12-07T13:36:06+05:30",
    "links": []
   },
+  "agent-01M9DPMCJE9VFXANNR8EZQ29EB": {
+   "id": "agent-01M9DPMCJE9VFXANNR8EZQ29EB",
+   "key": "agent-01M9DPMCJE9VFXANNR8EZQ29EB",
+   "name": "TxGemma Kaggle fine-tune",
+   "role": "TxGemma fine-tuner",
+   "about": "Fine-tuning TxGemma on Kaggle's free GPU for Vadsen AI, on data it fetches and downloads itself, from Sujay's WhatsApp ask on Dec 9.",
+   "office": "core",
+   "state": "active",
+   "last_active": "2026-12-09T21:19:29+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 21:19 IST.",
+   "status_as_of": "2026-12-09T21:19:29+05:30",
+   "links": []
+  },
   "agent-01M9DP3NHPT87YGFXGR78P9JFE": {
    "id": "agent-01M9DP3NHPT87YGFXGR78P9JFE",
    "key": "agent-01M9DP3NHPT87YGFXGR78P9JFE",
@@ -793,10 +809,10 @@
    "role": "Model researcher",
    "about": "Researching lighter, faster models as capable as Qwen 4 for drug discovery, from Sujay's WhatsApp ask on Dec 9.",
    "office": "core",
-   "state": "active",
+   "state": "off",
    "last_active": "2026-12-09T20:49:16+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 20:49 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 20:49 IST.",
    "status_as_of": "2026-12-09T20:49:16+05:30",
    "links": []
   },
@@ -812,6 +828,20 @@
    "next_wake": null,
    "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 20:36 IST.",
    "status_as_of": "2026-12-09T20:36:32+05:30",
+   "links": []
+  },
+  "agent-01M9DPW4KJDR8ZEXTKEQR81SRY": {
+   "id": "agent-01M9DPW4KJDR8ZEXTKEQR81SRY",
+   "key": "agent-01M9DPW4KJDR8ZEXTKEQR81SRY",
+   "name": "Qwen4 inference hosting cost",
+   "role": "Inference hosting explainer",
+   "about": "Explained beginner-simple how to host a fine-tuned Qwen4-35B-A3B on cloud as an inference company for 100-200 concurrent users, from Sujay's WhatsApp ask on Dec 9.",
+   "office": "core",
+   "state": "off",
+   "last_active": "2026-12-09T21:02:52+05:30",
+   "next_wake": null,
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 21:02 IST.",
+   "status_as_of": "2026-12-09T21:02:52+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -1007,10 +1037,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-09T20:52:19+05:30",
+   "last_active": "2026-12-09T21:19:44+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 20:52 IST.",
-   "status_as_of": "2026-12-09T20:52:19+05:30",
+   "status": "Working now. Last activity today 21:19 IST.",
+   "status_as_of": "2026-12-09T21:19:44+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1041,7 +1071,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-09T20:54:15+05:30",
+   "at": "2026-12-09T21:25:01+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
