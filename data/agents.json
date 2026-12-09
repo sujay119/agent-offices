@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:38:05+05:30",
+ "generated_at": "2026-12-09T09:39:22+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -292,9 +292,9 @@
    "about": "Every morning (about 09:15 IST) finds small funded startups, checks a public source for each founder or hiring email, removes duplicates, builds the daily contacts PDF and logs each contact on the ledger. No outbound emails, no purchases.",
    "office": "hiring",
    "state": "standing_by",
-   "last_active": "2026-12-09T08:19:06+05:30",
-   "next_wake": "2026-12-09T09:15:00+05:30",
-   "status": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly.  Next run today 09:15 IST.",
+   "last_active": "2026-12-09T09:22:46+05:30",
+   "next_wake": "2026-12-10T09:15:00+05:30",
+   "status": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly.  Next run Thu 10 Dec 09:15 IST.",
    "status_as_of": "2026-12-08T09:18:08+05:30",
    "links": [
     {
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-09T08:38:05+05:30",
+   "last_active": "2026-12-09T09:39:22+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 08:38 IST.",
-   "status_as_of": "2026-12-09T08:38:05+05:30",
+   "status": "Working now. Last activity today 09:39 IST.",
+   "status_as_of": "2026-12-09T09:39:22+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -977,10 +977,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "standing_by",
-   "last_active": "2026-12-09T08:19:08+05:30",
+   "last_active": "2026-12-09T09:22:45+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 08:19 IST.",
-   "status_as_of": "2026-12-09T08:19:08+05:30",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 09:22 IST.",
+   "status_as_of": "2026-12-09T09:22:45+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-09T08:38:05+05:30",
+   "at": "2026-12-09T09:39:22+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
