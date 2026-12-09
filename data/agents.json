@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:16:27+05:30",
+ "generated_at": "2026-12-09T15:47:06+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -419,10 +419,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-09T15:16:27+05:30",
+   "last_active": "2026-12-09T15:47:06+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 15:16 IST.",
-   "status_as_of": "2026-12-09T15:16:27+05:30",
+   "status": "Working now. Last activity today 15:47 IST.",
+   "status_as_of": "2026-12-09T15:47:06+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -456,10 +456,10 @@
    "role": "Trend Scout (lead)",
    "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-09T15:10:57+05:30",
    "next_wake": "2026-12-10T09:30:00+05:30",
-   "status": "Working now: searching the web. Last activity today 15:10 IST.",
+   "status": "Standing by. Next run Thu 10 Dec 09:30 IST.",
    "status_as_of": "2026-12-09T15:10:57+05:30",
    "links": [
     {
@@ -1011,7 +1011,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-09T15:16:27+05:30",
+   "at": "2026-12-09T15:47:06+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
