@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:25:51+05:30",
+ "generated_at": "2026-12-10T05:35:02+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,8 +131,8 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M9DPMCJE9VFXANNR8EZQ29EB",
     "agent-01M9DPW4KJDR8ZEXTKEQR81SRY",
     "agent-01M9DP3NHPT87YGFXGR78P9JFE",
@@ -197,11 +197,11 @@
    "role": "Proactive follow-ups",
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
-   "state": "standing_by",
-   "last_active": "2026-12-09T21:43:15+05:30",
-   "next_wake": "2026-12-10T05:34:44+05:30",
-   "status": "Standing by. Next run Thu 10 Dec 05:34 IST.",
-   "status_as_of": "2026-12-09T21:43:15+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T05:35:00+05:30",
+   "next_wake": "2026-12-10T13:34:59+05:30",
+   "status": "Working now. Last activity today 05:35 IST.",
+   "status_as_of": "2026-12-10T05:35:00+05:30",
    "links": []
   },
   "agent-01M61QPQTEA9A6VZQ4R31AFNS0": {
@@ -298,7 +298,7 @@
    "state": "standing_by",
    "last_active": "2026-12-09T09:22:46+05:30",
    "next_wake": "2026-12-10T09:15:00+05:30",
-   "status": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly.  Next run Thu 10 Dec 09:15 IST.",
+   "status": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly.  Next run today 09:15 IST.",
    "status_as_of": "2026-12-08T09:18:08+05:30",
    "links": [
     {
@@ -423,10 +423,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-09T22:25:51+05:30",
+   "last_active": "2026-12-10T05:35:02+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 22:25 IST.",
-   "status_as_of": "2026-12-09T22:25:51+05:30",
+   "status": "Working now. Last activity today 05:35 IST.",
+   "status_as_of": "2026-12-10T05:35:02+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -463,7 +463,7 @@
    "state": "standing_by",
    "last_active": "2026-12-09T20:37:36+05:30",
    "next_wake": "2026-12-10T09:30:00+05:30",
-   "status": "Standing by. Next run Thu 10 Dec 09:30 IST.",
+   "status": "Standing by. Next run today 09:30 IST.",
    "status_as_of": "2026-12-09T20:37:36+05:30",
    "links": [
     {
@@ -648,7 +648,7 @@
    "state": "standing_by",
    "last_active": "2026-12-09T10:04:32+05:30",
    "next_wake": "2026-12-10T10:00:00+05:30",
-   "status": "Standing by. Next run Thu 10 Dec 10:00 IST.",
+   "status": "Standing by. Next run today 10:00 IST.",
    "status_as_of": "2026-12-09T10:04:32+05:30",
    "links": [
     {
@@ -668,7 +668,7 @@
    "state": "standing_by",
    "last_active": "2026-12-09T11:46:26+05:30",
    "next_wake": "2026-12-10T11:15:00+05:30",
-   "status": "Standing by. Next run Thu 10 Dec 11:15 IST.",
+   "status": "Standing by. Next run today 11:15 IST.",
    "status_as_of": "2026-12-09T11:46:26+05:30",
    "links": [
     {
@@ -722,7 +722,7 @@
    "state": "standing_by",
    "last_active": "2026-12-09T11:07:23+05:30",
    "next_wake": "2026-12-10T10:45:00+05:30",
-   "status": "Standing by. Next run Thu 10 Dec 10:45 IST.",
+   "status": "Standing by. Next run today 10:45 IST.",
    "status_as_of": "2026-12-09T11:07:23+05:30",
    "links": [
     {
@@ -799,7 +799,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-09T22:25:51+05:30",
+   "status_as_of": "2026-12-10T05:35:02+05:30",
    "links": [],
    "doing": null
   },
@@ -813,7 +813,7 @@
    "state": "off",
    "last_active": "2026-12-09T20:49:16+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 20:49 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Wed 09 Dec 20:49 IST.",
    "status_as_of": "2026-12-09T20:49:16+05:30",
    "links": []
   },
@@ -827,7 +827,7 @@
    "state": "off",
    "last_active": "2026-12-09T20:36:32+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 20:36 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Wed 09 Dec 20:36 IST.",
    "status_as_of": "2026-12-09T20:36:32+05:30",
    "links": []
   },
@@ -841,7 +841,7 @@
    "state": "off",
    "last_active": "2026-12-09T21:02:52+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 21:02 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Wed 09 Dec 21:02 IST.",
    "status_as_of": "2026-12-09T21:02:52+05:30",
    "links": []
   },
@@ -1040,7 +1040,7 @@
    "state": "standing_by",
    "last_active": "2026-12-09T21:46:26+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity today 21:46 IST.",
+   "status": "Standing by, wakes when Sujay messages. Last activity Wed 09 Dec 21:46 IST.",
    "status_as_of": "2026-12-09T21:46:26+05:30",
    "links": [
     {
@@ -1072,7 +1072,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-09T22:25:51+05:30",
+   "at": "2026-12-10T05:35:02+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
