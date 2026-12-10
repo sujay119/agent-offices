@@ -13,6 +13,13 @@ async function poll(){
     try{const lv=await fetch('data/live.json?t='+Date.now(),{cache:'no-store'});if(lv.ok){const LIVE=await lv.json();
       for(const k in DATA.agents){const d2=LIVE.desks&&LIVE.desks[DATA.agents[k].role];if(d2&&d2.count){DATA.agents[k].count=d2.count;DATA.agents[k].count_at=d2.at}}
       DATA.live_as_of=LIVE.as_of}}catch(e){}
+    try{
+      const rj=await fetch('https://raw.githubusercontent.com/sujay119/jobs/main/README.md?t='+Date.now(),{cache:'no-store'});
+      if(rj.ok){const tx=await rj.text();const m=tx.match(/Latest day:\s*\**(\d{4}-\d{2}-\d{2})\**/i);const a2=tx.match(/(\d+)\s+new roles/i);
+        if(a2){const line=a2[1]+' new roles'+(m?' ('+m[1]+')':'');const at=new Date().toISOString();
+          for(const k in DATA.agents){const role=DATA.agents[k].role;if(role==='Jobs repo'||role==='Jobs repo publisher'){DATA.agents[k].count=line;DATA.agents[k].count_at=at}}
+          DATA.live_as_of=at}}}
+    catch(e){}
     err=null;lastPoll=new Date();
     if(!DATA.offices.find(o=>o.id===cur))cur=DATA.offices[0].id;
   }catch(e){err=String(e)}
