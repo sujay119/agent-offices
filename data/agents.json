@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:24:31+05:30",
+ "generated_at": "2026-12-10T10:36:50+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -7,8 +7,17 @@
    "title": "Daddy Jobs Office",
    "desc": "Sujay's job search in one place. The daily leads agent finds small funded startups and verified founder contacts; the Sellbird components write one email per contact and the tracker follows every send and follow-up. Nothing sends without his click. Vadsen is named only as the project he built.",
    "agents": [
+    "agent-01M9F5FDA66A25447G6SNQ2DXY",
+    "agent-01M9F50W7P3R76QTZR4QFR9F2N",
+    "agent-01M9F5FE93G2QJZW4FHEGADF5D",
+    "agent-01M9F5FF7KB8ET1VHQP6KGTGG4",
+    "agent-01M9F5375RAT1FFVRZCZT9YFBM",
+    "agent-01M9F50F9JGA1S3ZEP7FJFF4MX",
+    "agent-01M9F534ESBZ70DZ5B6E7RX3XX",
     "agent-01M7ZKQFH2JTFJ878V5PC711K3",
     "agent-01M97R7F09QH8MECGFTCWY0P1P",
+    "agent-01M9F56B5XSWMKYMX7EYM233CG",
+    "agent-01M9F50GKXPNNRZAQES7JAH472",
     "sellbird-scout",
     "sellbird-writer",
     "sellbird-sender",
@@ -132,11 +141,10 @@
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
-    "agent-01M9F4NFJ19P6D6Q0P1ZGZWSS1",
-    "agent-01M9F4K9KZA3VASGP897AVK33Z",
-    "agent-01M9F4HZZQWFD3B133S4M2VF16",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M9DPMCJE9VFXANNR8EZQ29EB",
+    "agent-01M9F4K9KZA3VASGP897AVK33Z",
+    "agent-01M9F4HZZQWFD3B133S4M2VF16",
     "agent-01M9DPW4KJDR8ZEXTKEQR81SRY",
     "agent-01M9DP3NHPT87YGFXGR78P9JFE",
     "agent-01M9DNE2BVDVMRDYDPJ496DAXW",
@@ -298,7 +306,7 @@
    "about": "Every morning (about 09:15 IST) finds small funded startups, checks a public source for each founder or hiring email, removes duplicates, builds the daily contacts PDF and logs each contact on the ledger. No outbound emails, no purchases.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:24:01+05:30",
+   "last_active": "2026-12-10T10:35:36+05:30",
    "next_wake": "2026-12-11T09:15:00+05:30",
    "status": "Dec 10 batch (16 contacts) delivered 09:20.  Next run Fri 11 Dec 09:15 IST.",
    "status_as_of": "2026-12-10T09:19:47+05:30",
@@ -330,11 +338,11 @@
    "role": "Psychology (lead)",
    "about": "Team 5 lead. Judges how a scroller's brain and attention react to each draft, plus the best format mix and distribution planning. Scores drafts with Review.",
    "office": "twitter",
-   "state": "off",
-   "last_active": "2026-12-08T12:00:37+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T10:32:37+05:30",
    "next_wake": null,
-   "status": "Off. Idle, no schedule, wakes only when given work. Last activity Tue 08 Dec 12:00 IST.",
-   "status_as_of": "2026-12-08T12:00:37+05:30",
+   "status": "Working now: sending a report. Last activity today 10:32 IST.",
+   "status_as_of": "2026-12-10T10:32:37+05:30",
    "links": [
     {
      "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
@@ -425,10 +433,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T10:24:31+05:30",
+   "last_active": "2026-12-10T10:36:50+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:24 IST.",
-   "status_as_of": "2026-12-10T10:24:31+05:30",
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:50+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -463,10 +471,10 @@
    "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
    "state": "active",
-   "last_active": "2026-12-10T10:23:28+05:30",
+   "last_active": "2026-12-10T10:28:05+05:30",
    "next_wake": null,
-   "status": "Working now: sending a report. Last activity today 10:23 IST.",
-   "status_as_of": "2026-12-10T10:23:28+05:30",
+   "status": "Working now: sending a report. Last activity today 10:28 IST.",
+   "status_as_of": "2026-12-10T10:28:05+05:30",
    "links": [
     {
      "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
@@ -647,11 +655,11 @@
    "role": "Prediction (lead)",
    "about": "Team 2 lead. Predicts which topics in Sujay's niche (startups, open-source AI) will go viral in the next 24 to 48 hours and ranks the candidates.",
    "office": "twitter",
-   "state": "standing_by",
-   "last_active": "2026-12-10T10:05:17+05:30",
-   "next_wake": "2026-12-11T10:00:00+05:30",
-   "status": "Standing by. Next run Fri 11 Dec 10:00 IST.",
-   "status_as_of": "2026-12-10T10:05:17+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T10:31:35+05:30",
+   "next_wake": null,
+   "status": "Working now: sending a report. Last activity today 10:31 IST.",
+   "status_as_of": "2026-12-10T10:31:35+05:30",
    "links": [
     {
      "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
@@ -667,11 +675,11 @@
    "role": "Review (lead)",
    "about": "Team 4 lead. Reviews every draft before it reaches Sujay. Approves with a score or sends back precise fixes.",
    "office": "twitter",
-   "state": "standing_by",
-   "last_active": "2026-12-09T11:46:26+05:30",
-   "next_wake": "2026-12-10T11:15:00+05:30",
-   "status": "Standing by. Next run today 11:15 IST.",
-   "status_as_of": "2026-12-09T11:46:26+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T10:32:35+05:30",
+   "next_wake": null,
+   "status": "Working now: sending a report. Last activity today 10:32 IST.",
+   "status_as_of": "2026-12-10T10:32:35+05:30",
    "links": [
     {
      "to": "agent-01M930JG7B9NARP95ZC0J81JMZ",
@@ -682,7 +690,7 @@
      "label": "approved drafts go to main, then to Sujay for yes or no"
     }
    ],
-   "doing": "looking up context"
+   "doing": "sending a report"
   },
   "agent-01M9313RG243KTT923EMW3JPNK": {
    "id": "agent-01M9313RG243KTT923EMW3JPNK",
@@ -721,18 +729,18 @@
    "role": "Copywriting (lead)",
    "about": "Team 3 lead. Writes the daily 2 post drafts in a guerrilla marketing style from the research and prediction ranking.",
    "office": "twitter",
-   "state": "standing_by",
-   "last_active": "2026-12-09T11:07:23+05:30",
-   "next_wake": "2026-12-10T10:45:00+05:30",
-   "status": "Standing by. Next run today 10:45 IST.",
-   "status_as_of": "2026-12-09T11:07:23+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T10:36:24+05:30",
+   "next_wake": null,
+   "status": "Working now: sending a report. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:24+05:30",
    "links": [
     {
      "to": "agent-01M930HC041GRJ6P5GW24DGZSH",
      "label": "hands off to the next team"
     }
    ],
-   "doing": "looking up context"
+   "doing": "sending a report"
   },
   "agent-01M93PSRKGRKHAP6KRKJY2M3NR": {
    "id": "agent-01M93PSRKGRKHAP6KRKJY2M3NR",
@@ -784,10 +792,10 @@
    "about": "Standing operator for Sellbird, the open-source outreach tool installed for Sujay. Runs and maintains the Vadsen client-outreach components, carrying on from the previous setup agent.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:23:59+05:30",
+   "last_active": "2026-12-10T10:34:55+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:23 IST.",
-   "status_as_of": "2026-12-10T10:23:59+05:30",
+   "status": "Working now. Last activity today 10:34 IST.",
+   "status_as_of": "2026-12-10T10:34:55+05:30",
    "links": []
   },
   "agent-01M9DPMCJE9VFXANNR8EZQ29EB": {
@@ -801,7 +809,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T10:24:31+05:30",
+   "status_as_of": "2026-12-10T10:36:50+05:30",
    "links": [],
    "doing": null
   },
@@ -854,25 +862,67 @@
    "role": "X link reader",
    "about": "Read a second X post Sujay forwarded on Dec 10, the Crack Cold Email playbook, for the same rules.",
    "office": "core",
-   "state": "active",
+   "state": "off",
    "last_active": "2026-12-10T10:20:32+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:20 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 10:20 IST.",
    "status_as_of": "2026-12-10T10:20:32+05:30",
    "links": []
   },
-  "agent-01M9F4NFJ19P6D6Q0P1ZGZWSS1": {
-   "id": "agent-01M9F4NFJ19P6D6Q0P1ZGZWSS1",
-   "key": "agent-01M9F4NFJ19P6D6Q0P1ZGZWSS1",
-   "name": "check proof links",
-   "role": "Proof link checker",
-   "about": "Checked whether the links in Sujay's job emails really load and what they show, for main on Dec 10.",
-   "office": "core",
+  "agent-01M9F5375RAT1FFVRZCZT9YFBM": {
+   "id": "agent-01M9F5375RAT1FFVRZCZT9YFBM",
+   "key": "agent-01M9F5375RAT1FFVRZCZT9YFBM",
+   "name": "Outreach tracker",
+   "role": "Outreach tracker",
+   "about": "Stage 6 of the job hunt: the tracker, the single record of who was contacted and what happened.",
+   "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:23:09+05:30",
+   "last_active": "2026-12-10T10:36:42+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:23 IST.",
-   "status_as_of": "2026-12-10T10:23:09+05:30",
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:42+05:30",
+   "links": []
+  },
+  "agent-01M9F50GKXPNNRZAQES7JAH472": {
+   "id": "agent-01M9F50GKXPNNRZAQES7JAH472",
+   "key": "agent-01M9F50GKXPNNRZAQES7JAH472",
+   "name": "Job discovery - funded startups",
+   "role": "Funded-startup discovery",
+   "about": "Finds small startups that recently raised funding, for the job hunt.",
+   "office": "jobs",
+   "state": "active",
+   "last_active": "2026-12-10T10:31:51+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 10:31 IST.",
+   "status_as_of": "2026-12-10T10:31:51+05:30",
+   "links": []
+  },
+  "agent-01M9F5FDA66A25447G6SNQ2DXY": {
+   "id": "agent-01M9F5FDA66A25447G6SNQ2DXY",
+   "key": "agent-01M9F5FDA66A25447G6SNQ2DXY",
+   "name": "Finder cell 1 of 4",
+   "role": "Finder cell 1",
+   "about": "One of four cells working the same company list on different slices, plus a company scout.",
+   "office": "jobs",
+   "state": "active",
+   "last_active": "2026-12-10T10:36:49+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:49+05:30",
+   "links": []
+  },
+  "agent-01M9F50W7P3R76QTZR4QFR9F2N": {
+   "id": "agent-01M9F50W7P3R76QTZR4QFR9F2N",
+   "key": "agent-01M9F50W7P3R76QTZR4QFR9F2N",
+   "name": "Email verifier",
+   "role": "Email verifier",
+   "about": "Stage 3 of the job hunt: verifies every contact address before it can reach a draft.",
+   "office": "jobs",
+   "state": "active",
+   "last_active": "2026-12-10T10:36:49+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:49+05:30",
    "links": []
   },
   "agent-01M9F4HZZQWFD3B133S4M2VF16": {
@@ -882,11 +932,81 @@
    "role": "X link reader",
    "about": "Read an X post Sujay forwarded on Dec 10 so its cold-email method could go into the job-email rules.",
    "office": "core",
-   "state": "active",
+   "state": "off",
    "last_active": "2026-12-10T10:20:16+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:20 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 10:20 IST.",
    "status_as_of": "2026-12-10T10:20:16+05:30",
+   "links": []
+  },
+  "agent-01M9F50F9JGA1S3ZEP7FJFF4MX": {
+   "id": "agent-01M9F50F9JGA1S3ZEP7FJFF4MX",
+   "key": "agent-01M9F50F9JGA1S3ZEP7FJFF4MX",
+   "name": "Job discovery - job boards",
+   "role": "Job-board discovery",
+   "about": "Finds startups hiring right now for fresher roles, from job boards.",
+   "office": "jobs",
+   "state": "active",
+   "last_active": "2026-12-10T10:36:13+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:13+05:30",
+   "links": []
+  },
+  "agent-01M9F534ESBZ70DZ5B6E7RX3XX": {
+   "id": "agent-01M9F534ESBZ70DZ5B6E7RX3XX",
+   "key": "agent-01M9F534ESBZ70DZ5B6E7RX3XX",
+   "name": "Email fetcher",
+   "role": "Email fetcher",
+   "about": "Stage 3 of the job hunt: given named people at hiring companies, finds each person's address.",
+   "office": "jobs",
+   "state": "active",
+   "last_active": "2026-12-10T10:36:06+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:06+05:30",
+   "links": []
+  },
+  "agent-01M9F56B5XSWMKYMX7EYM233CG": {
+   "id": "agent-01M9F56B5XSWMKYMX7EYM233CG",
+   "key": "agent-01M9F56B5XSWMKYMX7EYM233CG",
+   "name": "read Notion jobs page",
+   "role": "Notion jobs reader",
+   "about": "Read Sujay's Notion jobs page, sent on Dec 10 as a source for his job hunt.",
+   "office": "jobs",
+   "state": "active",
+   "last_active": "2026-12-10T10:33:39+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 10:33 IST.",
+   "status_as_of": "2026-12-10T10:33:39+05:30",
+   "links": []
+  },
+  "agent-01M9F5FF7KB8ET1VHQP6KGTGG4": {
+   "id": "agent-01M9F5FF7KB8ET1VHQP6KGTGG4",
+   "key": "agent-01M9F5FF7KB8ET1VHQP6KGTGG4",
+   "name": "Finder cell 3 of 4",
+   "role": "Finder cell 3",
+   "about": "One of four cells working the same company list on different slices, plus a company scout.",
+   "office": "jobs",
+   "state": "active",
+   "last_active": "2026-12-10T10:36:45+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:45+05:30",
+   "links": []
+  },
+  "agent-01M9F5FE93G2QJZW4FHEGADF5D": {
+   "id": "agent-01M9F5FE93G2QJZW4FHEGADF5D",
+   "key": "agent-01M9F5FE93G2QJZW4FHEGADF5D",
+   "name": "Finder cell 2 of 4",
+   "role": "Finder cell 2",
+   "about": "One of four cells working the same company list on different slices, plus a company scout.",
+   "office": "jobs",
+   "state": "active",
+   "last_active": "2026-12-10T10:36:48+05:30",
+   "next_wake": null,
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:48+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -901,7 +1021,7 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Idle. The Vadsen sales campaign was dropped on Dec 10; discovery for job outreach runs through the daily leads agent.",
+   "status": "Idle. The Vadsen sales campaign was dropped on Dec 10. Discovery for the job hunt runs through the dedicated discovery desks in this office, not this component.",
    "status_as_of": "2026-12-10T10:22:00+05:30"
   },
   "sellbird-writer": {
@@ -931,7 +1051,7 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Blocked: nothing sends without Sujay's click, and no draft is sendable yet. Waiting on his resume link, hours a week, postal address and a public proof link.",
+   "status": "Blocked: nothing sends without Sujay's click, and no draft is sendable yet. Waiting on his resume link, his hours a week and a public proof link.",
    "status_as_of": "2026-12-10T10:22:00+05:30"
   },
   "sellbird-handler": {
@@ -976,7 +1096,7 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Idle. The Vadsen sales campaign was dropped on Dec 10; discovery for job outreach runs through the daily leads agent.",
+   "status": "Idle. The Vadsen sales campaign was dropped on Dec 10. Discovery for the job hunt runs through the dedicated discovery desks in this office, not this component.",
    "status_as_of": "2026-12-10T10:22:00+05:30"
   },
   "sellbird-profiler": {
@@ -991,7 +1111,7 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Idle. The Vadsen sales campaign was dropped on Dec 10; discovery for job outreach runs through the daily leads agent.",
+   "status": "Idle. The Vadsen sales campaign was dropped on Dec 10. Discovery for the job hunt runs through the dedicated discovery desks in this office, not this component.",
    "status_as_of": "2026-12-10T10:22:00+05:30"
   },
   "sellbird-enrich": {
@@ -1006,7 +1126,7 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Idle. The Vadsen sales campaign was dropped on Dec 10; discovery for job outreach runs through the daily leads agent.",
+   "status": "Idle. The Vadsen sales campaign was dropped on Dec 10. Discovery for the job hunt runs through the dedicated discovery desks in this office, not this component.",
    "status_as_of": "2026-12-10T10:22:00+05:30"
   },
   "sellbird-verifier": {
@@ -1021,7 +1141,7 @@
    "next_wake": null,
    "doing": null,
    "links": [],
-   "status": "Not used for job outreach: every contact email comes from a public source page, so there are no pattern-guessed addresses to check.",
+   "status": "Not used: the job hunt verifies addresses through the dedicated Email verifier desk, not this component.",
    "status_as_of": "2026-12-10T10:22:00+05:30"
   },
   "sellbird-gate": {
@@ -1041,7 +1161,7 @@
      "label": "approved emails go to the Sender"
     }
    ],
-   "status": "The approval queue. Nothing sends without Sujay's click. No drafts approved yet.",
+   "status": "The approval queue. Nothing sends without Sujay's click. No drafts approved yet: the drafts still need his resume link, his hours a week and a public proof link.",
    "status_as_of": "2026-12-10T10:22:00+05:30"
   },
   "sellbird-linkedin": {
@@ -1082,10 +1202,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-10T10:24:10+05:30",
+   "last_active": "2026-12-10T10:36:39+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:24 IST.",
-   "status_as_of": "2026-12-10T10:24:10+05:30",
+   "status": "Working now. Last activity today 10:36 IST.",
+   "status_as_of": "2026-12-10T10:36:39+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1116,9 +1236,24 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T10:24:31+05:30",
+   "at": "2026-12-10T10:36:50+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
+  },
+  {
+   "at": "2026-12-10T10:30:22+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "His workbook resolved: two files from Nov 21 give 1,599 distinct companies, not 2,000. Only 100 have ever had a contact logged, so 1,499 are untouched and nearly all prior output came from outside his sheet. Size mix: 619 at 1-10, 762 at 11-50, 74 at 51-200,..."
+  },
+  {
+   "at": "2026-12-10T10:28:15+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Verifier route confirmed: Reoon account on creamisiced@gmail.com is live, signed in, 20 daily credits plus 22 instant credits. That is about 42 checks, far short of 50-100 a day sustained, so the credit question applies to Reoon as well as Apollo and Hunter."
+  },
+  {
+   "at": "2026-12-10T10:28:04+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Leads agent gave exact funnel numbers: 113 companies checked today, 39 hiring, 23 junior-friendly, 6 with a named email, 2 new usable contacts. 16-day average is 11 a day, best 18. The limit is published emails, not discovery or run time. Told him, and moved..."
   },
   {
    "at": "2026-12-10T10:21:27+05:30",
@@ -1144,21 +1279,6 @@
    "at": "2026-12-08T09:18:08+05:30",
    "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
    "text": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly."
-  },
-  {
-   "at": "2026-12-07T13:02:04+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "13:02: he replied to the knock, Dec 7 PDF delivered (13 contacts, dashboard total 191). Next batch wake Dec 8 09:40."
-  },
-  {
-   "at": "2026-12-07T09:24:09+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Dec 7 dashboard sync live: hiring.json total 191 contacts, commit eaa8568, emails masked. PDF delivery still pending his reply to the knock."
-  },
-  {
-   "at": "2026-12-07T09:22:06+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Dec 7 batch ready (13 contacts: 2 junior-fit + 11 exploratory YC founders, all with named emails; Apollo credits still 0). Delivery blocked: WhatsApp 24h window closed (he's been silent since Dec 6 01:34). Sent update_ready knock 09:22; will deliver on his..."
   }
  ]
 }
