@@ -1,10 +1,18 @@
 {
-  "as_of": "2026-12-10T14:31:06+05:30",
+  "as_of": "2026-12-10T14:41:44+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
+    "PDF assembler": {
+      "count": "100 rows",
+      "at": "2026-12-10T14:41:44+05:30"
+    },
     "Cell 1 lead": {
       "count": "1308 rows",
       "at": "2026-12-10T11:55:45+05:30"
+    },
+    "Email fetcher": {
+      "count": "2 companies \u00b7 82 rows",
+      "at": "2026-12-10T14:38:54+05:30"
     },
     "Cell 3 lead": {
       "count": "509 rows",
@@ -15,8 +23,8 @@
       "at": "2026-12-10T11:05:55+05:30"
     },
     "LinkedIn finder A": {
-      "count": "239 rows",
-      "at": "2026-12-10T14:00:45+05:30"
+      "count": "13 companies \u00b7 14 rows \u00b7 2 roles",
+      "at": "2026-12-10T14:41:45+05:30"
     },
     "Portal A": {
       "count": "3 rows",
@@ -26,6 +34,10 @@
       "count": "9 rows",
       "at": "2026-12-10T14:20:57+05:30"
     },
+    "Portal D": {
+      "count": "36 rows",
+      "at": "2026-12-10T14:33:24+05:30"
+    },
     "Portal G": {
       "count": "3 rows",
       "at": "2026-12-10T14:05:33+05:30"
@@ -34,17 +46,17 @@
       "count": "3 rows",
       "at": "2026-12-10T14:07:24+05:30"
     },
+    "Portal C": {
+      "count": "122 companies",
+      "at": "2026-12-10T14:39:23+05:30"
+    },
     "Portal E": {
       "count": "49 people",
       "at": "2026-12-10T14:07:46+05:30"
     },
-    "People desk 1": {
-      "count": "126 rows",
-      "at": "2026-12-10T14:06:50+05:30"
-    },
     "People desk 4": {
-      "count": "1000 rows",
-      "at": "2026-12-10T13:45:38+05:30"
+      "count": "5 companies \u00b7 388 rows",
+      "at": "2026-12-10T14:41:43+05:30"
     }
   }
 }
