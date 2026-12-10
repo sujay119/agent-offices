@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-10T12:28:42+05:30",
+  "as_of": "2026-12-10T12:35:36+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
-    "PDF assembler": {
-      "count": "0 rows",
-      "at": "2026-12-10T12:26:18+05:30"
-    },
     "Cell 1 lead": {
       "count": "1308 rows",
       "at": "2026-12-10T11:55:45+05:30"
+    },
+    "Email fetcher": {
+      "count": "19 rows \u00b7 38 emails",
+      "at": "2026-12-10T12:35:19+05:30"
     },
     "Cell 3 lead": {
       "count": "509 rows",
@@ -18,25 +18,25 @@
       "count": "4 rows \u00b7 15 roles",
       "at": "2026-12-10T11:05:55+05:30"
     },
+    "LinkedIn finder A": {
+      "count": "79 emails",
+      "at": "2026-12-10T12:35:41+05:30"
+    },
     "X finder (lead)": {
-      "count": "76 contacts \u00b7 29 companies",
-      "at": "2026-12-10T12:28:47+05:30"
+      "count": "42 companies \u00b7 74 rows",
+      "at": "2026-12-10T12:33:11+05:30"
     },
     "X finder A": {
-      "count": "5 companies \u00b7 5 rows",
-      "at": "2026-12-10T12:28:47+05:30"
+      "count": "12 rows",
+      "at": "2026-12-10T12:32:41+05:30"
     },
     "Portal G": {
-      "count": "19 rows",
-      "at": "2026-12-10T12:28:48+05:30"
+      "count": "115 rows",
+      "at": "2026-12-10T12:35:23+05:30"
     },
-    "Funded remote cohort": {
-      "count": "10 companies \u00b7 2 rows",
-      "at": "2026-12-10T12:26:13+05:30"
-    },
-    "Portal H": {
+    "Portal E": {
       "count": "15 rows",
-      "at": "2026-12-10T12:27:05+05:30"
+      "at": "2026-12-10T12:35:42+05:30"
     }
   }
 }
