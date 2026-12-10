@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T19:39:44+05:30",
+  "as_of": "2026-12-10T19:50:15+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
     "PDF assembler": {
@@ -46,13 +46,9 @@
       "count": "49 people",
       "at": "2026-12-10T14:07:46+05:30"
     },
-    "People desk 1": {
-      "count": "8 rows",
-      "at": "2026-12-10T19:33:57+05:30"
-    },
     "Email desk 1": {
-      "count": "2 companies",
-      "at": "2026-12-10T19:39:33+05:30"
+      "count": "66 rows",
+      "at": "2026-12-10T19:41:35+05:30"
     },
     "People desk 4": {
       "count": "72 companies \u00b7 523 emails",
