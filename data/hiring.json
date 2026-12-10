@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "note": "Real contacts from the daily hiring-contacts pipeline. Emails masked. Each was verified on a public source page the day it was added.",
  "days": {
   "2026-11-24": 48,
@@ -17,9 +17,10 @@
   "2026-12-06": 18,
   "2026-12-07": 13,
   "2026-12-08": 12,
-  "2026-12-09": 5
+  "2026-12-09": 5,
+  "2026-12-10": 16
  },
- "total": 208,
+ "total": 224,
  "contacts": [
   {
    "date": "2026-11-24",
@@ -2099,6 +2100,166 @@
    "email": "r***@acyclic.dev",
    "loc": "San Francisco, US",
    "source": "https://www.ycombinator.com/companies/acyclic",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Connor Loi",
+   "company": "Replicas",
+   "role": "Co-founder",
+   "email": "c***@replicas.dev",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/replicas",
+   "category": "core"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Oliver Zou",
+   "company": "Deep24",
+   "role": "Founder",
+   "email": "o***@tryultra.org",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/deep24",
+   "category": "core"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Alex Lisso",
+   "company": "Inflection Space Systems",
+   "role": "Founder",
+   "email": "a***@inflection-space.com",
+   "loc": "Los Angeles, US",
+   "source": "https://www.ycombinator.com/companies/inflection-space-systems",
+   "category": "junior-fit"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Yash Patel",
+   "company": "Legion Health",
+   "role": "Co-founder",
+   "email": "y***@legionhealth.com",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/legion-health",
+   "category": "junior-fit"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Abdulrahman Alnamlah",
+   "company": "Sirdab",
+   "role": "Co-founder",
+   "email": "a***@sirdab.co",
+   "loc": "Riyadh, Saudi Arabia",
+   "source": "https://www.ycombinator.com/companies/sirdab",
+   "category": "junior-fit"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Naif Alzahri",
+   "company": "Sirdab",
+   "role": "Co-founder",
+   "email": "n***@sirdab.co",
+   "loc": "Riyadh, Saudi Arabia",
+   "source": "https://www.ycombinator.com/companies/sirdab",
+   "category": "junior-fit"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Daniel Siryakov",
+   "company": "Acolite",
+   "role": "Founder",
+   "email": "d***@acolite.ai",
+   "loc": "Philadelphia, US",
+   "source": "https://www.ycombinator.com/companies/acolite",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Zander Schweitzer",
+   "company": "Alloovium",
+   "role": "Co-founder",
+   "email": "z***@alloovium.com",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/alloovium",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Shaurya Aggarwal",
+   "company": "Florin",
+   "role": "Co-founder",
+   "email": "s***@florin.inc",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/florin",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Ansh Chokshi",
+   "company": "Mireye",
+   "role": "Founder",
+   "email": "a***@mireye.com",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/mireye",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Eoin (surname not published)",
+   "company": "Forge Robotics",
+   "role": "Co-founder",
+   "email": "e***@forge-robotics.com",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/forge-robotics",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Dimitris Koutentakis",
+   "company": "Atomarine",
+   "role": "Co-founder",
+   "email": "d***@atomarine.co",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/atomarine",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Emile Germonpre",
+   "company": "Atomarine",
+   "role": "Co-founder",
+   "email": "e***@atomarine.co",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/atomarine",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Macy Mody",
+   "company": "Papaya",
+   "role": "Founder",
+   "email": "m***@papaya.fyi",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/papaya",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Tim Qin",
+   "company": "Roame",
+   "role": "Co-founder",
+   "email": "t***@roame.travel",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/roame",
+   "category": "exploratory"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Edgar Pavlovsky",
+   "company": "Aernata",
+   "role": "Co-founder",
+   "email": "e***@pentagon.run",
+   "loc": "San Francisco, US",
+   "source": "https://www.ycombinator.com/companies/aernata",
    "category": "exploratory"
   }
  ]
