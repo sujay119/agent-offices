@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T16:38:44+05:30",
+  "as_of": "2026-12-10T16:49:24+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
     "PDF assembler": {
@@ -23,8 +23,8 @@
       "at": "2026-12-10T11:05:55+05:30"
     },
     "LinkedIn finder A": {
-      "count": "14 rows",
-      "at": "2026-12-10T16:38:49+05:30"
+      "count": "3 people",
+      "at": "2026-12-10T16:39:35+05:30"
     },
     "Portal A": {
       "count": "3 rows",
@@ -41,10 +41,6 @@
     "Portal B": {
       "count": "3 rows",
       "at": "2026-12-10T14:07:24+05:30"
-    },
-    "Portal C": {
-      "count": "16 rows",
-      "at": "2026-12-10T16:09:16+05:30"
     },
     "Portal E": {
       "count": "49 people",
