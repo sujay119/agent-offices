@@ -1,14 +1,10 @@
 {
-  "as_of": "2026-12-10T17:31:58+05:30",
+  "as_of": "2026-12-10T17:42:31+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
     "Cell 1 lead": {
       "count": "1308 rows",
       "at": "2026-12-10T11:55:45+05:30"
-    },
-    "Email fetcher": {
-      "count": "82 rows \u00b7 41 people",
-      "at": "2026-12-10T17:26:44+05:30"
     },
     "Cell 3 lead": {
       "count": "509 rows",
@@ -17,6 +13,10 @@
     "Jobs repo publisher": {
       "count": "4 rows \u00b7 15 roles",
       "at": "2026-12-10T11:05:55+05:30"
+    },
+    "LinkedIn finder A": {
+      "count": "325 companies \u00b7 113 emails",
+      "at": "2026-12-10T17:32:36+05:30"
     },
     "Portal A": {
       "count": "3 rows",
@@ -33,10 +33,6 @@
     "Portal B": {
       "count": "3 rows",
       "at": "2026-12-10T14:07:24+05:30"
-    },
-    "Portal C": {
-      "count": "21 rows",
-      "at": "2026-12-10T17:32:04+05:30"
     },
     "Portal E": {
       "count": "49 people",
