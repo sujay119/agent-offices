@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T13:48:23+05:30",
+  "as_of": "2026-12-10T13:59:01+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
     "Cell 1 lead": {
@@ -15,40 +15,28 @@
       "at": "2026-12-10T11:05:55+05:30"
     },
     "LinkedIn finder A": {
-      "count": "200 rows",
-      "at": "2026-12-10T13:45:34+05:30"
+      "count": "52 contacts \u00b7 6 companies",
+      "at": "2026-12-10T13:58:53+05:30"
     },
-    "Portal A": {
-      "count": "200 rows",
-      "at": "2026-12-10T13:45:33+05:30"
-    },
-    "X finder (lead)": {
-      "count": "40 rows",
-      "at": "2026-12-10T13:48:10+05:30"
-    },
-    "Portal G": {
-      "count": "15 rows",
-      "at": "2026-12-10T13:47:26+05:30"
+    "Portal D": {
+      "count": "30 rows",
+      "at": "2026-12-10T13:56:23+05:30"
     },
     "Portal C": {
-      "count": "4 rows",
-      "at": "2026-12-10T13:48:28+05:30"
+      "count": "26 companies",
+      "at": "2026-12-10T13:58:27+05:30"
     },
     "Portal I": {
       "count": "7 rows",
-      "at": "2026-12-10T13:45:48+05:30"
-    },
-    "Portal E": {
-      "count": "4 people",
-      "at": "2026-12-10T13:45:24+05:30"
+      "at": "2026-12-10T13:53:39+05:30"
     },
     "People desk 1": {
-      "count": "5 rows",
-      "at": "2026-12-10T13:45:35+05:30"
+      "count": "71 rows",
+      "at": "2026-12-10T13:54:04+05:30"
     },
     "Email desk 1": {
-      "count": "6 rows \u00b7 1132 verified",
-      "at": "2026-12-10T13:48:16+05:30"
+      "count": "43 rows \u00b7 54 people",
+      "at": "2026-12-10T13:55:43+05:30"
     },
     "People desk 4": {
       "count": "1000 rows",
