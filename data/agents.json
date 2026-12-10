@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:35:51+05:30",
+ "generated_at": "2026-12-10T18:46:25+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -12,7 +12,6 @@
     "agent-01M9F9B3EAWB370QFESRRXTFZ5",
     "agent-01M7ZKQFH2JTFJ878V5PC711K3",
     "agent-01M9FBJXS1KRD70BJQ81T6XXQ1",
-    "agent-01M9F534ESBZ70DZ5B6E7RX3XX",
     "agent-01M9FBJS5TN71S7XPGN76B7TD1",
     "agent-01M9FBDBT4PB2VA6KE21BMGBAD",
     "agent-01M9FAJ235ZNDG5JJRE0X5BZ98",
@@ -24,6 +23,7 @@
     "agent-01M9FBES18CB82C2QRS15521DD",
     "agent-01M9FBD6BDB9C9JADBKNYJ30RD",
     "agent-01M9FBF0GAVWPT225AYN4KKBMY",
+    "agent-01M9F534ESBZ70DZ5B6E7RX3XX",
     "agent-01M9F9ACE8XQR1SRFTNFPGPETP",
     "agent-01M9F9CDNJSVC5X5SVC6CPP0QW",
     "agent-01M9FAK95G7RR6ZQ9NKGRSZDTJ",
@@ -385,10 +385,10 @@
    "role": "PDF assembler",
    "about": "Finds the daily startup leads, checks a public source for each founder or hiring email, removes duplicates and logs each contact on the ledger. Since Dec 10 it builds one PDF a day at 8pm instead of running commentary. No outbound emails, no purchases.",
    "office": "jobs",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-10T18:34:49+05:30",
    "next_wake": "2026-12-10T19:50:00+05:30",
-   "status": "Working now. Last activity today 18:34 IST.  Progress: 1121 rows \u00b7 852 roles.",
+   "status": "Standing by. Next run today 19:50 IST.  Progress: 1121 rows \u00b7 852 roles.",
    "status_as_of": "2026-12-10T18:34:49+05:30",
    "links": [],
    "count": "1121 rows \u00b7 852 roles",
@@ -511,10 +511,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T18:35:51+05:30",
+   "last_active": "2026-12-10T18:46:25+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 18:35 IST.",
-   "status_as_of": "2026-12-10T18:35:51+05:30",
+   "status": "Working now. Last activity today 18:46 IST.",
+   "status_as_of": "2026-12-10T18:46:25+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -859,7 +859,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T18:35:51+05:30",
+   "status_as_of": "2026-12-10T18:46:25+05:30",
    "links": [],
    "doing": null
   },
@@ -974,10 +974,10 @@
    "role": "Email fetcher",
    "about": "Stage 3 of the job hunt: given named people at hiring companies, finds each person's address.",
    "office": "jobs",
-   "state": "active",
+   "state": "off",
    "last_active": "2026-12-10T18:26:04+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 18:26 IST.  Progress: 21 rows.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 18:26 IST.",
    "status_as_of": "2026-12-10T18:26:04+05:30",
    "links": [],
    "count": "21 rows",
@@ -1085,14 +1085,12 @@
    "role": "LinkedIn finder A",
    "about": "LinkedIn finder team A: founder and CTO posts that mention hiring.",
    "office": "jobs",
-   "state": "active",
-   "last_active": "2026-12-10T18:35:43+05:30",
-   "next_wake": "2026-12-10T20:35:11+05:30",
-   "status": "Working now. Last activity today 18:35 IST.  Progress: 343 rows \u00b7 113 emails.",
-   "status_as_of": "2026-12-10T18:35:43+05:30",
+   "state": "standing_by",
+   "last_active": "2026-12-10T18:36:17+05:30",
+   "next_wake": "2026-12-11T08:30:00+05:30",
+   "status": "Standing by. Next run Fri 11 Dec 08:30 IST.",
+   "status_as_of": "2026-12-10T18:36:17+05:30",
    "links": [],
-   "count": "343 rows \u00b7 113 emails",
-   "count_at": "2026-12-10T18:35:43+05:30",
    "stale": false
   },
   "agent-01M9FBD4WQV7NWGHXHJCJKM3C9": {
@@ -1367,10 +1365,10 @@
    "about": "Works 15 company career pages daily (Zapier, GitLab, Automattic and the rest) and writes every fresher-friendly role it finds to the shared board.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T18:35:49+05:30",
+   "last_active": "2026-12-10T18:40:40+05:30",
    "next_wake": "2026-12-10T19:00:59+05:30",
-   "status": "Working now. Last activity today 18:35 IST.",
-   "status_as_of": "2026-12-10T18:35:49+05:30",
+   "status": "Working now. Last activity today 18:40 IST.",
+   "status_as_of": "2026-12-10T18:40:40+05:30",
    "links": [],
    "stale": false
   },
@@ -1443,10 +1441,10 @@
    "role": "Email desk 1",
    "about": "Stage three of the shared board chain: takes the named people on the PEOPLE tab and turns each into a real email address, writing finds to LIVE FINDS. Never picks companies or people.",
    "office": "jobs",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-10T18:31:10+05:30",
    "next_wake": "2026-12-10T18:56:10+05:30",
-   "status": "Working now. Last activity today 18:31 IST.",
+   "status": "Standing by. Next run today 18:56 IST.",
    "status_as_of": "2026-12-10T18:31:10+05:30",
    "links": [],
    "stale": false
@@ -1512,7 +1510,7 @@
    "url": "https://github.com/sujay119/jobs",
    "url_label": "open the repo",
    "status": "Public repo, one real day of roles committed every morning. Latest day 2026-12-10: 15 new roles (8 in India, 3 remote, 4 elsewhere), 0 dropped as closed. Counts read from the repo at each refresh.",
-   "status_as_of": "2026-12-10T18:35:51+05:30",
+   "status_as_of": "2026-12-10T18:46:25+05:30",
    "links": []
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
@@ -1523,10 +1521,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-10T18:34:50+05:30",
+   "last_active": "2026-12-10T18:40:34+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 18:34 IST.",
-   "status_as_of": "2026-12-10T18:34:50+05:30",
+   "status": "Working now. Last activity today 18:40 IST.",
+   "status_as_of": "2026-12-10T18:40:34+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1557,7 +1555,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T18:35:51+05:30",
+   "at": "2026-12-10T18:46:25+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
