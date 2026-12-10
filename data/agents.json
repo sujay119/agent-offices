@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:35:02+05:30",
+ "generated_at": "2026-12-10T06:05:38+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -197,11 +197,11 @@
    "role": "Proactive follow-ups",
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
-   "state": "active",
-   "last_active": "2026-12-10T05:35:00+05:30",
+   "state": "standing_by",
+   "last_active": "2026-12-10T05:40:29+05:30",
    "next_wake": "2026-12-10T13:34:59+05:30",
-   "status": "Working now. Last activity today 05:35 IST.",
-   "status_as_of": "2026-12-10T05:35:00+05:30",
+   "status": "Standing by. Next run today 13:34 IST.",
+   "status_as_of": "2026-12-10T05:40:29+05:30",
    "links": []
   },
   "agent-01M61QPQTEA9A6VZQ4R31AFNS0": {
@@ -423,10 +423,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T05:35:02+05:30",
+   "last_active": "2026-12-10T06:05:38+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 05:35 IST.",
-   "status_as_of": "2026-12-10T05:35:02+05:30",
+   "status": "Working now. Last activity today 06:05 IST.",
+   "status_as_of": "2026-12-10T06:05:38+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -799,7 +799,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T05:35:02+05:30",
+   "status_as_of": "2026-12-10T06:05:38+05:30",
    "links": [],
    "doing": null
   },
@@ -1072,7 +1072,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T05:35:02+05:30",
+   "at": "2026-12-10T06:05:38+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
