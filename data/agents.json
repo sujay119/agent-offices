@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:59:27+05:30",
+ "generated_at": "2026-12-10T22:08:58+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -8,11 +8,11 @@
    "desc": "Sujay's job hunt in one place: three general finder cells of three, the job-board and funded-startup scouts, the X, LinkedIn and Product Hunt finders, two email fetchers and an email verifier, nine portal members working the job sites, VC boards and company career pages, the outreach tracker, the QA cell that gates every contact before it reaches him, the PDF assembler that builds the 8pm daily PDF, and the public jobs repo that commits a fresh day of roles every morning. Nothing sends without his click.",
    "agents": [
     "jobs-repo",
+    "agent-01M9FBDAMWBKKZ4D53NYNN7S9Q",
     "agent-01M7ZKQFH2JTFJ878V5PC711K3",
     "agent-01M9FAK26WPZTCR60AYFMXDMSJ",
     "agent-01M9FBJS5TN71S7XPGN76B7TD1",
     "agent-01M9FBJXS1KRD70BJQ81T6XXQ1",
-    "agent-01M9FBDAMWBKKZ4D53NYNN7S9Q",
     "agent-01M9FGF9KWFX3VC44QY10J0TH5",
     "agent-01M9F9B1P79R5QT0VPN1CM4B1N",
     "agent-01M9F9B3EAWB370QFESRRXTFZ5",
@@ -386,10 +386,10 @@
    "about": "Finds the daily startup leads, checks a public source for each founder or hiring email, removes duplicates and logs each contact on the ledger. Since Dec 10 it builds one PDF a day at 8pm instead of running commentary. No outbound emails, no purchases.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T21:59:26+05:30",
+   "last_active": "2026-12-10T22:03:03+05:30",
    "next_wake": "2026-12-11T18:00:00+05:30",
-   "status": "Working now. Last activity today 21:59 IST.",
-   "status_as_of": "2026-12-10T21:59:26+05:30",
+   "status": "Working now. Last activity today 22:03 IST.",
+   "status_as_of": "2026-12-10T22:03:03+05:30",
    "links": [],
    "stale": false
   },
@@ -509,10 +509,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T21:59:27+05:30",
+   "last_active": "2026-12-10T22:08:58+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 21:59 IST.",
-   "status_as_of": "2026-12-10T21:59:27+05:30",
+   "status": "Working now. Last activity today 22:08 IST.",
+   "status_as_of": "2026-12-10T22:08:58+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -857,7 +857,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T21:59:27+05:30",
+   "status_as_of": "2026-12-10T22:08:58+05:30",
    "links": [],
    "doing": null
   },
@@ -1285,10 +1285,10 @@
    "about": "Quality gate on every contact before it reaches Sujay or the daily PDF: no demo or slop data, nothing from the model's own memory, every email actually printed on a page it opened. Rows that fail are cut.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T21:59:20+05:30",
+   "last_active": "2026-12-10T21:59:45+05:30",
    "next_wake": null,
    "status": "Working now. Last activity today 21:59 IST.",
-   "status_as_of": "2026-12-10T21:59:20+05:30",
+   "status_as_of": "2026-12-10T21:59:45+05:30",
    "links": [],
    "stale": false
   },
@@ -1362,11 +1362,11 @@
    "role": "Portal C",
    "about": "Works 15 company career pages daily (Zapier, GitLab, Automattic and the rest) and writes every fresher-friendly role it finds to the shared board.",
    "office": "jobs",
-   "state": "standing_by",
-   "last_active": "2026-12-10T21:25:18+05:30",
-   "next_wake": "2026-12-10T22:02:02+05:30",
-   "status": "Standing by. Next run today 22:02 IST.",
-   "status_as_of": "2026-12-10T21:25:18+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T22:08:15+05:30",
+   "next_wake": "2026-12-10T22:47:16+05:30",
+   "status": "Working now. Last activity today 22:08 IST.",
+   "status_as_of": "2026-12-10T22:08:15+05:30",
    "links": [],
    "stale": false
   },
@@ -1512,7 +1512,7 @@
    "url": "https://github.com/sujay119/jobs",
    "url_label": "open the repo",
    "status": "Public repo, one real day of roles committed every morning. Latest day 2026-12-10: 15 new roles (8 in India, 3 remote, 4 elsewhere), 0 dropped as closed. Counts read from the repo at each refresh.",
-   "status_as_of": "2026-12-10T21:59:27+05:30",
+   "status_as_of": "2026-12-10T22:08:58+05:30",
    "links": []
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
@@ -1523,10 +1523,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-10T21:59:05+05:30",
+   "last_active": "2026-12-10T22:04:53+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 21:59 IST.",
-   "status_as_of": "2026-12-10T21:59:05+05:30",
+   "status": "Working now. Last activity today 22:04 IST.",
+   "status_as_of": "2026-12-10T22:04:53+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1557,9 +1557,19 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T21:59:27+05:30",
+   "at": "2026-12-10T22:08:58+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
+  },
+  {
+   "at": "2026-12-10T22:04:48+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Aligned the standing description with Sujay\u2019s Dec 10 clarification: a startup hiring is the test, remote and junior affect ordering only, and funding is not a filter. The old description still carried superseded size, funding and junior requirements."
+  },
+  {
+   "at": "2026-12-10T22:04:39+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Dec 10, 22:03 IST: The builder verified and corrected the source verdicts for Zerogrunt AI and Veris AI in LIVE FINDS, then read both back. The Zerogrunt Founding Engineer title is the advertised job, not the founder's title, so it stayed as written. Only the..."
   },
   {
    "at": "2026-12-10T21:55:32+05:30",
@@ -1590,16 +1600,6 @@
    "at": "2026-12-10T10:44:35+05:30",
    "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
    "text": "New delivery rule from him, 10 Dec 10:44: no running commentary or hourly updates. One PDF a day at 8pm, in the old format (Name, Company, Role, Email, Location, Source). Daily wake moved to a 19:55 cron."
-  },
-  {
-   "at": "2026-12-10T10:43:35+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "He ruled out shared inboxes (founders@, careers@) on 10 Dec: personal addresses only, found the proper way. He set 80 verified contacts a day as the working target, accepting that as the realistic ceiling instead of pushing for 200."
-  },
-  {
-   "at": "2026-12-10T10:40:01+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Honest yield math as of 10:40. Finder cell 2: 83 companies opened, 38 named decision makers, 4 published emails, 17 junior-friendly roles. Scout run 1: 67 companies, 38 live roles, 7 junior-friendly with the posting as evidence. So published emails run at..."
   }
  ]
 }
