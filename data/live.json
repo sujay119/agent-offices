@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T19:18:20+05:30",
+  "as_of": "2026-12-10T19:29:28+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
     "PDF assembler": {
@@ -53,6 +53,10 @@
     "People desk 4": {
       "count": "72 companies \u00b7 523 emails",
       "at": "2026-12-10T15:34:49+05:30"
+    },
+    "Portal F": {
+      "count": "4 rows",
+      "at": "2026-12-10T19:20:54+05:30"
     }
   }
 }
