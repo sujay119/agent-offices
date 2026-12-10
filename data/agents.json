@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:26:08+05:30",
+ "generated_at": "2026-12-10T21:37:53+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -222,8 +222,8 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M33M3A3E12ZBNG6735VB1VFQ",
+    "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
     "agent-01M9DPMCJE9VFXANNR8EZQ29EB",
     "agent-01M9FBBAG08TSNMWKGDQPPV6N8",
     "agent-01M9DPW4KJDR8ZEXTKEQR81SRY",
@@ -287,11 +287,11 @@
    "role": "Proactive follow-ups",
    "about": "Platform agent. Runs on its own schedule (about every 8 hours) to look for useful follow-ups across Sujay's work.",
    "office": "core",
-   "state": "standing_by",
-   "last_active": "2026-12-10T13:42:39+05:30",
-   "next_wake": "2026-12-10T21:35:26+05:30",
-   "status": "Standing by. Next run today 21:35 IST.",
-   "status_as_of": "2026-12-10T13:42:39+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T21:35:52+05:30",
+   "next_wake": "2026-12-11T05:35:52+05:30",
+   "status": "Working now. Last activity today 21:35 IST.",
+   "status_as_of": "2026-12-10T21:35:52+05:30",
    "links": []
   },
   "agent-01M61QPQTEA9A6VZQ4R31AFNS0": {
@@ -511,10 +511,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T21:26:08+05:30",
+   "last_active": "2026-12-10T21:37:53+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 21:26 IST.",
-   "status_as_of": "2026-12-10T21:26:08+05:30",
+   "status": "Working now. Last activity today 21:37 IST.",
+   "status_as_of": "2026-12-10T21:37:53+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -859,7 +859,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T21:26:08+05:30",
+   "status_as_of": "2026-12-10T21:37:53+05:30",
    "links": [],
    "doing": null
   },
@@ -1364,10 +1364,10 @@
    "role": "Portal C",
    "about": "Works 15 company career pages daily (Zapier, GitLab, Automattic and the rest) and writes every fresher-friendly role it finds to the shared board.",
    "office": "jobs",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-10T21:25:18+05:30",
    "next_wake": "2026-12-10T22:02:02+05:30",
-   "status": "Working now. Last activity today 21:25 IST.",
+   "status": "Standing by. Next run today 22:02 IST.",
    "status_as_of": "2026-12-10T21:25:18+05:30",
    "links": [],
    "stale": false
@@ -1445,8 +1445,8 @@
    "office": "jobs",
    "state": "standing_by",
    "last_active": "2026-12-10T20:40:19+05:30",
-   "next_wake": "2026-12-10T21:31:00+05:30",
-   "status": "Standing by. Next run today 21:31 IST.  Progress: 8 rows.",
+   "next_wake": "2026-12-10T22:31:00+05:30",
+   "status": "Standing by. Next run today 22:31 IST.  Progress: 8 rows.",
    "status_as_of": "2026-12-10T20:40:19+05:30",
    "links": [],
    "count": "8 rows",
@@ -1516,7 +1516,7 @@
    "url": "https://github.com/sujay119/jobs",
    "url_label": "open the repo",
    "status": "Public repo, one real day of roles committed every morning. Latest day 2026-12-10: 15 new roles (8 in India, 3 remote, 4 elsewhere), 0 dropped as closed. Counts read from the repo at each refresh.",
-   "status_as_of": "2026-12-10T21:26:08+05:30",
+   "status_as_of": "2026-12-10T21:37:53+05:30",
    "links": []
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
@@ -1526,10 +1526,10 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-10T21:25:20+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 21:25 IST.",
+   "status": "Standing by, wakes when Sujay messages. Last activity today 21:25 IST.",
    "status_as_of": "2026-12-10T21:25:20+05:30",
    "links": [
     {
@@ -1561,7 +1561,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T21:26:08+05:30",
+   "at": "2026-12-10T21:37:53+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
