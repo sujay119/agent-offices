@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:36:50+05:30",
+ "generated_at": "2026-12-10T10:41:13+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -7,17 +7,17 @@
    "title": "Daddy Jobs Office",
    "desc": "Sujay's job search in one place. The daily leads agent finds small funded startups and verified founder contacts; the Sellbird components write one email per contact and the tracker follows every send and follow-up. Nothing sends without his click. Vadsen is named only as the project he built.",
    "agents": [
-    "agent-01M9F5FDA66A25447G6SNQ2DXY",
-    "agent-01M9F50W7P3R76QTZR4QFR9F2N",
-    "agent-01M9F5FE93G2QJZW4FHEGADF5D",
-    "agent-01M9F5FF7KB8ET1VHQP6KGTGG4",
-    "agent-01M9F5375RAT1FFVRZCZT9YFBM",
-    "agent-01M9F50F9JGA1S3ZEP7FJFF4MX",
     "agent-01M9F534ESBZ70DZ5B6E7RX3XX",
+    "agent-01M9F5FE93G2QJZW4FHEGADF5D",
+    "agent-01M9F5FDA66A25447G6SNQ2DXY",
+    "agent-01M9F50GKXPNNRZAQES7JAH472",
+    "agent-01M9F50F9JGA1S3ZEP7FJFF4MX",
+    "agent-01M9F5FF7KB8ET1VHQP6KGTGG4",
+    "agent-01M9F50W7P3R76QTZR4QFR9F2N",
+    "agent-01M9F5375RAT1FFVRZCZT9YFBM",
     "agent-01M7ZKQFH2JTFJ878V5PC711K3",
     "agent-01M97R7F09QH8MECGFTCWY0P1P",
     "agent-01M9F56B5XSWMKYMX7EYM233CG",
-    "agent-01M9F50GKXPNNRZAQES7JAH472",
     "sellbird-scout",
     "sellbird-writer",
     "sellbird-sender",
@@ -433,10 +433,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T10:36:50+05:30",
+   "last_active": "2026-12-10T10:41:13+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:50+05:30",
+   "status": "Working now. Last activity today 10:41 IST.",
+   "status_as_of": "2026-12-10T10:41:13+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -470,10 +470,10 @@
    "role": "Trend Scout (lead)",
    "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
-   "state": "active",
+   "state": "off",
    "last_active": "2026-12-10T10:28:05+05:30",
    "next_wake": null,
-   "status": "Working now: sending a report. Last activity today 10:28 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 10:28 IST.",
    "status_as_of": "2026-12-10T10:28:05+05:30",
    "links": [
     {
@@ -809,7 +809,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T10:36:50+05:30",
+   "status_as_of": "2026-12-10T10:41:13+05:30",
    "links": [],
    "doing": null
   },
@@ -877,10 +877,10 @@
    "about": "Stage 6 of the job hunt: the tracker, the single record of who was contacted and what happened.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:36:42+05:30",
+   "last_active": "2026-12-10T10:36:53+05:30",
    "next_wake": null,
    "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:42+05:30",
+   "status_as_of": "2026-12-10T10:36:53+05:30",
    "links": []
   },
   "agent-01M9F50GKXPNNRZAQES7JAH472": {
@@ -891,10 +891,10 @@
    "about": "Finds small startups that recently raised funding, for the job hunt.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:31:51+05:30",
+   "last_active": "2026-12-10T10:41:10+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:31 IST.",
-   "status_as_of": "2026-12-10T10:31:51+05:30",
+   "status": "Working now. Last activity today 10:41 IST.",
+   "status_as_of": "2026-12-10T10:41:10+05:30",
    "links": []
   },
   "agent-01M9F5FDA66A25447G6SNQ2DXY": {
@@ -905,10 +905,10 @@
    "about": "One of four cells working the same company list on different slices, plus a company scout.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:36:49+05:30",
+   "last_active": "2026-12-10T10:41:11+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:49+05:30",
+   "status": "Working now. Last activity today 10:41 IST.",
+   "status_as_of": "2026-12-10T10:41:11+05:30",
    "links": []
   },
   "agent-01M9F50W7P3R76QTZR4QFR9F2N": {
@@ -919,10 +919,10 @@
    "about": "Stage 3 of the job hunt: verifies every contact address before it can reach a draft.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:36:49+05:30",
+   "last_active": "2026-12-10T10:37:31+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:49+05:30",
+   "status": "Working now. Last activity today 10:37 IST.",
+   "status_as_of": "2026-12-10T10:37:31+05:30",
    "links": []
   },
   "agent-01M9F4HZZQWFD3B133S4M2VF16": {
@@ -947,10 +947,10 @@
    "about": "Finds startups hiring right now for fresher roles, from job boards.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:36:13+05:30",
+   "last_active": "2026-12-10T10:40:43+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:13+05:30",
+   "status": "Working now. Last activity today 10:40 IST.",
+   "status_as_of": "2026-12-10T10:40:43+05:30",
    "links": []
   },
   "agent-01M9F534ESBZ70DZ5B6E7RX3XX": {
@@ -961,10 +961,10 @@
    "about": "Stage 3 of the job hunt: given named people at hiring companies, finds each person's address.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:36:06+05:30",
+   "last_active": "2026-12-10T10:41:12+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:06+05:30",
+   "status": "Working now. Last activity today 10:41 IST.",
+   "status_as_of": "2026-12-10T10:41:12+05:30",
    "links": []
   },
   "agent-01M9F56B5XSWMKYMX7EYM233CG": {
@@ -989,10 +989,10 @@
    "about": "One of four cells working the same company list on different slices, plus a company scout.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:36:45+05:30",
+   "last_active": "2026-12-10T10:40:12+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:45+05:30",
+   "status": "Working now. Last activity today 10:40 IST.",
+   "status_as_of": "2026-12-10T10:40:12+05:30",
    "links": []
   },
   "agent-01M9F5FE93G2QJZW4FHEGADF5D": {
@@ -1003,10 +1003,10 @@
    "about": "One of four cells working the same company list on different slices, plus a company scout.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T10:36:48+05:30",
+   "last_active": "2026-12-10T10:41:12+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:48+05:30",
+   "status": "Working now. Last activity today 10:41 IST.",
+   "status_as_of": "2026-12-10T10:41:12+05:30",
    "links": []
   },
   "sellbird-scout": {
@@ -1202,10 +1202,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-10T10:36:39+05:30",
+   "last_active": "2026-12-10T10:41:13+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 10:36 IST.",
-   "status_as_of": "2026-12-10T10:36:39+05:30",
+   "status": "Working now. Last activity today 10:41 IST.",
+   "status_as_of": "2026-12-10T10:41:13+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1236,9 +1236,19 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T10:36:50+05:30",
+   "at": "2026-12-10T10:41:13+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
+  },
+  {
+   "at": "2026-12-10T10:40:01+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Honest yield math as of 10:40. Finder cell 2: 83 companies opened, 38 named decision makers, 4 published emails, 17 junior-friendly roles. Scout run 1: 67 companies, 38 live roles, 7 junior-friendly with the posting as evidence. So published emails run at..."
+  },
+  {
+   "at": "2026-12-10T10:37:33+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Dec 10 verification done to the free limit: 35 of today's 37 checked, 15 clean, 18 risky or catch-all, 1 dead, 2 unknown. Catch-all dominates because the big AI labs run catch-all mail servers, so no checker can confirm a mailbox there. Credits now zero; 20..."
   },
   {
    "at": "2026-12-10T10:30:22+05:30",
@@ -1269,16 +1279,6 @@
    "at": "2026-12-09T09:44:16+05:30",
    "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
    "text": "Dec 9 batch (5 contacts) delivered 09:20, master PDF (202) delivered 08:19 on his ask, dashboard total 208. Next wake Dec 10."
-  },
-  {
-   "at": "2026-12-08T09:19:17+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Dec 8 dashboard sync live: hiring.json total 203 contacts, verified on the live site."
-  },
-  {
-   "at": "2026-12-08T09:18:08+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly."
   }
  ]
 }
