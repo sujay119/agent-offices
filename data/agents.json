@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:12:23+05:30",
+ "generated_at": "2026-12-10T11:22:15+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -9,8 +9,8 @@
    "agents": [
     "jobs-repo",
     "agent-01M9F5FF7KB8ET1VHQP6KGTGG4",
-    "agent-01M9F71CE8S9NW9Y6YDER7TP8D",
     "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+    "agent-01M9F71CE8S9NW9Y6YDER7TP8D",
     "agent-01M9F534ESBZ70DZ5B6E7RX3XX",
     "agent-01M9F5ZM6NY5V421GN8W4GFMHS",
     "agent-01M9F5FDA66A25447G6SNQ2DXY",
@@ -309,10 +309,10 @@
    "about": "Every morning (about 09:15 IST) finds small funded startups, checks a public source for each founder or hiring email, removes duplicates, builds the daily contacts PDF and logs each contact on the ledger. No outbound emails, no purchases.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T11:04:02+05:30",
+   "last_active": "2026-12-10T11:20:07+05:30",
    "next_wake": "2026-12-10T18:00:00+05:30",
-   "status": "Working now. Last activity today 11:04 IST.",
-   "status_as_of": "2026-12-10T11:04:02+05:30",
+   "status": "Working now. Last activity today 11:20 IST.",
+   "status_as_of": "2026-12-10T11:20:07+05:30",
    "links": []
   },
   "agent-01M33M3A8HTPHHSA56925Y89BX": {
@@ -431,10 +431,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T11:12:23+05:30",
+   "last_active": "2026-12-10T11:22:15+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 11:12 IST.",
-   "status_as_of": "2026-12-10T11:12:23+05:30",
+   "status": "Working now. Last activity today 11:22 IST.",
+   "status_as_of": "2026-12-10T11:22:15+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -807,7 +807,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T11:12:23+05:30",
+   "status_as_of": "2026-12-10T11:22:15+05:30",
    "links": [],
    "doing": null
   },
@@ -987,10 +987,10 @@
    "about": "One of four cells working the same company list on different slices, plus a company scout.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T11:11:50+05:30",
-   "next_wake": null,
-   "status": "Working now. Last activity today 11:11 IST.",
-   "status_as_of": "2026-12-10T11:11:50+05:30",
+   "last_active": "2026-12-10T11:21:46+05:30",
+   "next_wake": "2026-12-10T11:31:45+05:30",
+   "status": "Working now. Last activity today 11:21 IST.",
+   "status_as_of": "2026-12-10T11:21:46+05:30",
    "links": []
   },
   "agent-01M9F5FE93G2QJZW4FHEGADF5D": {
@@ -1028,10 +1028,10 @@
    "role": "Jobs repo publisher",
    "about": "Keeps the public repo at github.com/sujay119/jobs current: one real day of fresher-friendly roles committed every morning, public postings only, no contact details.",
    "office": "jobs",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-10T11:05:56+05:30",
    "next_wake": "2026-12-11T06:30:00+05:30",
-   "status": "Working now. Last activity today 11:05 IST.",
+   "status": "Standing by. Next run Fri 11 Dec 06:30 IST.",
    "status_as_of": "2026-12-10T11:05:56+05:30",
    "links": []
   },
@@ -1234,7 +1234,7 @@
    "url": "https://github.com/sujay119/jobs",
    "url_label": "open the repo",
    "status": "Public repo, one real day of roles committed every morning. Latest day 2026-12-10: 15 new roles (8 in India, 3 remote, 4 elsewhere), 0 dropped as closed. Counts read from the repo at each refresh.",
-   "status_as_of": "2026-12-10T11:12:23+05:30",
+   "status_as_of": "2026-12-10T11:22:15+05:30",
    "links": []
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
@@ -1245,10 +1245,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-10T11:12:23+05:30",
+   "last_active": "2026-12-10T11:21:45+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 11:12 IST.",
-   "status_as_of": "2026-12-10T11:12:23+05:30",
+   "status": "Working now. Last activity today 11:21 IST.",
+   "status_as_of": "2026-12-10T11:21:45+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1279,7 +1279,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T11:12:23+05:30",
+   "at": "2026-12-10T11:22:15+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
