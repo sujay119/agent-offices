@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:50:15+05:30",
+ "generated_at": "2026-12-10T20:00:54+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -9,13 +9,12 @@
    "agents": [
     "jobs-repo",
     "agent-01M9FBJS5TN71S7XPGN76B7TD1",
+    "agent-01M7ZKQFH2JTFJ878V5PC711K3",
     "agent-01M9FBDAMWBKKZ4D53NYNN7S9Q",
-    "agent-01M9FAJ235ZNDG5JJRE0X5BZ98",
     "agent-01M9FBJXS1KRD70BJQ81T6XXQ1",
     "agent-01M9FGF9KWFX3VC44QY10J0TH5",
     "agent-01M9F9B1P79R5QT0VPN1CM4B1N",
     "agent-01M9F9B3EAWB370QFESRRXTFZ5",
-    "agent-01M7ZKQFH2JTFJ878V5PC711K3",
     "agent-01M9FBDBT4PB2VA6KE21BMGBAD",
     "agent-01M9FBD4WQV7NWGHXHJCJKM3C9",
     "agent-01M9FBGH9XK3744RVCX6CFZKWZ",
@@ -23,6 +22,7 @@
     "agent-01M9FBES18CB82C2QRS15521DD",
     "agent-01M9FBD6BDB9C9JADBKNYJ30RD",
     "agent-01M9FBF0GAVWPT225AYN4KKBMY",
+    "agent-01M9FAJ235ZNDG5JJRE0X5BZ98",
     "agent-01M9F9ACE8XQR1SRFTNFPGPETP",
     "agent-01M9F534ESBZ70DZ5B6E7RX3XX",
     "agent-01M9F9CDNJSVC5X5SVC6CPP0QW",
@@ -385,14 +385,14 @@
    "role": "PDF assembler",
    "about": "Finds the daily startup leads, checks a public source for each founder or hiring email, removes duplicates and logs each contact on the ledger. Since Dec 10 it builds one PDF a day at 8pm instead of running commentary. No outbound emails, no purchases.",
    "office": "jobs",
-   "state": "standing_by",
-   "last_active": "2026-12-10T18:34:49+05:30",
-   "next_wake": "2026-12-10T19:50:00+05:30",
-   "status": "Standing by. Next run today 19:50 IST.  Progress: 1121 rows \u00b7 852 roles.",
-   "status_as_of": "2026-12-10T18:34:49+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T19:56:09+05:30",
+   "next_wake": "2026-12-11T18:00:00+05:30",
+   "status": "Working now. Last activity today 19:56 IST.  Progress: 224 contacts.",
+   "status_as_of": "2026-12-10T19:56:09+05:30",
    "links": [],
-   "count": "1121 rows \u00b7 852 roles",
-   "count_at": "2026-12-10T18:34:46+05:30",
+   "count": "224 contacts",
+   "count_at": "2026-12-10T19:55:57+05:30",
    "stale": false
   },
   "agent-01M33M3A8HTPHHSA56925Y89BX": {
@@ -511,10 +511,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T19:50:15+05:30",
+   "last_active": "2026-12-10T20:00:54+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 19:50 IST.",
-   "status_as_of": "2026-12-10T19:50:15+05:30",
+   "status": "Working now. Last activity today 20:00 IST.",
+   "status_as_of": "2026-12-10T20:00:54+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -859,7 +859,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T19:50:15+05:30",
+   "status_as_of": "2026-12-10T20:00:54+05:30",
    "links": [],
    "doing": null
   },
@@ -1256,10 +1256,10 @@
    "role": "Outreach tracker",
    "about": "Keeps one Google Sheet of the whole campaign: company, contact, email, role, location, priority tier, source, date drafted, date sent, status, reply and follow-up due. Rows exist only for verified addresses, and a row moves to sent only when Sujay or his Gmail says it was sent.",
    "office": "jobs",
-   "state": "active",
+   "state": "off",
    "last_active": "2026-12-10T19:47:25+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 19:47 IST.",
+   "status": "Off. Idle, no schedule, wakes only when given work. Last activity today 19:47 IST.",
    "status_as_of": "2026-12-10T19:47:25+05:30",
    "links": [],
    "stale": false
@@ -1365,10 +1365,10 @@
    "about": "Works 15 company career pages daily (Zapier, GitLab, Automattic and the rest) and writes every fresher-friendly role it finds to the shared board.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T19:49:31+05:30",
+   "last_active": "2026-12-10T19:51:22+05:30",
    "next_wake": "2026-12-10T20:31:29+05:30",
-   "status": "Working now. Last activity today 19:49 IST.",
-   "status_as_of": "2026-12-10T19:49:31+05:30",
+   "status": "Working now. Last activity today 19:51 IST.",
+   "status_as_of": "2026-12-10T19:51:22+05:30",
    "links": [],
    "stale": false
   },
@@ -1427,10 +1427,10 @@
    "about": "Stage two of the shared board chain: takes the companies on OPEN COMPANIES and finds the named decision maker at each, writing them to PEOPLE. Does not look for emails.",
    "office": "jobs",
    "state": "active",
-   "last_active": "2026-12-10T19:50:12+05:30",
+   "last_active": "2026-12-10T20:00:50+05:30",
    "next_wake": "2026-12-10T20:03:59+05:30",
-   "status": "Working now. Last activity today 19:50 IST.",
-   "status_as_of": "2026-12-10T19:50:12+05:30",
+   "status": "Working now. Last activity today 20:00 IST.",
+   "status_as_of": "2026-12-10T20:00:50+05:30",
    "links": [],
    "stale": false
   },
@@ -1441,10 +1441,10 @@
    "role": "Email desk 1",
    "about": "Stage three of the shared board chain: takes the named people on the PEOPLE tab and turns each into a real email address, writing finds to LIVE FINDS. Never picks companies or people.",
    "office": "jobs",
-   "state": "active",
+   "state": "standing_by",
    "last_active": "2026-12-10T19:41:46+05:30",
    "next_wake": "2026-12-10T20:31:00+05:30",
-   "status": "Working now. Last activity today 19:41 IST.  Progress: 66 rows.",
+   "status": "Standing by. Next run today 20:31 IST.  Progress: 66 rows.",
    "status_as_of": "2026-12-10T19:41:46+05:30",
    "links": [],
    "count": "66 rows",
@@ -1514,7 +1514,7 @@
    "url": "https://github.com/sujay119/jobs",
    "url_label": "open the repo",
    "status": "Public repo, one real day of roles committed every morning. Latest day 2026-12-10: 15 new roles (8 in India, 3 remote, 4 elsewhere), 0 dropped as closed. Counts read from the repo at each refresh.",
-   "status_as_of": "2026-12-10T19:50:15+05:30",
+   "status_as_of": "2026-12-10T20:00:54+05:30",
    "links": []
   },
   "agent-01M32GWXHXV1GGVF7NK7BXEGNW": {
@@ -1525,10 +1525,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-10T19:50:12+05:30",
+   "last_active": "2026-12-10T20:00:52+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 19:50 IST.",
-   "status_as_of": "2026-12-10T19:50:12+05:30",
+   "status": "Working now. Last activity today 20:00 IST.",
+   "status_as_of": "2026-12-10T20:00:52+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1559,9 +1559,14 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T19:50:15+05:30",
+   "at": "2026-12-10T20:00:54+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
+  },
+  {
+   "at": "2026-12-10T19:55:13+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Delivered the 10 Dec PDF at 19:55: 32 pages, 300 contacts all with an address, 200 roles, 150 people on 150 addresses, built off the 17:45 snapshot."
   },
   {
    "at": "2026-12-10T12:34:01+05:30",
@@ -1597,11 +1602,6 @@
    "at": "2026-12-10T10:37:33+05:30",
    "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
    "text": "Dec 10 verification done to the free limit: 35 of today's 37 checked, 15 clean, 18 risky or catch-all, 1 dead, 2 unknown. Catch-all dominates because the big AI labs run catch-all mail servers, so no checker can confirm a mailbox there. Credits now zero; 20..."
-  },
-  {
-   "at": "2026-12-10T10:30:22+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "His workbook resolved: two files from Nov 21 give 1,599 distinct companies, not 2,000. Only 100 have ever had a contact logged, so 1,499 are untouched and nearly all prior output came from outside his sheet. Size mix: 619 at 1-10, 762 at 11-50, 74 at 51-200,..."
   }
  ]
 }
