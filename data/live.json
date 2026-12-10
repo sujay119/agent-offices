@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-10T19:50:15+05:30",
+  "as_of": "2026-12-10T20:00:54+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
     "PDF assembler": {
-      "count": "1121 rows \u00b7 852 roles",
-      "at": "2026-12-10T18:34:46+05:30"
+      "count": "224 contacts",
+      "at": "2026-12-10T19:55:57+05:30"
     },
     "Cell 1 lead": {
       "count": "1308 rows",
