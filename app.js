@@ -3,9 +3,9 @@
 const SKIN=['#f1c9a5','#d9a06f','#b9794a','#8a5a3a','#f5d5b8'];
 const HAIR=['#2b1d14','#5a3a22','#c9a24a','#1b1b1b','#7a2e1f','#8f8f99'];
 const SHIRT=['#3b6cff','#e5484d','#30a46c','#f5a524','#8e4ec6','#12a594'];
-const COLORS={sellbird:'#e5a00d',hiring:'#3b6cff',marketing:'#e93d82',video:'#f5a524',core:'#12a594',study:'#8e4ec6',errands:'#30a46c'};
+const COLORS={jobs:'#3b6cff',sellbird:'#e5a00d',hiring:'#3b6cff',marketing:'#e93d82',video:'#f5a524',core:'#12a594',study:'#8e4ec6',errands:'#30a46c'};
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
-let DATA=null,HIRING=null,err=null,lastPoll=null,cur='hiring',sel=null;
+let DATA=null,HIRING=null,err=null,lastPoll=null,cur='jobs',sel=null;
 async function poll(){
   try{
     const r=await fetch('data/agents.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('agents '+r.status);DATA=await r.json();
@@ -142,8 +142,9 @@ function render(){
   const ist=IST(new Date().toISOString());document.getElementById('clock').textContent=ist+' IST'+(DATA?' · data built '+IST(DATA.generated_at)+' IST':'');
   if(!DATA){document.getElementById('polled').textContent=err?'Data load failed ('+err+').':'';return}
   const o=office();
-  document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.filter(k=>DATA.agents[k].state!=='merged').length})</button>`).join('');
-  document.getElementById('oname').textContent=o.title;document.getElementById('odesc').textContent=o.desc;
+  document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.filter(k=>DATA.agents[k].state!=='merged').length})${x.paused?' · paused':''}</button>`).join('');
+  document.getElementById('oname').textContent=o.title+(o.paused?' (paused)':'');
+  document.getElementById('odesc').innerHTML=esc(o.desc)+(o.paused?` <span style="display:inline-block;padding:2px 8px;border:1px solid #f5a524;color:#f5a524;border-radius:3px;font-size:11px;vertical-align:middle">PAUSED</span><br><span style="color:#f5a524;font-size:12px">${esc(o.paused_note||'')}</span>`:'');
   const ag=agentsOf(o);
   if(!ag.find(a=>a.key===sel))sel=ag.length?ag[0].key:null;
   const cnt=s=>ag.filter(a=>a.state===s).length;
@@ -153,14 +154,14 @@ function render(){
   document.getElementById('agentpanel').innerHTML=a?`<h3>${esc(a.role)}</h3><div class="r" style="color:#7f8ba3;font-size:12px">${esc(a.name)}</div><p>${esc(a.about)}</p>${a.roles?`<div class="links">5 roles: ${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div><div style="font-size:11px;color:#7f8ba3;margin:4px 0 8px">${esc(a.roles_note||'')}</div>`:''}<div>${esc(a.status)} <small style="color:#7f8ba3">${esc(asOf(a.status_as_of))}</small></div>`+
     (a.last_active?`<div style="margin-top:6px;color:#aab6cc;font-size:12px">Last activity: ${esc(IST(a.last_active,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}))} IST</div>`:'')+
     (a.next_wake?`<div style="color:#aab6cc;font-size:12px">Next scheduled run: ${esc(IST(a.next_wake,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}))} IST</div>`:'')+
-    ((a.links||[]).length?`<div class="links">Connected to: ${a.links.map(l=>{const t=DATA.agents[l.to];return `<span>${esc(t?t.role:l.to==='ledger'?'hiring ledger':l.to)}: ${esc(l.label)}</span>`}).join('')}</div>`:''):`<h3>No agents here</h3><p>This office is off.</p>`;
+    ((a.links||[]).length?`<div class="links">Connected to: ${a.links.map(l=>{const t=DATA.agents[l.to];return `<span>${esc(t?t.role:l.to==='ledger'?'contacts ledger':l.to)}: ${esc(l.label)}</span>`}).join('')}</div>`:''):`<h3>No agents here</h3><p>This office is off.</p>`;
   const feed=DATA.feed.filter(f=>cur==='core'||f.agent===(ag[0]&&ag[0].key)||ag.some(x=>x.key===f.agent));
   document.getElementById('feed').innerHTML=(feed.length?feed:[]).map(f=>{const x=DATA.agents[f.agent];return `<li><b>${esc(x?x.role:f.agent)}</b> ${esc(f.text)}<small>${esc(asOf(f.at))}</small></li>`}).join('')||'<li>No recent reports for this office.</li>';
   const L=document.getElementById('ledger');
-  if(cur==='hiring'&&HIRING){
+  if(o.ledger&&HIRING){
     const days=Object.entries(HIRING.days),mx=Math.max(...days.map(d=>d[1]));
     const recent=HIRING.contacts.slice(-8).reverse();
-    L.hidden=false;L.innerHTML=`<h3>Real hiring ledger <span class="tag real">REAL</span></h3><div style="color:#8a96ad;font-size:12px">${HIRING.total} contacts logged by the daily leads agent. Emails masked.</div><div class="bars">${days.map(d=>`<div title="${d[0]}: ${d[1]}" style="height:${Math.max(4,d[1]/mx*100)}%"><span>${d[1]}</span></div>`).join('')}</div><div class="bl">${days.map(d=>`<span>${d[0].slice(8)}</span>`).join('')}</div><table style="margin-top:10px"><tr><th>Date</th><th>Contact</th><th>Company</th><th>Location</th></tr>${recent.map(c=>`<tr><td>${esc(c.date)}</td><td>${esc(c.name)}</td><td>${esc(c.company)}</td><td>${esc(c.loc)}</td></tr>`).join('')}</table>`;
+    L.hidden=false;L.innerHTML=`<h3>Real contacts ledger <span class="tag real">REAL</span></h3><div style="color:#8a96ad;font-size:12px">${HIRING.total} contacts logged by the daily leads agent for job outreach. Emails masked.</div><div class="bars">${days.map(d=>`<div title="${d[0]}: ${d[1]}" style="height:${Math.max(4,d[1]/mx*100)}%"><span>${d[1]}</span></div>`).join('')}</div><div class="bl">${days.map(d=>`<span>${d[0].slice(8)}</span>`).join('')}</div><table style="margin-top:10px"><tr><th>Date</th><th>Contact</th><th>Company</th><th>Location</th></tr>${recent.map(c=>`<tr><td>${esc(c.date)}</td><td>${esc(c.name)}</td><td>${esc(c.company)}</td><td>${esc(c.loc)}</td></tr>`).join('')}</table>`;
   }else L.hidden=true;
   document.getElementById('polled').textContent=err?('Data load failed ('+err+'), showing last known data.'):(lastPoll?('Page last checked for new data '+lastPoll.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata'})+' IST.'):'');
 }
@@ -168,5 +169,5 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('#tabs button');if(b){cur=b.dataset.k;sel=null;location.hash=cur;render();return}
   const c=e.target.closest('.card');if(c){sel=c.dataset.k;render()}
 });
-if(location.hash)cur=location.hash.slice(1);
+if(location.hash)cur=location.hash.slice(1);if(cur==='hiring')cur='jobs';
 render();poll();setInterval(poll,60000);setInterval(render,15000);requestAnimationFrame(frame);
