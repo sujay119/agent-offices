@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T16:17:28+05:30",
+  "as_of": "2026-12-10T16:29:06+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
     "PDF assembler": {
@@ -9,6 +9,10 @@
     "Cell 1 lead": {
       "count": "1308 rows",
       "at": "2026-12-10T11:55:45+05:30"
+    },
+    "Email fetcher": {
+      "count": "7 rows",
+      "at": "2026-12-10T16:26:18+05:30"
     },
     "Cell 3 lead": {
       "count": "509 rows",
@@ -30,10 +34,6 @@
       "count": "9 rows",
       "at": "2026-12-10T14:20:57+05:30"
     },
-    "Portal D": {
-      "count": "6 companies \u00b7 6 rows \u00b7 2 people",
-      "at": "2026-12-10T15:55:01+05:30"
-    },
     "Portal G": {
       "count": "3 rows",
       "at": "2026-12-10T14:05:33+05:30"
@@ -50,13 +50,9 @@
       "count": "49 people",
       "at": "2026-12-10T14:07:46+05:30"
     },
-    "People desk 1": {
-      "count": "9 rows",
-      "at": "2026-12-10T16:10:59+05:30"
-    },
     "Email desk 1": {
-      "count": "4 companies \u00b7 40 rows",
-      "at": "2026-12-10T15:54:49+05:30"
+      "count": "24 companies \u00b7 17 rows",
+      "at": "2026-12-10T16:25:47+05:30"
     },
     "People desk 4": {
       "count": "72 companies \u00b7 523 emails",
