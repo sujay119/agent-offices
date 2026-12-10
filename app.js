@@ -10,6 +10,9 @@ async function poll(){
   try{
     const r=await fetch('data/agents.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('agents '+r.status);DATA=await r.json();
     try{const h=await fetch('data/hiring.json?t='+Date.now(),{cache:'no-store'});if(h.ok)HIRING=await h.json()}catch(e){}
+    try{const lv=await fetch('data/live.json?t='+Date.now(),{cache:'no-store'});if(lv.ok){const LIVE=await lv.json();
+      for(const k in DATA.agents){const d2=LIVE.desks&&LIVE.desks[DATA.agents[k].role];if(d2&&d2.count){DATA.agents[k].count=d2.count;DATA.agents[k].count_at=d2.at}}
+      DATA.live_as_of=LIVE.as_of}}catch(e){}
     err=null;lastPoll=new Date();
     if(!DATA.offices.find(o=>o.id===cur))cur=DATA.offices[0].id;
   }catch(e){err=String(e)}
@@ -39,7 +42,7 @@ function room(color,dim,t){
   rect(0,0,W,100,'#222c42');rect(0,96,W,8,'#0e1420');
   for(let k=0;k<4;k++){const wx=60+k*220;rect(wx,18,120,62,'#0b1220');rect(wx+4,22,112,54,'#1e3a5f');rect(wx+4,22,112,20,'#2d5a8f');rect(wx+58,22,4,54,'#0b1220')}
   rect(430,14,100,6,color);
-  const hh=IST(new Date().toISOString());
+  const hh=IST((DATA&&DATA.generated_at)||new Date().toISOString());
   rect(880,20,52,52,'#e6ebf5');rect(883,23,46,46,'#0e1420');cx.fillStyle='#e6ebf5';cx.font='bold 12px monospace';cx.textAlign='center';cx.fillText(hh,906,52);
   [[24,130],[920,130],[24,H-60],[920,H-60]].forEach(([px,py])=>{rect(px-8,py+14,16,14,'#7a4b2a');rect(px-10,py-6,20,20,'#2f8f4f');rect(px-5,py-14,10,10,'#3cb371')});
 }
@@ -139,7 +142,7 @@ cv.addEventListener('click',e=>{const o=office();if(!o)return;const r=cv.getBoun
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 const SL={active:'Working now',standing_by:'Standing by',off:'Off',awaiting:'Awaiting setup',disabled:'Disabled',merged:'Merged into lead'};
 function render(){
-  const ist=IST(new Date().toISOString());document.getElementById('clock').textContent=ist+' IST'+(DATA?' · data built '+IST(DATA.generated_at)+' IST':'');
+  document.getElementById('clock').textContent=DATA?('Data as of '+IST(DATA.generated_at)+' IST'):'Loading';
   if(!DATA){document.getElementById('polled').textContent=err?'Data load failed ('+err+').':'';return}
   const o=office();
   document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.tab||x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.filter(k=>DATA.agents[k].state!=='merged').length})${x.paused?' · paused':''}</button>`).join('');
