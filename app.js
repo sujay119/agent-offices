@@ -121,12 +121,32 @@ function drawRooms(o,t){
     });
   });
 }
+function secLayout(o){
+  const cols=6,cw=(W-80)/cols;let y=140;const out=[];
+  for(const s of (o.sections||[])){
+    const n=s.agents.length,rows=Math.max(1,Math.ceil(n/cols)),y0=y;
+    out.push({title:s.title,y0,agents:s.agents,pos:s.agents.map((k,i)=>({x:40+cw*((i%cols)+0.5),y:y0+46+Math.floor(i/cols)*190}))});
+    y=y0+46+rows*190+8;
+  }
+  return {sections:out,height:y+16};
+}
+function drawSections(o,t){
+  const L=secLayout(o);
+  L.sections.forEach(s=>{
+    rect(24,s.y0,W-48,28,'#141d2e');
+    const on=s.agents.filter(k=>DATA.agents[k].state==='active').length;
+    cx.textAlign='left';cx.fillStyle='#9fb3d9';cx.font='bold 12px monospace';cx.fillText(s.title.toUpperCase()+' ('+s.agents.length+')',38,s.y0+19);
+    cx.textAlign='right';cx.fillStyle=on?'#4ade80':'#6b7690';cx.fillText(on+' working',W-38,s.y0+19);
+    s.agents.forEach((k,i)=>drawDesk(s.pos[i],DATA.agents[k],k===sel,t,i));
+  });
+}
 function frame(){
   const t=Date.now()/1000;cx.clearRect(0,0,W,H);
   const o=office();
-  if(o){const nh=o.id==='twitter'?1075:sizeFor(o.agents.length);if(nh!==cv.height){cv.height=nh;H=nh;cx.imageSmoothingEnabled=false}}
+  if(o){const nh=o.sections?secLayout(o).height:(o.id==='twitter'?1075:sizeFor(o.agents.length));if(nh!==cv.height){cv.height=nh;H=nh;cx.imageSmoothingEnabled=false}}
   if(!DATA||!o){cx.fillStyle='#0b0f17';cx.fillRect(0,0,W,H);cx.fillStyle='#8a96ad';cx.font='14px monospace';cx.textAlign='center';cx.fillText(err?'Could not load agent data':'Loading agents...',W/2,H/2);requestAnimationFrame(frame);return}
   if(o.id==='twitter'){drawRooms(o,t);requestAnimationFrame(frame);return}
+  if(o.sections&&o.sections.length){drawSections(o,t);requestAnimationFrame(frame);return}
   room(COLORS[o.id]||'#3b6cff',false,t);
   const ag=agentsOf(o),lay=layout(ag.length);
   // real links between agents in this office
@@ -137,7 +157,9 @@ function frame(){
 }
 cv.addEventListener('click',e=>{const o=office();if(!o)return;const r=cv.getBoundingClientRect(),mx=(e.clientX-r.left)*W/r.width,my=(e.clientY-r.top)*cv.height/r.height;
   if(o.id==='twitter'){(o.rooms||[]).forEach((rm,ri)=>rm.agents.forEach((k,ki)=>{if(Math.abs(mx-DX(ki))<64&&my>=BY(ri)+28&&my<=BY(ri)+BH){sel=k;render()}}));return}
-  const ag=agentsOf(o),lay=layout(ag.length);let best=-1,bd=1e9;lay.forEach((L,i)=>{const d=Math.hypot(mx-L.x,my-(L.y+60));if(d<bd){bd=d;best=i}});
+  const ag=agentsOf(o);let best=-1,bd=1e9;
+  if(o.sections){secLayout(o).sections.forEach(s=>s.pos.forEach((L,i)=>{const d=Math.hypot(mx-L.x,my-(L.y+60));if(d<bd){bd=d;best=ag.indexOf(s.agents[i])}}))}
+  else{const lay=layout(ag.length);lay.forEach((L,i)=>{const d=Math.hypot(mx-L.x,my-(L.y+60));if(d<bd){bd=d;best=i}})}
   if(bd<90){sel=ag[best].key;render()}});
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 const SL={active:'Working now',standing_by:'Standing by',off:'Off',awaiting:'Awaiting setup',disabled:'Disabled',merged:'Merged into lead'};
