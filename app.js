@@ -142,7 +142,7 @@ function render(){
   const ist=IST(new Date().toISOString());document.getElementById('clock').textContent=ist+' IST'+(DATA?' · data built '+IST(DATA.generated_at)+' IST':'');
   if(!DATA){document.getElementById('polled').textContent=err?'Data load failed ('+err+').':'';return}
   const o=office();
-  document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.filter(k=>DATA.agents[k].state!=='merged').length})${x.paused?' · paused':''}</button>`).join('');
+  document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.tab||x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.filter(k=>DATA.agents[k].state!=='merged').length})${x.paused?' · paused':''}</button>`).join('');
   document.getElementById('oname').textContent=o.title+(o.paused?' (paused)':'');
   document.getElementById('odesc').innerHTML=esc(o.desc)+(o.paused?` <span style="display:inline-block;padding:2px 8px;border:1px solid #f5a524;color:#f5a524;border-radius:3px;font-size:11px;vertical-align:middle">PAUSED</span><br><span style="color:#f5a524;font-size:12px">${esc(o.paused_note||'')}</span>`:'');
   const ag=agentsOf(o);
