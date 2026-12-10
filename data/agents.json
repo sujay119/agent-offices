@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:05:38+05:30",
+ "generated_at": "2026-12-10T09:39:58+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -131,8 +131,8 @@
    "desc": "The coordinator, platform agents and the agent that builds this page.",
    "agents": [
     "agent-01M92PSA8WZBB1F48VVJW1RYV9",
-    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
+    "agent-01M33M3A3E12ZBNG6735VB1VFQ",
     "agent-01M9DPMCJE9VFXANNR8EZQ29EB",
     "agent-01M9DPW4KJDR8ZEXTKEQR81SRY",
     "agent-01M9DP3NHPT87YGFXGR78P9JFE",
@@ -296,9 +296,9 @@
    "about": "Every morning (about 09:15 IST) finds small funded startups, checks a public source for each founder or hiring email, removes duplicates, builds the daily contacts PDF and logs each contact on the ledger. No outbound emails, no purchases.",
    "office": "hiring",
    "state": "standing_by",
-   "last_active": "2026-12-09T09:22:46+05:30",
-   "next_wake": "2026-12-10T09:15:00+05:30",
-   "status": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly.  Next run today 09:15 IST.",
+   "last_active": "2026-12-10T09:21:01+05:30",
+   "next_wake": "2026-12-11T09:15:00+05:30",
+   "status": "Dec 8 batch delivered 09:18 (12 contacts: 1 junior-fit Wingman Law + 11 exploratory YC founders, zero credits). Window was still open, sent directly.  Next run Fri 11 Dec 09:15 IST.",
    "status_as_of": "2026-12-08T09:18:08+05:30",
    "links": [
     {
@@ -423,10 +423,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T06:05:38+05:30",
+   "last_active": "2026-12-10T09:39:58+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 06:05 IST.",
-   "status_as_of": "2026-12-10T06:05:38+05:30",
+   "status": "Working now. Last activity today 09:39 IST.",
+   "status_as_of": "2026-12-10T09:39:58+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -799,7 +799,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T06:05:38+05:30",
+   "status_as_of": "2026-12-10T09:39:58+05:30",
    "links": [],
    "doing": null
   },
@@ -1037,11 +1037,11 @@
    "role": "Coordinator",
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
-   "state": "standing_by",
-   "last_active": "2026-12-09T21:46:26+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T09:35:34+05:30",
    "next_wake": null,
-   "status": "Standing by, wakes when Sujay messages. Last activity Wed 09 Dec 21:46 IST.",
-   "status_as_of": "2026-12-09T21:46:26+05:30",
+   "status": "Working now. Last activity today 09:35 IST.",
+   "status_as_of": "2026-12-10T09:35:34+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1072,9 +1072,14 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T06:05:38+05:30",
+   "at": "2026-12-10T09:39:58+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
+  },
+  {
+   "at": "2026-12-10T09:19:47+05:30",
+   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
+   "text": "Dec 10 batch (16 contacts) delivered 09:20. Next wake Dec 11."
   },
   {
    "at": "2026-12-09T09:44:16+05:30",
@@ -1110,11 +1115,6 @@
    "at": "2026-12-06T09:21:35+05:30",
    "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
    "text": "Dashboard sync confirmed live: hiring.json total 178 contacts (includes 7 previously missing Nov 24 supplement contacts), emails masked."
-  },
-  {
-   "at": "2026-12-06T09:18:57+05:30",
-   "agent": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
-   "text": "Dec 6 batch delivered: 18 contacts (4 junior-fit with live new-grad-ok roles incl. Zatanna + Verdun, 14 exploratory YC F26 founders), zero Apollo credits, PDF 7 pages. Next re-verifications: Dec 2 leads Dec 7, Dec 4 leads Dec 9."
   }
  ]
 }
