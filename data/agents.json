@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:39:58+05:30",
+ "generated_at": "2026-12-10T10:10:36+05:30",
  "source": "tools tasks list, agent activity log, linked todo updates",
  "offices": [
   {
@@ -423,10 +423,10 @@
    "about": "Rebuilds this page every 30 minutes from the live agent list, linked todos and recent reports, then publishes it.",
    "office": "core",
    "state": "active",
-   "last_active": "2026-12-10T09:39:58+05:30",
+   "last_active": "2026-12-10T10:10:36+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 09:39 IST.",
-   "status_as_of": "2026-12-10T09:39:58+05:30",
+   "status": "Working now. Last activity today 10:10 IST.",
+   "status_as_of": "2026-12-10T10:10:36+05:30",
    "links": [
     {
      "to": "agent-01M32GWXHXV1GGVF7NK7BXEGNW",
@@ -461,17 +461,17 @@
    "about": "Team 1 lead. Studies what is really going viral on X (short and long tweets, videos, link posts, launchvideo.com and other creators), scans for fresh trends and hands the compiled candidates to Prediction.",
    "office": "twitter",
    "state": "standing_by",
-   "last_active": "2026-12-09T20:37:36+05:30",
-   "next_wake": "2026-12-10T09:30:00+05:30",
-   "status": "Standing by. Next run today 09:30 IST.",
-   "status_as_of": "2026-12-09T20:37:36+05:30",
+   "last_active": "2026-12-10T09:57:13+05:30",
+   "next_wake": "2026-12-10T15:00:00+05:30",
+   "status": "Standing by. Next run today 15:00 IST.",
+   "status_as_of": "2026-12-10T09:57:13+05:30",
    "links": [
     {
      "to": "agent-01M9303ZM0VP7Z147S6G1FCQSP",
      "label": "hands off to the next team"
     }
    ],
-   "doing": "sending a report"
+   "doing": "reading web pages"
   },
   "agent-01M9314S34XYDMJ4TM5Q6AAD4A": {
    "id": "agent-01M9314S34XYDMJ4TM5Q6AAD4A",
@@ -645,11 +645,11 @@
    "role": "Prediction (lead)",
    "about": "Team 2 lead. Predicts which topics in Sujay's niche (startups, open-source AI) will go viral in the next 24 to 48 hours and ranks the candidates.",
    "office": "twitter",
-   "state": "standing_by",
-   "last_active": "2026-12-09T10:04:32+05:30",
-   "next_wake": "2026-12-10T10:00:00+05:30",
-   "status": "Standing by. Next run today 10:00 IST.",
-   "status_as_of": "2026-12-09T10:04:32+05:30",
+   "state": "active",
+   "last_active": "2026-12-10T10:05:17+05:30",
+   "next_wake": "2026-12-11T10:00:00+05:30",
+   "status": "Working now: sending a report. Last activity today 10:05 IST.",
+   "status_as_of": "2026-12-10T10:05:17+05:30",
    "links": [
     {
      "to": "agent-01M930412KNAVEKCBKEDWZ1ABY",
@@ -799,7 +799,7 @@
    "last_active": "2026-12-09T21:19:29+05:30",
    "next_wake": null,
    "status": "Paused: Sujay said stop (twice). No Kaggle account was created and nothing is training. Resumes only on his go.",
-   "status_as_of": "2026-12-10T09:39:58+05:30",
+   "status_as_of": "2026-12-10T10:10:36+05:30",
    "links": [],
    "doing": null
   },
@@ -1038,10 +1038,10 @@
    "office": "core",
    "about": "Talks to Sujay on WhatsApp, decides what to delegate, and hands work to the task agents. Owns every message that reaches him.",
    "state": "active",
-   "last_active": "2026-12-10T09:35:34+05:30",
+   "last_active": "2026-12-10T10:05:25+05:30",
    "next_wake": null,
-   "status": "Working now. Last activity today 09:35 IST.",
-   "status_as_of": "2026-12-10T09:35:34+05:30",
+   "status": "Working now. Last activity today 10:05 IST.",
+   "status_as_of": "2026-12-10T10:05:25+05:30",
    "links": [
     {
      "to": "agent-01M7ZKQFH2JTFJ878V5PC711K3",
@@ -1072,7 +1072,7 @@
  },
  "feed": [
   {
-   "at": "2026-12-10T09:39:58+05:30",
+   "at": "2026-12-10T10:10:36+05:30",
    "agent": "agent-01M92PSA8WZBB1F48VVJW1RYV9",
    "text": "Dashboard refreshed from the live agent list."
   },
