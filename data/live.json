@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T17:10:38+05:30",
+  "as_of": "2026-12-10T17:21:16+05:30",
   "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
     "Cell 1 lead": {
@@ -27,8 +27,8 @@
       "at": "2026-12-10T14:20:57+05:30"
     },
     "Portal D": {
-      "count": "11 companies \u00b7 5 rows",
-      "at": "2026-12-10T17:10:45+05:30"
+      "count": "136 companies \u00b7 500 rows",
+      "at": "2026-12-10T17:20:26+05:30"
     },
     "Portal G": {
       "count": "3 rows",
@@ -47,8 +47,8 @@
       "at": "2026-12-10T14:07:46+05:30"
     },
     "People desk 1": {
-      "count": "7 companies \u00b7 8 rows",
-      "at": "2026-12-10T16:57:59+05:30"
+      "count": "2 rows",
+      "at": "2026-12-10T17:13:14+05:30"
     },
     "Email desk 1": {
       "count": "4 companies",
