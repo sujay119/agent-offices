@@ -1,14 +1,42 @@
 {
-  "as_of": "2026-12-10T06:47:11.374Z",
-  "source": "public only: github.com/sujay119/jobs",
+  "as_of": "2026-12-10T12:28:42+05:30",
+  "source": "rebuilt by the office dashboard keeper from the desks' own reports; counts and as-of times only",
   "desks": {
-    "Jobs repo": {
-      "count": "15 new roles",
-      "at": "2026-12-10T06:47:11.342Z"
+    "PDF assembler": {
+      "count": "0 rows",
+      "at": "2026-12-10T12:26:18+05:30"
+    },
+    "Cell 1 lead": {
+      "count": "1308 rows",
+      "at": "2026-12-10T11:55:45+05:30"
+    },
+    "Cell 3 lead": {
+      "count": "509 rows",
+      "at": "2026-12-10T11:55:48+05:30"
     },
     "Jobs repo publisher": {
-      "count": "15 new roles",
-      "at": "2026-12-10T06:47:11.374Z"
+      "count": "4 rows \u00b7 15 roles",
+      "at": "2026-12-10T11:05:55+05:30"
+    },
+    "X finder (lead)": {
+      "count": "76 contacts \u00b7 29 companies",
+      "at": "2026-12-10T12:28:47+05:30"
+    },
+    "X finder A": {
+      "count": "5 companies \u00b7 5 rows",
+      "at": "2026-12-10T12:28:47+05:30"
+    },
+    "Portal G": {
+      "count": "19 rows",
+      "at": "2026-12-10T12:28:48+05:30"
+    },
+    "Funded remote cohort": {
+      "count": "10 companies \u00b7 2 rows",
+      "at": "2026-12-10T12:26:13+05:30"
+    },
+    "Portal H": {
+      "count": "15 rows",
+      "at": "2026-12-10T12:27:05+05:30"
     }
   }
 }
