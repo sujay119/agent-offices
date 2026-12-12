@@ -1,31 +1,167 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vadsen Agent Offices</title>
-<meta name="description" content="Live view of Sujay's real Instinct agents. No simulated activity.">
-<link rel="stylesheet" href="style.css">
-</head><body>
-<header class="top">
-  <div class="brand"><span class="logo">V</span><div><b>Vadsen Agent Offices</b><small id="clock">--</small></div></div>
-  <nav id="tabs"></nav>
-</header>
-<main>
-  <section class="stage">
-    <div class="stage-head">
-      <div><h1 id="oname"></h1><p id="odesc"></p></div>
-      <div class="stats" id="stats"></div>
-    </div>
-    <div class="legend"><span class="dot on"></span> working now &nbsp; <span class="dot wait"></span> standing by (scheduled or waiting for events) &nbsp; <span class="dot off"></span> off &nbsp; Every desk is a real agent, or the public jobs repo card. Nothing is simulated.</div>
-    <div class="canvas-wrap"><canvas id="office" width="960" height="560"></canvas></div>
-    <div class="roster" id="roster"></div>
-    <div class="panel" id="ledger" hidden></div>
-  </section>
-  <aside class="side">
-    <div class="panel" id="agentpanel"></div>
-    <div class="panel"><h3>Recent real reports</h3><ul id="feed"></ul></div>
-  </aside>
-</main>
-<footer>Agent list, roles, status and reports come from data/agents.json, rebuilt from the live agents, with the public numbers refreshed by a GitHub Action every 5 minutes and the page re-fetching every 60 seconds, their linked todos and their recent reports. Each status shows the time it is true as of. Contact ledger numbers come from data/hiring.json (emails masked). <span id="polled"></span></footer>
-<script src="app.js"></script>
-</body></html>
+<title>Vadsen job search: progress</title>
+<meta name="description" content="Project totals for the Vadsen job search. A dated snapshot, not a live view.">
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--bg:#0d1524;--panel:#16203a;--line:#243252;--ink:#e9eefb;--muted:#93a2c0;--blue:#3b82f6;--teal:#73a89a}
+*{box-sizing:border-box}
+body{margin:0;background:#070c16;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:13px;line-height:20px}
+.wrap{max-width:1040px;margin:0 auto;padding:16px}
+.shell{background:var(--bg);border-radius:18px;padding:18px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{display:inline-flex;width:30px;height:30px;border-radius:8px;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-weight:700}
+.brand b{display:block;font-size:15px}
+.brand small{display:block;font-size:11px;color:var(--muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tab{font-size:12px;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel)}
+.tab.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.body{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:900px){.body{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:30px;line-height:1.15;margin:0 0 10px;color:#fff;letter-spacing:-.02em}
+.lede{margin:0 0 18px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:620px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.stat b{display:block;font-size:24px;line-height:1.1;color:#fff}
+.stat span{display:block;font-size:11px;line-height:16px;margin-top:6px}
+.stat em{display:block;font-style:normal;font-size:10px;color:var(--muted);margin-top:6px}
+.scene-wrap{background:#0b1220;border:1px solid var(--line);border-radius:12px;padding:10px;margin:16px 0}
+.scene{display:block;width:100%;height:auto;image-rendering:pixelated}
+.scene-note{margin:8px 2px 0;font-size:10px;color:var(--muted)}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:20px;margin:22px 0 10px;color:#fff}
+h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 10px;font-weight:600}
+ol.list{list-style:none;margin:0;padding:0}
+ol.list li{border-top:1px solid var(--line);padding:12px 0}
+.head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.head b{color:#fff}
+.head em{font-style:normal;font-size:10px;color:var(--teal)}
+.detail{display:block;color:var(--muted);margin-top:4px;font-size:12px;line-height:19px}
+.side{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.card p{margin:0;color:var(--muted);font-size:12px;line-height:19px}
+.jobs{border-color:#2b4a86;box-shadow:0 0 0 1px rgba(59,130,246,.25) inset}
+.jobs .big{font-size:22px;line-height:1.15;color:#fff;display:block}
+.jobs .sub{font-size:11px;color:var(--muted);display:block;margin-top:2px}
+.jobs .fine{margin-top:8px;font-size:10px;line-height:16px;color:var(--muted)}
+.jobs a{display:inline-block;margin-top:8px;font-size:11px;color:#8ab4ff}
+dl{margin:0}
+.row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:12px}
+.row:first-child{border-top:0}
+.row dt{color:var(--muted);margin:0}
+.row dd{margin:0;color:#fff;font-weight:600}
+footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;padding-top:12px;font-size:11px}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="shell">
+  <header class="top">
+    <div class="brand"><span class="logo">V</span><span><b>Vadsen job search</b><small id="snap">snapshot · Sat 12 Dec 2026</small></span></div>
+    <nav class="tabs"><a class="tab active" href="#totals">Progress</a><a class="tab" href="#jobs">Jobs list</a><a class="tab" href="#report">Report</a><a class="tab" href="#today">Today</a></nav>
+  </header>
+
+  <div class="body">
+    <main>
+      <h1>Job search progress</h1>
+      <p class="lede">Where the search stands today. This is a snapshot, not a live view: nothing here updates by itself, apart from the public jobs list card, which is read from the public repo each time the page opens. Each figure carries its own date, and names, addresses and contact details are left out on purpose.</p>
+
+      <section id="totals" class="stats">
+        <div class="stat"><b>1,849</b><span>Company rows closed with a person</span><em>11 Dec, 9:06 AM</em></div>
+        <div class="stat"><b>678</b><span>Company rows, no person found</span><em>11 Dec, 9:06 AM</em></div>
+        <div class="stat"><b>57</b><span>Company rows still open</span><em>11 Dec, 9:06 AM</em></div>
+        <div class="stat"><b>155</b><span>Addresses verified on the company's own domain, of 201 stamped rows</span><em>12 Dec, 11:32 AM</em></div>
+        <div class="stat"><b>141</b><span>Named people still blank, across 106 already-scanned companies</span><em>12 Dec, 11:32 AM</em></div>
+        <div class="stat"><b>2,431</b><span>Live roles seen across 83 boards, 317 of them in India or APAC</span><em>12 Dec, 12:27 PM</em></div>
+      </section>
+
+      <div class="scene-wrap">
+        <svg class="scene" viewBox="0 0 660 190" role="img" aria-label="Decorative pixel-art office scene">
+          <rect width="660" height="190" fill="#0b1220"/><rect y="146" width="660" height="44" fill="#111c31"/><rect y="146" width="660" height="2" fill="#1c2a45"/>
+          <rect x="486" y="14" width="150" height="86" fill="#0f1a2e" stroke="#1f2f4d" stroke-width="2"/><rect x="496" y="24" width="130" height="66" fill="#132340"/>
+          <rect x="530" y="34" width="6" height="6" fill="#2b3f63"/><rect x="560" y="52" width="6" height="6" fill="#2b3f63"/><rect x="596" y="30" width="6" height="6" fill="#2b3f63"/>
+          <g id="desks"></g>
+          <g transform="translate(12,124)"><rect x="3" y="14" width="10" height="8" fill="#5d3721"/><rect x="4" y="6" width="3" height="9" fill="#2f7d4f"/><rect x="9" y="3" width="3" height="12" fill="#3aa864"/><rect x="13" y="8" width="3" height="7" fill="#2f7d4f"/></g>
+          <g transform="translate(612,124)"><rect x="3" y="14" width="10" height="8" fill="#5d3721"/><rect x="4" y="6" width="3" height="9" fill="#2f7d4f"/><rect x="9" y="3" width="3" height="12" fill="#3aa864"/><rect x="13" y="8" width="3" height="7" fill="#2f7d4f"/></g>
+          <rect y="150" width="660" height="6" fill="#16233c" opacity=".6"/>
+        </svg>
+        <p class="scene-note">Decorative scene. It does not show people, teams or desks.</p>
+      </div>
+
+      <section id="today">
+        <h2>Today's results, 12 Dec</h2>
+        <ol class="list">
+          <li><span class="head"><b>Board coverage</b><em>11:42 AM</em></span><span class="detail">Every company row now carries a people status apart from 8 rows, which stay open because the legal entity behind the posting could not be identified.</span></li>
+          <li><span class="head"><b>Address lane</b><em>11:32 AM</em></span><span class="detail">Of the 201 rows carrying this lane's own stamp: 155 verified on the company's own domain, 45 recorded not-found with a reason, 1 shared role inbox.</span></li>
+          <li><span class="head"><b>Where it stops</b><em>11:32 AM</em></span><span class="detail">141 named people are still blank across 106 companies. Every one of those companies is already scanned and the join found no new matches, so this lane is exhausted rather than behind.</span></li>
+          <li><span class="head"><b>Board sweep reach</b><em>12:27 PM</em></span><span class="detail">51 Ashby, 15 Lever and 17 Greenhouse boards read through their own APIs. Roles seen, not rows filed.</span></li>
+        </ol>
+      </section>
+    </main>
+
+    <aside class="side">
+      <section class="card jobs" id="jobs">
+        <h3>Public jobs list</h3>
+        <span class="big" id="jobs-added">—</span>
+        <span class="sub" id="jobs-day">Reading the public jobs list…</span>
+        <p class="fine" id="jobs-note"></p>
+        <a href="https://github.com/sujay119/jobs" target="_blank" rel="noreferrer">open the public jobs list</a>
+      </section>
+
+      <section class="card" id="report">
+        <h3>Latest report</h3>
+        <dl>
+          <div class="row"><dt>PDF delivered</dt><dd>Thu 11 Dec</dd></div>
+          <div class="row"><dt>Pages</dt><dd>33</dd></div>
+          <div class="row"><dt>Openings printed</dt><dd>200</dd></div>
+          <div class="row"><dt>Contact entries printed</dt><dd>300</dd></div>
+          <div class="row"><dt>Printed addresses source-checked</dt><dd>55</dd></div>
+        </dl>
+        <p class="fine" style="margin:10px 0 0;font-size:10px;line-height:16px;color:var(--muted)">Source-checked means a page printed the address. It is not a delivery test.</p>
+      </section>
+
+      <section class="card"><h3>Where the work stops</h3><p>141 named people remain blank across 106 companies. Every one of those companies is already scanned, so that lane is exhausted rather than behind.</p></section>
+      <section class="card"><h3>Kept off the list</h3><p>General-interest ads, talent-pool posts and agency listings are held back rather than printed. A role is listed only when the posting itself was opened and read.</p></section>
+    </aside>
+  </div>
+
+  <footer>Snapshot taken Sat 12 Dec 2026. Figures were counted at different times and each carries its date.</footer>
+</div></div>
+<script>
+(function(){
+  var desks=document.getElementById('desks');
+  var colors=['#1d4ed8','#0e7490','#1d4ed8','#1e3a8a','#0f766e','#1d4ed8'];
+  var xs=[40,140,240,340,440,540];
+  var NS='http://www.w3.org/2000/svg';
+  for(var i=0;i<xs.length;i++){
+    var g=document.createElementNS(NS,'g');
+    g.setAttribute('transform','translate('+xs[i]+',110)');
+    function r(x,y,w,h,f){var e=document.createElementNS(NS,'rect');e.setAttribute('x',x);e.setAttribute('y',y);e.setAttribute('width',w);e.setAttribute('height',h);e.setAttribute('fill',f);g.appendChild(e);}
+    r(0,18,46,6,'#7c4a2d'); r(2,24,4,12,'#5d3721'); r(40,24,4,12,'#5d3721'); r(12,2,22,15,'#0b1220'); r(14,4,18,11,colors[i]); r(21,17,4,2,'#3b465e');
+    desks.appendChild(g);
+  }
+
+  var KNOWN={day:'2026-12-12',added:'15',dropped:'3',checked:'Sat 12 Dec 2026'};
+  var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function nice(iso){ if(!iso) return ''; var p=iso.split('-'); return (+p[2])+' '+months[(+p[1])-1]+' '+p[0]; }
+  function show(day,added,dropped,note){
+    document.getElementById('jobs-added').textContent=added+' new roles';
+    document.getElementById('jobs-day').textContent='Latest day '+nice(day)+' · '+dropped+' dropped as closed';
+    document.getElementById('jobs-note').textContent=note;
+  }
+  show(KNOWN.day,KNOWN.added,KNOWN.dropped,'Reading the public jobs list…');
+  fetch('https://raw.githubusercontent.com/sujay119/jobs/main/README.md',{cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function(t){
+      var m=t.match(/Latest day:\s*\*\*(\d{4}-\d{2}-\d{2})\*\*[^\d]*(\d+)\s*new roles added[^\d]*(\d+)\s*dropped/i);
+      if(m){ show(m[1],m[2],m[3],'Read from the public jobs list just now, so a new daily commit shows on the next refresh.'); }
+      else { show(KNOWN.day,KNOWN.added,KNOWN.dropped,'Couldn\'t read the live figures just now. Showing the numbers checked on '+KNOWN.checked+'.'); }
+    })
+    .catch(function(){ show(KNOWN.day,KNOWN.added,KNOWN.dropped,'Couldn\'t reach the public jobs list just now. Showing the numbers checked on '+KNOWN.checked+'.'); });
+})();
+</script>
+</body>
+</html>
