@@ -135,6 +135,17 @@ cv.addEventListener('click',e=>{const o=office();if(!o)return;const r=cv.getBoun
   if(bd<90){sel=ag[best].key;render()}});
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 const SL={active:'Working now',standing_by:'Standing by',off:'Off',awaiting:'Awaiting setup',disabled:'Disabled',merged:'Merged into lead'};
+function renderToday(){
+  const el=document.getElementById('today-strip');if(!el)return;
+  const t=DATA&&DATA.today;if(!t){el.innerHTML='';return}
+  const asof=IST(t.as_of);
+  const v=t.verified,vSince=v.mode==='since';
+  el.innerHTML=[
+    ['Roles found today',String(t.roles.value),t.roles.rows+' rows from '+t.roles.companies+' companies \u00b7 outreach tracker, '+asof+' IST'],
+    [vSince?'Addresses verified today':'Addresses verified',String(v.value),vSince?('verified since '+v.since+' IST \u00b7 '+v.people_rows+' people rows in the tracker'):(v.people_rows+' people rows in the tracker \u00b7 it keeps no per-address time')],
+    ['Last PDF delivered',t.pdf.when,t.pdf.jobs+' jobs and '+t.pdf.contacts+' contact entries \u00b7 as reported at delivery']
+  ].map(function(r){return '<div class="t"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b><em>'+esc(r[2])+'</em></div>'}).join('');
+}
 function render(){
   document.getElementById('clock').textContent=DATA?('Data as of '+IST(DATA.generated_at)+' IST'):'Loading';
   if(!DATA){document.getElementById('polled').textContent=err?'Data load failed ('+err+').':'';return}
@@ -161,6 +172,7 @@ function render(){
     const recent=HIRING.contacts.slice(-8).reverse();
     L.hidden=false;L.innerHTML=`<h3>Real contacts ledger <span class="tag real">REAL</span></h3><div style="color:#8a96ad;font-size:12px">${HIRING.total} contacts logged by the daily leads agent for job outreach. Emails masked.</div><div class="bars">${days.map(d=>`<div title="${d[0]}: ${d[1]}" style="height:${Math.max(4,d[1]/mx*100)}%"><span>${d[1]}</span></div>`).join('')}</div><div class="bl">${days.map(d=>`<span>${d[0].slice(8)}</span>`).join('')}</div><table style="margin-top:10px"><tr><th>Date</th><th>Contact</th><th>Company</th><th>Location</th></tr>${recent.map(c=>`<tr><td>${esc(c.date)}</td><td>${esc(c.name)}</td><td>${esc(c.company)}</td><td>${esc(c.loc)}</td></tr>`).join('')}</table>`;
   }else L.hidden=true;
+  renderToday();
   document.getElementById('polled').textContent=err?('Data load failed ('+err+'), showing last known data.'):(lastPoll?('Page last checked for new data '+lastPoll.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata'})+' IST.'):'');
 }
 document.addEventListener('click',e=>{
