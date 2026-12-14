@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-14T09:18:11Z",
+ "generated_at": "2026-12-14T09:41:52Z",
  "today": {
-  "as_of": "2026-12-14T09:18:11Z",
+  "as_of": "2026-12-14T09:41:52Z",
   "roles": {
-   "value": 21,
-   "rows": 24,
-   "companies": 20
+   "value": 40,
+   "rows": 44,
+   "companies": 39
   },
   "verified": {
    "mode": "total",
    "value": 559,
    "total": 559,
-   "people_rows": 5143,
+   "people_rows": 5148,
    "since": "08:00"
   },
   "pdf": {
@@ -31,80 +31,83 @@
    "pipeline_title": "PIPELINE: boards and social finders > people > email > quality > public list",
    "pipeline_note": "Every desk is a real Instinct agent. Green = working now, grey = off. Nothing is simulated.",
    "agents": [
-    "lead",
-    "portal-a",
-    "portal-b",
-    "portal-c",
-    "portal-e",
-    "portal-f",
-    "portal-g",
-    "portal-h",
-    "portal-i",
-    "article",
-    "linkedin-a",
-    "twitter-a",
-    "x-finder",
-    "people-1",
-    "people-4",
-    "email-1",
-    "qa",
-    "qa3",
-    "tracker",
-    "jobsrepo"
+    "daily-startup-job-leads-and-apollo-conta",
+    "github-job-boards-desk",
+    "article-job-boards-daily-search",
+    "portal-member-f-vc-boards-2",
+    "portal-member-i-india-portals",
+    "portal-member-h-js-only-boards",
+    "portal-member-g-india-vc-boards",
+    "portal-member-e-vc-boards",
+    "portal-member-c",
+    "portal-member-b",
+    "portal-member-a",
+    "linkedin-hiring-a",
+    "twitter-hiring-a",
+    "finder-twitter-hiring-posts",
+    "people-desk-4-indians-inside",
+    "email-desk-1-addresses",
+    "people-desk-1-decision-makers",
+    "pipeline-analyst",
+    "restore-daily-jobs-repo-updates",
+    "qa-cell-member-3",
+    "qa-cell",
+    "outreach-tracker"
    ],
    "rooms": [
     {
      "title": "Lead",
      "agents": [
-      "lead"
+      "daily-startup-job-leads-and-apollo-conta"
      ]
     },
     {
-     "title": "Board discovery · A to F",
+     "title": "Board discovery · part 1",
      "agents": [
-      "portal-a",
-      "portal-b",
-      "portal-c",
-      "portal-e",
-      "portal-f"
-     ],
-     "handoff": "openings found on the boards"
+      "github-job-boards-desk",
+      "article-job-boards-daily-search",
+      "portal-member-f-vc-boards-2",
+      "portal-member-i-india-portals",
+      "portal-member-h-js-only-boards",
+      "portal-member-g-india-vc-boards"
+     ]
     },
     {
-     "title": "Board discovery · G to I and articles",
+     "title": "Board discovery · part 2",
      "agents": [
-      "portal-g",
-      "portal-h",
-      "portal-i",
-      "article"
+      "portal-member-e-vc-boards",
+      "portal-member-c",
+      "portal-member-b",
+      "portal-member-a"
      ],
      "handoff": "openings found on the boards"
     },
     {
      "title": "Social finders",
      "agents": [
-      "linkedin-a",
-      "twitter-a",
-      "x-finder"
+      "linkedin-hiring-a",
+      "twitter-hiring-a",
+      "finder-twitter-hiring-posts"
      ],
      "handoff": "hiring posts found on LinkedIn and X"
     },
     {
      "title": "People and email",
      "agents": [
-      "people-1",
-      "people-4",
-      "email-1"
+      "people-desk-4-indians-inside",
+      "email-desk-1-addresses",
+      "people-desk-1-decision-makers"
      ],
      "handoff": "named people and their addresses"
     },
     {
      "title": "Quality and publishing",
      "agents": [
-      "qa",
-      "qa3",
-      "tracker",
-      "jobsrepo"
+      "pipeline-analyst",
+      "restore-daily-jobs-repo-updates",
+      "qa-cell-member-3",
+      "qa-cell",
+      "outreach-tracker"
      ],
      "handoff": "checked rows, tracker and the public list"
     }
@@ -112,239 +115,268 @@
   }
  ],
  "agents": {
-  "lead": {
-   "key": "lead",
-   "id": "lead",
-   "role": "Daily startup job leads and Apollo contacts",
-   "name": "Pipeline lead",
-   "state": "off",
-   "about": "Owns the daily pipeline end to end and the PDF delivery: what the desks below find is what reaches the daily list.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "last_active": "2026-12-14T08:38:17Z",
-   "next_wake": "2026-12-14T12:30:00Z"
+  "pipeline-analyst": {
+   "key": "pipeline-analyst",
+   "id": "pipeline-analyst",
+   "role": "pipeline analyst",
+   "name": "Analyst desk",
+   "state": "active",
+   "about": "Its job: make the desks that find roles better, and prove it with numbers. One page a day at 17:30 IST.",
+   "status": "Working — active in the last 5 minutes",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T09:41:49Z"
   },
-  "portal-a": {
-   "key": "portal-a",
-   "id": "portal-a",
-   "role": "Portal member A",
+  "github-job-boards-desk": {
+   "key": "github-job-boards-desk",
+   "id": "github-job-boards-desk",
+   "role": "GitHub job boards desk",
    "name": "Board desk",
-   "state": "off",
-   "about": "Ten remote boards: We Work Remotely, Remote OK, Remotive, Jobspresso, Working Nomads, Himalayas, Dynamite Jobs, Top Startups, Sequoia and Lightspeed.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "last_active": "2026-12-14T04:25:51Z",
-   "next_wake": "2026-12-14T21:57:41Z"
+   "state": "active",
+   "about": "GitHub job source: five repo lists (a 2027 internship, a 2027 internship and new-grad, open-source internships and college-specific programs and 2 more), swept daily.",
+   "status": "Working — active in the last 5 minutes",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T09:40:59Z",
+   "next_wake": "2026-12-15T04:00:00Z"
   },
-  "portal-b": {
-   "key": "portal-b",
-   "id": "portal-b",
-   "role": "Portal member B",
-   "name": "Board desk",
-   "state": "off",
-   "about": "Ten more boards: startups.gallery, jobs24x, SaaSHub, Dribbble, Arc.dev, Wellfound, r/internships, EuropeRemotely and Content Writing Jobs.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "last_active": "2026-12-14T06:05:40Z",
-   "next_wake": "2026-12-15T05:00:00Z"
-  },
-  "portal-c": {
-   "key": "portal-c",
-   "id": "portal-c",
-   "role": "Portal member C",
-   "name": "Board desk",
-   "state": "off",
-   "about": "Fifteen company career pages: Zapier, GitLab, Automattic, Toptal, Remote.com, Linear, Webflow, Doist, Buffer, Ghost and more.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "portal-e": {
-   "key": "portal-e",
-   "id": "portal-e",
-   "role": "Portal member E",
-   "name": "Board desk",
-   "state": "off",
-   "about": "Venture capital talent boards: a16z, Accel, Bessemer, Index, General Catalyst, Khosla, GV, Insight, NEA and Redpoint.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "portal-f": {
-   "key": "portal-f",
-   "id": "portal-f",
-   "role": "Portal member F",
-   "name": "Board desk",
-   "state": "off",
-   "about": "The second venture board desk: Greylock, Felicis, Battery, Menlo, Founders Fund, Kleiner Perkins, 500 Global, Craft, S28 and Antler.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "portal-g": {
-   "key": "portal-g",
-   "id": "portal-g",
-   "role": "Portal member G",
-   "name": "Board desk",
-   "state": "off",
-   "about": "India venture boards: Peak XV, Elevation, Accel India, Blume, Nexus, Stellaris, 3one4 and Kalaari.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "portal-h": {
-   "key": "portal-h",
-   "id": "portal-h",
-   "role": "Portal member H",
-   "name": "Board desk",
-   "state": "off",
-   "about": "JavaScript-only and login-light boards: YC Work at a Startup, Turing, Pangian, Working Not Working, Superpath, Arc.dev, Wellfound and Hacker News who is hiring.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "portal-i": {
-   "key": "portal-i",
-   "id": "portal-i",
-   "role": "Portal member I",
-   "name": "Board desk",
-   "state": "off",
-   "about": "India portals: Instahyre, Cutshort, Hirist, Unstop, Internshala, Naukri, Foundit, Wellfound India and Remotive India.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "article": {
-   "key": "article",
-   "id": "article",
+  "article-job-boards-daily-search": {
+   "key": "article-job-boards-daily-search",
+   "id": "article-job-boards-daily-search",
    "role": "Article job boards daily search",
    "name": "Board desk",
    "state": "off",
-   "about": "ApplyBot's public feed, Arbeitnow, web3.career and Crypto Jobs List.",
+   "about": "ApplyBot public feed, Arbeitnow, web3.career and Crypto Jobs List.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "last_active": "2026-12-14T07:02:52Z",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T09:35:10Z",
    "next_wake": "2026-12-15T06:00:00Z"
   },
-  "linkedin-a": {
-   "key": "linkedin-a",
-   "id": "linkedin-a",
-   "role": "linkedin hiring - A",
-   "name": "Finder desk",
-   "state": "off",
-   "about": "Founder and CTO posts on LinkedIn that name a specific role at a funded startup.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "last_active": "2026-12-14T03:23:42Z",
-   "next_wake": "2026-12-15T03:00:00Z"
-  },
-  "twitter-a": {
-   "key": "twitter-a",
-   "id": "twitter-a",
-   "role": "twitter hiring - A",
-   "name": "Finder desk",
-   "state": "off",
-   "about": "Posts on X from founders and early employees saying they are hiring at a funded company.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "next_wake": "2026-12-14T13:42:36Z"
-  },
-  "x-finder": {
-   "key": "x-finder",
-   "id": "x-finder",
-   "role": "finder - twitter hiring posts",
-   "name": "Finder desk",
-   "state": "off",
-   "about": "X: founders and hiring managers who post an opening themselves.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "last_active": "2026-12-14T06:29:11Z",
-   "next_wake": "2026-12-15T03:30:00Z"
-  },
-  "people-1": {
-   "key": "people-1",
-   "id": "people-1",
-   "role": "People desk 1 - decision makers",
-   "name": "People desk",
-   "state": "off",
-   "about": "Turns a company into named decision makers: talent acquisition, HR, people ops and recruiters.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "last_active": "2026-12-14T09:05:27Z",
-   "next_wake": "2026-12-14T09:20:20Z"
-  },
-  "people-4": {
-   "key": "people-4",
-   "id": "people-4",
-   "role": "People desk 4 - Indians inside",
-   "name": "People desk",
-   "state": "off",
-   "about": "Finds the people from India working at the board companies, and any email address printed on a page.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "email-1": {
-   "key": "email-1",
-   "id": "email-1",
-   "role": "Email desk 1 - addresses",
-   "name": "Email desk",
-   "state": "off",
-   "about": "Turns a named person into their real email address.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
-   "last_active": "2026-12-14T06:02:19Z",
-   "next_wake": "2026-12-15T05:10:00Z"
-  },
-  "qa": {
-   "key": "qa",
-   "id": "qa",
-   "role": "QA cell",
-   "name": "Quality desk",
-   "state": "off",
-   "about": "The last gate on every contact row before it reaches the daily PDF.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "qa3": {
-   "key": "qa3",
-   "id": "qa3",
-   "role": "QA cell member 3",
-   "name": "Quality desk",
-   "state": "off",
-   "about": "The last gate on the platform contact files.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "tracker": {
-   "key": "tracker",
-   "id": "tracker",
-   "role": "outreach tracker",
-   "name": "Tracker desk",
-   "state": "off",
-   "about": "Keeps his outreach sheet: company, contact, email, status and follow-up date.",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z"
-  },
-  "jobsrepo": {
-   "key": "jobsrepo",
-   "id": "jobsrepo",
+  "restore-daily-jobs-repo-updates": {
+   "key": "restore-daily-jobs-repo-updates",
+   "id": "restore-daily-jobs-repo-updates",
    "role": "Restore daily jobs repo updates",
    "name": "Publishing desk",
    "state": "off",
-   "about": "Publishes the daily public jobs list in his repo.",
+   "about": "His existing daily job-listings update in his public jobs repo only.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-14T09:18:11Z",
+   "status_as_of": "2026-12-14T09:41:52Z",
    "last_active": "2026-12-14T05:56:59Z",
    "next_wake": "2026-12-15T04:00:00Z"
+  },
+  "portal-member-f-vc-boards-2": {
+   "key": "portal-member-f-vc-boards-2",
+   "id": "portal-member-f-vc-boards-2",
+   "role": "Portal member F - VC boards 2",
+   "name": "Board desk",
+   "state": "off",
+   "about": "Ten venture boards: Greylock, Felicis, Battery Ventures, Menlo Ventures and 6 more.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "next_wake": "2026-12-14T13:50:24Z"
+  },
+  "people-desk-4-indians-inside": {
+   "key": "people-desk-4-indians-inside",
+   "id": "people-desk-4-indians-inside",
+   "role": "People desk 4 - Indians inside",
+   "name": "People desk",
+   "state": "off",
+   "about": "For the companies on the hiring board, find the Indians who work there, and their email addresses where an address is printed on a page.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z"
+  },
+  "email-desk-1-addresses": {
+   "key": "email-desk-1-addresses",
+   "id": "email-desk-1-addresses",
+   "role": "Email desk 1 - addresses",
+   "name": "Email desk",
+   "state": "off",
+   "about": "Stage three of the chain: turn a named person into their real email address.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T06:02:19Z",
+   "next_wake": "2026-12-15T05:10:00Z"
+  },
+  "people-desk-1-decision-makers": {
+   "key": "people-desk-1-decision-makers",
+   "id": "people-desk-1-decision-makers",
+   "role": "People desk 1 - decision makers",
+   "name": "People desk",
+   "state": "active",
+   "about": "Stage two of the chain: turn companies into named decision makers.",
+   "status": "Working — active in the last 5 minutes",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T09:39:42Z",
+   "next_wake": "2026-12-14T09:51:43Z"
+  },
+  "portal-member-i-india-portals": {
+   "key": "portal-member-i-india-portals",
+   "id": "portal-member-i-india-portals",
+   "role": "Portal member I - India portals",
+   "name": "Board desk",
+   "state": "off",
+   "about": "Ten India job portals: Instahyre, Cutshort, Hirist, Unstop and 6 more.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T04:47:20Z",
+   "next_wake": "2026-12-15T04:45:00Z"
+  },
+  "portal-member-h-js-only-boards": {
+   "key": "portal-member-h-js-only-boards",
+   "id": "portal-member-h-js-only-boards",
+   "role": "Portal member H - JS-only boards",
+   "name": "Board desk",
+   "state": "off",
+   "about": "Ten JavaScript-only and login-light job boards: YC Work at a Startup, Turing, Pangian, Working Not Working and 6 more.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T09:35:19Z",
+   "next_wake": "2026-12-15T04:35:00Z"
+  },
+  "portal-member-g-india-vc-boards": {
+   "key": "portal-member-g-india-vc-boards",
+   "id": "portal-member-g-india-vc-boards",
+   "role": "Portal member G - India VC boards",
+   "name": "Board desk",
+   "state": "off",
+   "about": "Ten India venture capital talent boards: Peak XV (formerly Sequoia India), Elevation Capital, Accel India, Blume Ventures and 6 more.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T03:42:40Z",
+   "next_wake": "2026-12-15T03:30:00Z"
+  },
+  "portal-member-e-vc-boards": {
+   "key": "portal-member-e-vc-boards",
+   "id": "portal-member-e-vc-boards",
+   "role": "Portal member E - VC boards",
+   "name": "Board desk",
+   "state": "off",
+   "about": "Ten venture capital talent boards: a16z talent, Accel, Bessemer, Index Ventures and 6 more.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T05:04:00Z",
+   "next_wake": "2026-12-15T03:00:00Z"
+  },
+  "portal-member-c": {
+   "key": "portal-member-c",
+   "id": "portal-member-c",
+   "role": "Portal member C",
+   "name": "Board desk",
+   "state": "off",
+   "about": "Fifteen company career pages: Zapier, GitLab, Automattic, Toptal and 11 more.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z"
+  },
+  "portal-member-b": {
+   "key": "portal-member-b",
+   "id": "portal-member-b",
+   "role": "Portal member B",
+   "name": "Board desk",
+   "state": "active",
+   "about": "Ten job sites: startups.gallery, jobs24x, SaaSHub startup job boards, Dribbble Jobs and 6 more.",
+   "status": "Working — active in the last 5 minutes",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T09:39:48Z",
+   "next_wake": "2026-12-15T05:00:00Z"
+  },
+  "portal-member-a": {
+   "key": "portal-member-a",
+   "id": "portal-member-a",
+   "role": "Portal member A",
+   "name": "Board desk",
+   "state": "off",
+   "about": "Ten job sites: We Work Remotely, Remote OK, Remotive, Jobspresso and 6 more.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T09:33:31Z",
+   "next_wake": "2026-12-14T21:57:41Z"
+  },
+  "qa-cell-member-3": {
+   "key": "qa-cell-member-3",
+   "id": "qa-cell-member-3",
+   "role": "QA cell member 3",
+   "name": "Quality desk",
+   "state": "off",
+   "about": "The platform contact files only. Take the newest copy of each.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z"
+  },
+  "qa-cell": {
+   "key": "qa-cell",
+   "id": "qa-cell",
+   "role": "QA cell",
+   "name": "Quality desk",
+   "state": "off",
+   "about": "Owns quality control on every contact that reaches him.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z"
+  },
+  "outreach-tracker": {
+   "key": "outreach-tracker",
+   "id": "outreach-tracker",
+   "role": "outreach tracker",
+   "name": "Tracker desk",
+   "state": "off",
+   "about": "Owns the outreach tracker. Build him one sheet he can open and see the whole campaign in.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z"
+  },
+  "linkedin-hiring-a": {
+   "key": "linkedin-hiring-a",
+   "id": "linkedin-hiring-a",
+   "role": "linkedin hiring - A",
+   "name": "Finder desk",
+   "state": "off",
+   "about": "Founder and CTO posts that name a specific role they are hiring for at a funded startup.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T03:23:42Z",
+   "next_wake": "2026-12-15T03:00:00Z"
+  },
+  "twitter-hiring-a": {
+   "key": "twitter-hiring-a",
+   "id": "twitter-hiring-a",
+   "role": "twitter hiring - A",
+   "name": "Finder desk",
+   "state": "off",
+   "about": "Founders and early employees posting that they are hiring, where the company has raised in the last eighteen months or is in an accelerator batch.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "next_wake": "2026-12-14T13:42:36Z"
+  },
+  "finder-twitter-hiring-posts": {
+   "key": "finder-twitter-hiring-posts",
+   "id": "finder-twitter-hiring-posts",
+   "role": "finder - twitter hiring posts",
+   "name": "Finder desk",
+   "state": "off",
+   "about": "Find founders and hiring managers who post job openings themselves, at startups that are funded, freshly raised, or visibly about to raise.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T06:29:11Z",
+   "next_wake": "2026-12-15T03:30:00Z"
+  },
+  "daily-startup-job-leads-and-apollo-conta": {
+   "key": "daily-startup-job-leads-and-apollo-conta",
+   "id": "daily-startup-job-leads-and-apollo-conta",
+   "role": "Daily startup job leads and Apollo contacts",
+   "name": "Pipeline lead",
+   "state": "active",
+   "about": "Daily startup job research and decision-maker contacts, with no outbound emails or sending-account connection.",
+   "status": "Working — active in the last 5 minutes",
+   "status_as_of": "2026-12-14T09:41:52Z",
+   "last_active": "2026-12-14T09:38:21Z",
+   "next_wake": "2026-12-14T12:30:00Z"
   }
  },
  "feed": [
   {
-   "agent": "jobsrepo",
    "text": "Daily public jobs list published: latest day 14 Dec 2026, 12 new roles added, 0 dropped as closed.",
    "at": "2026-12-14T05:56:28Z"
   },
   {
-   "agent": "email-1",
    "text": "Address lane: 155 addresses verified on the company's own domain out of 201 stamped rows, 45 recorded not-found with a reason, 1 shared role inbox.",
    "at": "2026-12-12T06:02:00Z"
   },
   {
-   "agent": "people-1",
    "text": "Board coverage: every company row now carries a people status apart from 8 rows, which stay open because the legal entity behind the posting could not be identified.",
    "at": "2026-12-12T06:12:00Z"
   }
