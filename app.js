@@ -143,7 +143,7 @@ function renderToday(){
   const v=t.verified,vSince=v.mode==='since';
   el.innerHTML=[
     ['Roles found today',String(t.roles.value),t.roles.rows+' rows from '+t.roles.companies+' companies \u00b7 outreach tracker, '+asof+' IST'],
-    [vSince?'Addresses verified today':'Addresses verified',String(v.value),vSince?('verified since '+v.since+' IST \u00b7 '+v.people_rows+' people rows in the tracker'):(v.people_rows+' people rows in the tracker \u00b7 it keeps no per-address time')],
+    [vSince?'Addresses verified today':'Addresses verified',String(v.value),vSince?('verified or done since '+v.since+' IST \u00b7 '+v.people_rows+' people rows in the tracker'):('verified or done statuses with an address, out of '+v.people_rows+' people rows \u00b7 the tracker keeps no per-address time')],
     ['Last PDF delivered',t.pdf.when,t.pdf.jobs+' jobs and '+t.pdf.contacts+' contact entries \u00b7 as reported at delivery']
   ].map(function(r){return '<div class="t"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b><em>'+esc(r[2])+'</em></div>'}).join('');
 }
