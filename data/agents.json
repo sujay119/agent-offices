@@ -1,5 +1,25 @@
 {
- "generated_at": "2026-12-14T06:51:00Z",
+ "generated_at": "2026-12-14T07:05:48Z",
+ "today": {
+  "as_of": "2026-12-14T07:05:48Z",
+  "roles": {
+   "value": 21,
+   "rows": 24,
+   "companies": 20
+  },
+  "verified": {
+   "mode": "total",
+   "value": 481,
+   "total": 481,
+   "people_rows": 1879,
+   "since": "08:00"
+  },
+  "pdf": {
+   "when": "Sun 13 Dec, 7:45 PM IST",
+   "jobs": 200,
+   "contacts": 300
+  }
+ },
  "offices": [
   {
    "id": "jobs",
@@ -7,6 +27,7 @@
    "tab": "Startup & Hiring",
    "desc": "Finds hiring startups, names the person who does the hiring, finds their address, checks it, and publishes the daily list. Every desk below is a real agent with that job and nothing else.",
    "unit": "real agents",
+   "room_h": 200,
    "pipeline_title": "PIPELINE: boards and social finders > people > email > quality > public list",
    "pipeline_note": "Every desk is a real Instinct agent. Green = working now, grey = off. Nothing is simulated.",
    "agents": [
@@ -87,236 +108,228 @@
      ],
      "handoff": "checked rows, tracker and the public list"
     }
-   ],
-   "room_h": 200
+   ]
   }
  ],
  "agents": {
   "lead": {
+   "key": "lead",
    "id": "lead",
    "role": "Daily startup job leads and Apollo contacts",
    "name": "Pipeline lead",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Owns the daily pipeline end to end and the PDF delivery: what the desks below find is what reaches the daily list.",
-   "last_active": "2026-12-14T06:36:45Z",
-   "next_wake": "2026-12-14T12:30:00Z",
-   "key": "lead"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
+   "last_active": "2026-12-14T06:54:00Z",
+   "next_wake": "2026-12-14T12:30:00Z"
   },
   "portal-a": {
+   "key": "portal-a",
    "id": "portal-a",
    "role": "Portal member A",
    "name": "Board desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Ten remote boards: We Work Remotely, Remote OK, Remotive, Jobspresso, Working Nomads, Himalayas, Dynamite Jobs, Top Startups, Sequoia and Lightspeed.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
    "last_active": "2026-12-14T04:25:51Z",
-   "next_wake": "2026-12-14T21:57:41Z",
-   "key": "portal-a"
+   "next_wake": "2026-12-14T21:57:41Z"
   },
   "portal-b": {
+   "key": "portal-b",
    "id": "portal-b",
    "role": "Portal member B",
    "name": "Board desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Ten more boards: startups.gallery, jobs24x, SaaSHub, Dribbble, Arc.dev, Wellfound, r/internships, EuropeRemotely and Content Writing Jobs.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
    "last_active": "2026-12-14T06:05:40Z",
-   "next_wake": "2026-12-15T05:00:00Z",
-   "key": "portal-b"
+   "next_wake": "2026-12-15T05:00:00Z"
   },
   "portal-c": {
+   "key": "portal-c",
    "id": "portal-c",
    "role": "Portal member C",
    "name": "Board desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Fifteen company career pages: Zapier, GitLab, Automattic, Toptal, Remote.com, Linear, Webflow, Doist, Buffer, Ghost and more.",
-   "key": "portal-c"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "portal-e": {
+   "key": "portal-e",
    "id": "portal-e",
    "role": "Portal member E",
    "name": "Board desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Venture capital talent boards: a16z, Accel, Bessemer, Index, General Catalyst, Khosla, GV, Insight, NEA and Redpoint.",
-   "last_active": "2026-12-14T05:04:00Z",
-   "next_wake": "2026-12-15T03:00:00Z",
-   "key": "portal-e"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "portal-f": {
+   "key": "portal-f",
    "id": "portal-f",
    "role": "Portal member F",
    "name": "Board desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "The second venture board desk: Greylock, Felicis, Battery, Menlo, Founders Fund, Kleiner Perkins, 500 Global, Craft, S28 and Antler.",
-   "next_wake": "2026-12-14T13:50:24Z",
-   "key": "portal-f"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "portal-g": {
+   "key": "portal-g",
    "id": "portal-g",
    "role": "Portal member G",
    "name": "Board desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "India venture boards: Peak XV, Elevation, Accel India, Blume, Nexus, Stellaris, 3one4 and Kalaari.",
-   "last_active": "2026-12-14T03:42:40Z",
-   "next_wake": "2026-12-15T03:30:00Z",
-   "key": "portal-g"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "portal-h": {
+   "key": "portal-h",
    "id": "portal-h",
    "role": "Portal member H",
    "name": "Board desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "JavaScript-only and login-light boards: YC Work at a Startup, Turing, Pangian, Working Not Working, Superpath, Arc.dev, Wellfound and Hacker News who is hiring.",
-   "next_wake": "2026-12-14T04:35:00Z",
-   "key": "portal-h"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "portal-i": {
+   "key": "portal-i",
    "id": "portal-i",
    "role": "Portal member I",
    "name": "Board desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "India portals: Instahyre, Cutshort, Hirist, Unstop, Internshala, Naukri, Foundit, Wellfound India and Remotive India.",
-   "last_active": "2026-12-14T04:47:20Z",
-   "next_wake": "2026-12-15T04:45:00Z",
-   "key": "portal-i"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "article": {
+   "key": "article",
    "id": "article",
    "role": "Article job boards daily search",
    "name": "Board desk",
-   "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
+   "state": "active",
    "about": "ApplyBot's public feed, Arbeitnow, web3.career and Crypto Jobs List.",
-   "next_wake": "2026-12-14T06:00:00Z",
-   "key": "article"
+   "status": "Working — active in the last 5 minutes",
+   "status_as_of": "2026-12-14T07:05:48Z",
+   "last_active": "2026-12-14T07:02:52Z",
+   "next_wake": "2026-12-15T06:00:00Z"
   },
   "linkedin-a": {
+   "key": "linkedin-a",
    "id": "linkedin-a",
    "role": "linkedin hiring - A",
    "name": "Finder desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Founder and CTO posts on LinkedIn that name a specific role at a funded startup.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
    "last_active": "2026-12-14T03:23:42Z",
-   "next_wake": "2026-12-15T03:00:00Z",
-   "key": "linkedin-a"
+   "next_wake": "2026-12-15T03:00:00Z"
   },
   "twitter-a": {
+   "key": "twitter-a",
    "id": "twitter-a",
    "role": "twitter hiring - A",
    "name": "Finder desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Posts on X from founders and early employees saying they are hiring at a funded company.",
-   "next_wake": "2026-12-14T13:42:36Z",
-   "key": "twitter-a"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
+   "next_wake": "2026-12-14T13:42:36Z"
   },
   "x-finder": {
+   "key": "x-finder",
    "id": "x-finder",
    "role": "finder - twitter hiring posts",
    "name": "Finder desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "X: founders and hiring managers who post an opening themselves.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
    "last_active": "2026-12-14T06:29:11Z",
-   "next_wake": "2026-12-15T03:30:00Z",
-   "key": "x-finder"
+   "next_wake": "2026-12-15T03:30:00Z"
   },
   "people-1": {
+   "key": "people-1",
    "id": "people-1",
    "role": "People desk 1 - decision makers",
    "name": "People desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Turns a company into named decision makers: talent acquisition, HR, people ops and recruiters.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
    "last_active": "2026-12-14T06:44:39Z",
-   "next_wake": "2026-12-14T06:59:29Z",
-   "key": "people-1"
+   "next_wake": "2026-12-14T07:15:07Z"
   },
   "people-4": {
+   "key": "people-4",
    "id": "people-4",
    "role": "People desk 4 - Indians inside",
    "name": "People desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Finds the people from India working at the board companies, and any email address printed on a page.",
-   "key": "people-4"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "email-1": {
+   "key": "email-1",
    "id": "email-1",
    "role": "Email desk 1 - addresses",
    "name": "Email desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Turns a named person into their real email address.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
    "last_active": "2026-12-14T06:02:19Z",
-   "next_wake": "2026-12-15T05:10:00Z",
-   "key": "email-1"
+   "next_wake": "2026-12-15T05:10:00Z"
   },
   "qa": {
+   "key": "qa",
    "id": "qa",
    "role": "QA cell",
    "name": "Quality desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "The last gate on every contact row before it reaches the daily PDF.",
-   "key": "qa"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "qa3": {
+   "key": "qa3",
    "id": "qa3",
    "role": "QA cell member 3",
    "name": "Quality desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "The last gate on the platform contact files.",
-   "key": "qa3"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "tracker": {
+   "key": "tracker",
    "id": "tracker",
    "role": "outreach tracker",
    "name": "Tracker desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Keeps his outreach sheet: company, contact, email, status and follow-up date.",
-   "key": "tracker"
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z"
   },
   "jobsrepo": {
+   "key": "jobsrepo",
    "id": "jobsrepo",
    "role": "Restore daily jobs repo updates",
    "name": "Publishing desk",
    "state": "off",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-14T06:51:00Z",
    "about": "Publishes the daily public jobs list in his repo.",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-14T07:05:48Z",
    "last_active": "2026-12-14T05:56:59Z",
-   "next_wake": "2026-12-15T04:00:00Z",
-   "key": "jobsrepo"
+   "next_wake": "2026-12-15T04:00:00Z"
   }
  },
  "feed": [
