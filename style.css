@@ -39,3 +39,9 @@ nav a.tablink:hover{color:#fff;border-color:#3b6cff}
 
 .tag.off{background:#1b2338;color:#8a96ad;border:1px solid #2a3550}
 .card .n .tag{flex:0 0 auto;align-self:flex-start}
+
+.today{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 8px}
+.today .t{background:#0f1725;border:1px solid #1f2a40;border-radius:8px;padding:7px 10px;min-width:200px}
+.today .t span{display:block;font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:#7f8ba3}
+.today .t b{display:block;font-size:16px;margin-top:1px}
+.today .t em{display:block;font-style:normal;font-size:10px;line-height:14px;color:#6b7690;margin-top:2px}
