@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vadsen offices</title>
-<meta name="description" content="Vadsen agent offices: one card per real team of agents, plus the job search snapshot.">
+<title>Vadsen job search: progress</title>
+<meta name="description" content="Project totals for the Vadsen job search. A dated snapshot, not a live view.">
 <meta name="robots" content="noindex,nofollow">
 <style>
 :root{--bg:#0d1524;--panel:#16203a;--line:#243252;--ink:#e9eefb;--muted:#93a2c0;--blue:#3b82f6;--teal:#73a89a}
@@ -54,64 +54,20 @@ dl{margin:0}
 .row:first-child{border-top:0}
 .row dt{color:var(--muted);margin:0}
 .row dd{margin:0;color:#fff;font-weight:600}
-.offices{display:grid;grid-template-columns:1fr;gap:12px;margin:0 0 6px}
-@media(min-width:760px){.offices{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.office{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
-.office-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.office-name{font-size:15px;text-transform:none;letter-spacing:0;color:#fff;margin:0;font-weight:600}
-.chip{font-size:10px;letter-spacing:.08em;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
-.chip.off{background:#1b2338;color:#9aa8c4}
-.chip.on{background:#123a2b;border-color:#1f6b4d;color:#6ee7b7}
-.office-lead{margin:6px 0 0;font-size:11px;color:var(--teal)}
-.office-does{margin:8px 0 0;font-size:12px;line-height:19px;color:var(--muted)}
-.office-meta{margin-top:10px}
-.office.wide{grid-column:1/-1}
-.desks{list-style:none;margin:10px 0 0;padding:0}
-.desks li{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;border-top:1px solid var(--line);padding:9px 0}
-.desks li:first-child{border-top:0;padding-top:2px}
-.desk-name{color:#fff;font-weight:600;font-size:12px}
-.desk-does{display:block;color:var(--muted);font-size:11px;line-height:17px;margin-top:2px;font-weight:400}
-.office-note{margin:10px 0 0;font-size:10px;line-height:16px;color:var(--muted)}
 footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;padding-top:12px;font-size:11px}
 </style>
 </head>
 <body>
 <div class="wrap"><div class="shell">
   <header class="top">
-    <div class="brand"><span class="logo">V</span><span><b>Vadsen offices</b><small id="snap">offices · Mon 14 Dec 2026</small></span></div>
-    <nav class="tabs"><a class="tab active" href="#offices">Offices</a><a class="tab" href="#progress">Progress</a><a class="tab" href="#jobs">Jobs list</a><a class="tab" href="#report">Report</a><a class="tab" href="#today">Today</a></nav>
+    <div class="brand"><span class="logo">V</span><span><b>Vadsen job search</b><small id="snap">snapshot · Sat 12 Dec 2026</small></span></div>
+    <nav class="tabs"><a class="tab active" href="#totals">Progress</a><a class="tab" href="#jobs">Jobs list</a><a class="tab" href="#report">Report</a><a class="tab" href="#today">Today</a></nav>
   </header>
 
   <div class="body">
     <main>
-      <h1>Offices</h1>
-      <p class="lede">One card per office. Every office is a real team of agents working for you; nothing here is simulated. A status is what the office last reported, shown with the time it was checked, so an office that is not running reads OFF. Below the offices is the job search, a dated snapshot.</p>
-
-      <section id="offices">
-        <div class="offices">
-          <article class="office wide">
-            <div class="office-top"><h3 class="office-name">Warm Leads</h3><span class="chip off">OFF</span></div>
-            <p class="office-lead">Lead · Warm Leads Lead — owns the signal research and the first-line drafts</p>
-            <p class="office-does">Builds a short daily list of named warm leads for Vadsen outreach to early-stage startups outside India: each person, the signal that makes them warm, and a first line he could send. One agent runs this office and works the four desks below itself, in one daily run. There is no scraper and nothing here runs all day.</p>
-            <ul class="desks">
-              <li><span><span class="desk-name">Signal desk</span><span class="desk-does">Reads live job boards and hiring feeds.</span></span><span class="chip off">OFF</span></li>
-              <li><span><span class="desk-name">People desk</span><span class="desk-does">Confirms the named founder or hiring manager by hand, from the company's own site or LinkedIn.</span></span><span class="chip off">OFF</span></li>
-              <li><span><span class="desk-name">Tool watch</span><span class="desk-does">Checks whether Alpha 2.0 is actually downloadable.</span></span><span class="chip off">OFF</span></li>
-              <li><span><span class="desk-name">Funding desk</span><span class="desk-does">Seed and Series A rounds in call-heavy verticals. Has not run yet.</span></span><span class="chip off">OFF</span></li>
-            </ul>
-            <dl class="office-meta">
-              <div class="row"><dt>Runs</dt><dd>Daily, 10:00–10:20 AM IST · one schedule</dd></div>
-              <div class="row"><dt>Lists delivered</dt><dd>None yet</dd></div>
-              <div class="row"><dt>Started</dt><dd>Mon 14 Dec, 12:14 PM</dd></div>
-              <div class="row"><dt>Status checked</dt><dd>Mon 14 Dec, 12:17 PM IST</dd></div>
-            </dl>
-            <p class="office-note">A desk reads ON only while it is working inside the daily run; outside that window every desk reads OFF. The status above is the state at the time it was checked.</p>
-          </article>
-        </div>
-      </section>
-
-      <h2 id="progress">Job search progress</h2>
-      <p class="lede" style="margin:0 0 14px">Where the search stands today. This is a snapshot, not a live view: nothing here updates by itself, apart from the public jobs list card, which is read from the public repo each time the page opens. Each figure carries its own date, and names, addresses and contact details are left out on purpose.</p>
+      <h1>Job search progress</h1>
+      <p class="lede">Where the search stands today. This is a snapshot, not a live view: nothing here updates by itself, apart from the public jobs list card, which is read from the public repo each time the page opens. Each figure carries its own date, and names, addresses and contact details are left out on purpose.</p>
 
       <section id="totals" class="stats">
         <div class="stat"><b>1,849</b><span>Company rows closed with a person</span><em>11 Dec, 9:06 AM</em></div>
@@ -172,7 +128,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;paddi
     </aside>
   </div>
 
-  <footer>Offices updated Mon 14 Dec 2026. Job figures were counted at different times and each carries its date.</footer>
+  <footer>Snapshot taken Sat 12 Dec 2026. Figures were counted at different times and each carries its date.</footer>
 </div></div>
 <script>
 (function(){
