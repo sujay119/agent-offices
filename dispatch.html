@@ -66,7 +66,7 @@ footer{color:#6b7690;font-size:11.5px;margin-top:18px;border-top:1px solid #1f2a
   </nav>
 </header>
 <main class="dwrap">
-  <p class="lede">One dispatcher reads the recorded state of every hiring desk and picks the next batch to run. <b>Every field below is read from <code>data/agents.json</code></b>, the file rebuilt from the live agents. Nothing here is generated or simulated; a field the record does not hold says <b>not recorded</b>.</p>
+  <p class="lede">One dispatcher reads the recorded state of every hiring desk and picks the next batch to run. <b>Every field below is read from the office's own data files</b>: <code>data/agents.json</code>, rebuilt from the live agents, and <code>data/results.json</code>, the verdicts read out of the outreach tracker. Nothing here is generated or simulated; a field the record does not hold says <b>not recorded</b>.</p>
   <p class="rule" id="rule">Reading the recorded state...</p>
 
   <div class="pick">
@@ -76,7 +76,7 @@ footer{color:#6b7690;font-size:11.5px;margin-top:18px;border-top:1px solid #1f2a
 
   <div class="tiles" id="depth"></div>
 
-  <h2>Lanes and desks, in dispatch order</h2>
+  <h2>Lanes and desks, in dispatch order <span id="tread" class="small"></span></h2>
   <div id="lanes"></div>
 
   <h2>Advance gates</h2>
@@ -100,7 +100,7 @@ const roomLane=t=>{
 };
 const BLOCKED_STATES={awaiting:'awaiting setup',disabled:'disabled'};
 const RESULT_LABEL={found:'checked, found',none:'checked, nothing there',check_failed:'check failed',waiting_evidence:'waiting on evidence'};
-let DATA=null;
+let DATA=null,RESULTS=null;
 const IST=(iso,o)=>iso?new Date(iso).toLocaleString('en-IN',Object.assign({timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hour12:false},o||{})):'';
 const D=(iso,o)=>iso?new Date(iso).toLocaleString('en-IN',Object.assign({timeZone:'Asia/Kolkata',day:'numeric',month:'short'},o||{})):'';
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -192,6 +192,22 @@ function laneMeasure(id){
     return r.value+' roles today from '+r.rows+' rows at '+r.companies+' companies \u00b7 '+(r.stale?'check failed, last read '+IST(r.read_at)+' IST':'checked '+IST(r.read_at)+' IST')}
   return '';
 }
+const KIND_LABEL={found:['FOUND','run'],none:['CHECKED, NOTHING THERE','ready'],check_failed:['CHECK FAILED','block'],waiting:['NO VERDICT YET','wait'],mixed:['MIXED','ready'],not_recorded:['NOT RECORDED','none']};
+function resultFor(key){
+  const d=RESULTS&&RESULTS.desks?RESULTS.desks[key]:null;
+  return d&&d.kind!=='not_recorded'?d:null;
+}
+function resultCell(d){
+  const r=resultFor(d.key);
+  if(r){
+    const [label,cls]=KIND_LABEL[r.kind]||[r.kind,'none'];
+    return `<span class="chip ${cls}">${esc(label)}</span><div class="small" style="margin-top:3px">${esc(r.detail)}${r.last_filed?' \u00b7 last row filed '+esc(when(r.last_filed)):''}</div>`;
+  }
+  if(d.state==='awaiting')return '<span class="chip wait">WAITING ON EVIDENCE</span><div class="small" style="margin-top:3px">desk is awaiting setup: '+esc(d.status||'')+'</div>';
+  const rr=RESULTS&&RESULTS.desks?RESULTS.desks[d.key]:null;
+  if(rr)return '<span class="mut">'+esc(rr.detail||'not recorded')+'</span>';
+  return '<span class="mut">not recorded</span>';
+}
 function renderLanes(S){
   const el=document.getElementById('lanes');
   const order=[...LANE_ORDER.map(l=>S.lanes[l.id]),S.lanes.lead].filter(Boolean);
@@ -204,8 +220,7 @@ function renderLanes(S){
       else {chip='<span class="chip wait">NOT DUE</span>';why='next run '+when(d.nextWake)}
       let res;
       if(d.resultKind){res=`<b>${esc(RESULT_LABEL[d.resultKind]||d.resultKind)}</b>${d.resultDetail?'<br><span class="small">'+esc(d.resultDetail)+'</span>':''}`}
-      else if(d.state==='awaiting'){res='<span class="chip wait">WAITING ON EVIDENCE</span><div class="small" style="margin-top:3px">desk is awaiting setup: '+esc(d.status||'')+'</div>'}
-      else {res='<span class="mut">not recorded</span>'}
+      else {res=resultCell(d)}
       return `<tr>
         <td class="own"><b>${esc(d.role)}</b><small>${esc(d.name)} &middot; ${esc(d.room)}</small></td>
         <td>${chip}<div class="small" style="margin-top:3px">${why}</div></td>
@@ -219,6 +234,11 @@ function renderLanes(S){
     return `<div class="lane"><h3><span>${esc(lane.title)} &middot; ${lane.desks.length} desk${lane.desks.length===1?'':'s'}</span>${note}</h3>${meas?`<div class="lm"><b>Lane result:</b> ${esc(meas)}</div>`:''}
       <table class="d"><thead><tr><th>Desk (owner)</th><th>Dispatch state</th><th>Last recorded outcome</th><th>Zero result means</th><th>Activity</th></tr></thead><tbody>${rows||'<tr><td colspan="5" class="mut">No desk recorded in this lane.</td></tr>'}</tbody></table></div>`;
   }).join('');
+  const un=RESULTS&&RESULTS.unmatched_tracker_names?RESULTS.unmatched_tracker_names:[];
+  if(un.length){
+    el.innerHTML+=`<div class="lane"><h3><span>Tracker desks with no matching desk on this page</span><span class="rank">rows filed under a name no desk here uses</span></h3>
+      <table class="d"><thead><tr><th>Name in the tracker</th><th>Rows filed</th><th>Last row filed</th><th>Tabs</th></tr></thead><tbody>${un.slice(0,12).map(u=>`<tr><td>${esc(u.name)}</td><td>${u.rows}</td><td class="small">${u.last_filed?esc(when(u.last_filed)):'none'}</td><td class="small">${esc((u.tabs||[]).join(', '))}</td></tr>`).join('')}</tbody></table></div>`;
+  }
 }
 
 function renderGates(S){
@@ -242,13 +262,23 @@ function render(){
   document.getElementById('clock').textContent='recorded state as of '+IST(DATA.generated_at)+' IST';
   document.getElementById('rule').innerHTML=`Dispatch order: <b>1 publish and quality</b>, <b>2 people and email</b>, <b>3 prospecting</b>. A desk is eligible only when its next run time has passed, it is not blocked and it is not already running. Within a lane the desk that has been due longest goes first. A blocked desk is skipped, not waited on, so it cannot starve the other lanes.`;
   renderPick(S);renderQueue(S);renderDepth(S);renderLanes(S);renderGates(S);
-  document.getElementById('foot').innerHTML=`Readiness is computed in the page from the recorded desk state in data/agents.json (rebuilt ${esc(IST(DATA.generated_at))} IST). A field the record does not hold says <b>not recorded</b> instead of guessing. Page re-reads the file every 60 seconds. No email is sent by this pipeline; outbound stays a draft Sujay approves.`;
+  const tr=document.getElementById('tread');
+  if(tr){
+    if(!RESULTS){tr.textContent='\u00b7 no tracker verdicts read'}
+    else{
+      const age=(Date.now()-new Date(RESULTS.generated_at).getTime())/3600000;
+      tr.textContent='\u00b7 tracker verdicts read '+IST(RESULTS.generated_at)+' IST'+(age>6?' (now '+Math.round(age)+' h old)':'');
+    }
+  }
+  document.getElementById('foot').innerHTML=`Readiness is computed in the page from the recorded desk state in data/agents.json (rebuilt ${esc(IST(DATA.generated_at))} IST). Zero-result verdicts come from data/results.json, read out of the outreach tracker at ${esc(RESULTS&&RESULTS.generated_at?IST(RESULTS.generated_at):'never')} IST: ${esc(RESULTS?String(RESULTS.rows_read)+' rows from the '+RESULTS.source:'no tracker read available')}. Only counts and verdicts are published here, never a company, person or address. A field the record does not hold says <b>not recorded</b> instead of guessing. Page re-reads the file every 60 seconds. No email is sent by this pipeline; outbound stays a draft Sujay approves.`;
 }
 async function poll(){
   try{
     const r=await fetch('data/agents.json?t='+Date.now(),{cache:'no-store'});
     if(!r.ok)throw new Error('agents '+r.status);
-    DATA=await r.json();render();
+    DATA=await r.json();
+    try{const q=await fetch('data/results.json?t='+Date.now(),{cache:'no-store'});if(q.ok)RESULTS=await q.json()}catch(e){}
+    render();
   }catch(e){
     document.getElementById('rule').textContent='Could not read data/agents.json ('+e+'). Showing nothing rather than a guess.';
   }
