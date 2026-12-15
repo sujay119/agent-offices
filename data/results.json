@@ -295,9 +295,9 @@
    }
   },
   "portal-member-f-vc-boards-2": {
-   "detail": "51 rows today: 51 no verdict yet",
-   "kind": "waiting",
-   "last_filed": "2026-12-15T15:04:00+05:30",
+   "detail": "64 rows today: 51 no verdict yet, 13 status not classified",
+   "kind": "mixed",
+   "last_filed": "2026-12-15T19:22:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -307,7 +307,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 13,
     "waiting": 51
    },
    "tracker_name": "Portal member F",
@@ -315,7 +315,7 @@
     "check_failed": 0,
     "found": 120,
     "none": 53,
-    "other": 5,
+    "other": 18,
     "waiting": 61
    }
   },
@@ -415,8 +415,8 @@
    }
   }
  },
- "generated_at": "2026-12-15T19:03:25.669573+05:30",
- "rows_read": 9842,
+ "generated_at": "2026-12-15T19:33:25.903764+05:30",
+ "rows_read": 9856,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -461,9 +461,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-14T19:26:00+05:30",
+   "last_filed": "2026-12-15T19:24:00+05:30",
    "name": "Remote boards desk (Instinct)",
-   "rows": 194,
+   "rows": 195,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
