@@ -27,20 +27,6 @@ IST = timezone(timedelta(hours=5, minutes=30))
 # plainly mean the same desk; anything else stays unmapped and is listed for a human.
 ALIASES = {
     "github desk": "github-job-boards-desk",
-    "team a - linkedin finder": "linkedin-hiring-a",
-    "people desk 1": "people-desk-1-decision-makers",
-    "people desk 4": "people-desk-4-indians-inside",
-    "email desk 1": "email-desk-1-addresses",
-}
-
-# Reviewed historical/source labels only. Arbitrary cells can contain personal data.
-PUBLIC_UNATTRIBUTED = {
-    "portal member c": "Portal member C",
-    "x finder": "X finder",
-    "india-referral desk": "India-referral desk",
-    "people desk 3": "People desk 3",
-    "email-fetcher": "email-fetcher",
-    "remote boards desk": "Remote boards desk",
 }
 
 # Dashboard desk role (as in data/agents.json) -> desk key
@@ -128,14 +114,14 @@ def norm(name):
     return " ".join((name or "").replace("(Instinct)", "").replace("(instinct)", "").split()).strip().lower()
 
 
-def desk_for(tracker_name, desk_keys):
+def desk_for(tracker_name, roles):
     n = norm(tracker_name)
-    direct = {norm(role): key for role, key in desk_keys.items()}
-    if n in direct:
-        return direct[n], "name"
-    target = ALIASES.get(n)
-    if target and target in desk_keys.values():
-        return target, "alias"
+    if n in ALIASES:
+        return ALIASES[n], "alias"
+    for role in roles:
+        r = norm(role)
+        if n and (r == n or r.startswith(n + " ")):
+            return DESK_KEYS[role], "name"
     return None, None
 
 
@@ -148,8 +134,7 @@ def main():
     today0 = now.replace(hour=0, minute=0, second=0, microsecond=0)
     week0 = today0 - timedelta(days=6)
 
-    desk_keys = src.get("desk_keys", DESK_KEYS)
-    roles_by_key = {key: role for role, key in desk_keys.items()}
+    roles = list(DESK_KEYS)
     rows = []          # (tracker_name, at, klass, tab)
     for tab, fb, fa, st, fn in (
         ("PEOPLE", src["people"]["found_by"], src["people"]["found_at"], src["people"]["status"], classify_people),
@@ -167,23 +152,22 @@ def main():
     desks = {}
     unmatched = {}
     for name, at, klass, tab in rows:
-        key, how = desk_for(name, desk_keys)
+        key, how = desk_for(name, roles)
         if not key:
-            label = PUBLIC_UNATTRIBUTED.get(norm(name), "Other unattributed tracker labels")
-            u = unmatched.setdefault(label, {"rows": 0, "last_filed": None, "tabs": set()})
+            u = unmatched.setdefault(name.strip(), {"rows": 0, "last_filed": None, "tabs": set()})
             u["rows"] += 1
             u["tabs"].add(tab)
             if at and (u["last_filed"] is None or at > u["last_filed"]):
                 u["last_filed"] = at
             continue
-        d = desks.setdefault(key, {"tracker_name": roles_by_key[key], "matched_by": how,
+        d = desks.setdefault(key, {"tracker_name": name.strip(), "matched_by": how,
                                    "today": {"found": 0, "none": 0, "check_failed": 0, "waiting": 0, "other": 0},
                                    "week": {"found": 0, "none": 0, "check_failed": 0, "waiting": 0, "other": 0},
                                    "last_filed": None, "tabs": set()})
         d["tabs"].add(tab)
         if at and (d["last_filed"] is None or at > d["last_filed"]):
             d["last_filed"] = at
-        if at and week0 <= at < today0 + timedelta(days=1):
+        if at and at >= week0:
             d["week"][klass] += 1
             if at >= today0:
                 d["today"][klass] += 1
@@ -217,7 +201,7 @@ def main():
             "tabs": sorted(d["tabs"]),
         }
 
-    for key in desk_keys.values():
+    for key in DESK_KEYS.values():
         out_desks.setdefault(key, {"tracker_name": None, "kind": "not_recorded",
                                    "detail": "no row filed under a matching tracker name",
                                    "today": {"found": 0, "none": 0, "check_failed": 0, "waiting": 0, "other": 0},
