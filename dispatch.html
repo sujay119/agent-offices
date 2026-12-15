@@ -176,7 +176,7 @@ function renderDepth(S){
   const v=t.verified,r=t.roles,p=t.pdf;
   const stale=x=>x&&x.stale?' <b style="color:#f87171">check failed</b>':(x?' <b style="color:#4ade80">checked</b>':'');
   const rows=[];
-  if(r)rows.push(['Roles found today',String(r.value),`${r.rows} rows from ${r.companies} companies &middot; read ${IST(r.read_at)} IST${stale(r)}`]);
+  if(r)rows.push(['Roles found today',String(r.value),`${r.rows} rows from ${r.companies} companies${r.untitled_rows ? ` &middot; ${r.untitled_rows} without a company or role title` : ''} &middot; read ${IST(r.read_at)} IST${stale(r)}`]);
   if(v)rows.push(['Verified people addresses',Number(v.total).toLocaleString('en-IN'),
     Number(v.people_rows).toLocaleString('en-IN')+' named rows'+
     (t.addresses?' &middot; '+Number(t.addresses.recorded).toLocaleString('en-IN')+' addresses recorded (rows)'+(t.addresses.disagreements?' &middot; '+t.addresses.disagreements+' H/L disagreement'+(t.addresses.disagreements===1?'':'s'):''):'')+
