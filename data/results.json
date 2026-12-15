@@ -154,9 +154,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "49 rows today: 1 found, 1 checked, nothing there, 47 no verdict yet",
+   "detail": "50 rows today: 1 found, 1 checked, nothing there, 48 no verdict yet",
    "kind": "mixed",
-   "last_filed": "2026-12-15T14:20:00+05:30",
+   "last_filed": "2026-12-15T15:20:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -166,7 +166,7 @@
     "found": 1,
     "none": 1,
     "other": 0,
-    "waiting": 47
+    "waiting": 48
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -174,7 +174,7 @@
     "found": 24,
     "none": 18,
     "other": 11,
-    "waiting": 2426
+    "waiting": 2427
    }
   },
   "people-desk-4-indians-inside": {
@@ -295,9 +295,9 @@
    }
   },
   "portal-member-f-vc-boards-2": {
-   "detail": "27 rows today: 27 no verdict yet",
+   "detail": "51 rows today: 51 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2026-12-15T13:57:00+05:30",
+   "last_filed": "2026-12-15T15:04:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -308,7 +308,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 27
+    "waiting": 51
    },
    "tracker_name": "Portal member F",
    "week": {
@@ -316,7 +316,7 @@
     "found": 120,
     "none": 63,
     "other": 5,
-    "waiting": 27
+    "waiting": 51
    }
   },
   "portal-member-g-india-vc-boards": {
@@ -344,7 +344,7 @@
    }
   },
   "portal-member-h-js-only-boards": {
-   "detail": "40 rows today: 28 found, 8 checked, nothing there, 4 no verdict yet",
+   "detail": "40 rows today: 31 found, 9 checked, nothing there",
    "kind": "mixed",
    "last_filed": "2026-12-15T12:40:00+05:30",
    "matched_by": "name",
@@ -354,18 +354,18 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 28,
-    "none": 8,
+    "found": 31,
+    "none": 9,
     "other": 0,
-    "waiting": 4
+    "waiting": 0
    },
    "tracker_name": "Portal member H (Instinct)",
    "week": {
     "check_failed": 0,
-    "found": 183,
-    "none": 104,
+    "found": 186,
+    "none": 105,
     "other": 3,
-    "waiting": 14
+    "waiting": 10
    }
   },
   "portal-member-i-india-portals": {
@@ -415,8 +415,8 @@
    }
   }
  },
- "generated_at": "2026-12-15T14:44:25.409181+05:30",
- "rows_read": 9796,
+ "generated_at": "2026-12-15T15:17:16.652675+05:30",
+ "rows_read": 9821,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
