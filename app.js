@@ -145,7 +145,7 @@ function renderToday(){
   const staleNote=x=>x&&x.stale?(' \u00b7 sheet unreachable, last read '+(x.read_at?IST(x.read_at)+' IST':'never')):'';
   el.innerHTML=[
     ['Roles found today',String(t.roles.value),t.roles.rows+' rows from '+t.roles.companies+' companies \u00b7 outreach tracker, '+asof+' IST'+staleNote(t.roles)],
-    [vSince?'Addresses verified today':'Addresses verified',String(v.value),vSince?('verified or done since '+v.since+' IST \u00b7 '+v.people_rows+' people rows in the tracker'+staleNote(v)):('verified or done statuses with an address, out of '+v.people_rows+' people rows \u00b7 the tracker keeps no per-address time'+staleNote(v))],
+    [vSince?'Addresses verified today':'Addresses verified',String(v.value),vSince?('verified or done since '+v.since+' IST \u00b7 '+v.total+' in total of '+v.people_rows+' people rows'+staleNote(v)):('verified or done statuses with an address, out of '+v.people_rows+' people rows \u00b7 the tracker keeps no per-address time'+staleNote(v))],
     (t.pdf&&t.pdf.when)?['Last PDF delivered',t.pdf.when,t.pdf.jobs+' jobs and '+t.pdf.contacts+' contact entries \u00b7 as reported in the delivery message']:['Last PDF delivered','Not recorded','no delivery message found in the record']
   ].map(function(r){return '<div class="t"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b><em>'+esc(r[2])+'</em></div>'}).join('');
 }
