@@ -145,7 +145,10 @@ function renderToday(){
   const staleNote=x=>x&&x.stale?(' \u00b7 sheet unreachable, last read '+(x.read_at?IST(x.read_at)+' IST':'never')):'';
   el.innerHTML=[
     ['Roles found today',String(t.roles.value),t.roles.rows+' rows from '+t.roles.companies+' companies \u00b7 outreach tracker, '+asof+' IST'+staleNote(t.roles)],
-    [vSince?'Verified people addresses today':'Verified people addresses',(v.value>0?'+':'')+String(v.value),vSince?('net since '+v.since+' IST'+(v.note?' \u00b7 '+v.note:'')+' \u00b7 '+v.total+' verified people addresses of '+v.people_rows+' people rows'+staleNote(v)):('verified or done statuses with an address, out of '+v.people_rows+' people rows \u00b7 the tracker keeps no per-address time'+staleNote(v))],
+    ['Verified people addresses',Number(v.total).toLocaleString('en-IN'),
+      Number(v.people_rows).toLocaleString('en-IN')+' named rows'+
+      (t.addresses?' \u00b7 '+Number(t.addresses.recorded).toLocaleString('en-IN')+' addresses recorded (rows)'+(t.addresses.disagreements?' \u00b7 '+t.addresses.disagreements+' H/L disagreement'+(t.addresses.disagreements===1?'':'s'):''):'')+
+      (vSince?' \u00b7 net '+(v.value>0?'+':'')+v.value+' since '+v.since+' IST':'')+(v.note?' \u00b7 '+v.note:'')+staleNote(v)],
     (t.pdf&&t.pdf.when)?['Last PDF delivered',t.pdf.when,t.pdf.jobs+' jobs and '+t.pdf.contacts+' contact entries \u00b7 as reported in the delivery message']:['Last PDF delivered','Not recorded','no delivery message found in the record']
   ].map(function(r){return '<div class="t"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b><em>'+esc(r[2])+'</em></div>'}).join('');
 }
