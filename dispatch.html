@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hiring pipeline dispatcher</title>
+<meta name="description" content="One dispatcher picks the next hiring batch by readiness from recorded desk state. Nothing simulated.">
+<link rel="stylesheet" href="style.css">
+<style>
+body{background:#0b0f17}
+.dwrap{display:block;max-width:1180px;margin:0 auto;padding:14px 16px 30px}
+.lede{color:#8a96ad;margin:6px 0 12px;font-size:13px}
+.lede b{color:#e6ebf5}
+.rule{background:#111827;border:1px solid #1f2a40;border-left:3px solid #3b6cff;border-radius:8px;padding:9px 11px;color:#cfd8ea;font-size:12.5px;margin:0 0 12px}
+.pick{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px;margin-bottom:12px}
+@media(max-width:820px){.pick{grid-template-columns:1fr}}
+.pcard{background:#101a2b;border:1px solid #2b4a86;border-radius:10px;padding:12px}
+.pcard .k{font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:#7f8ba3}
+.pcard .who{font-size:19px;font-weight:700;color:#fff;margin:3px 0 2px}
+.pcard .lane{font-size:12px;color:#7aa7ff}
+.pcard .why{margin:8px 0 0;font-size:12.5px;color:#cfd8ea;line-height:1.45}
+.pcard .why code{background:#0b1220;border:1px solid #1d2840;border-radius:4px;padding:0 4px;color:#bfe3c8;font-size:11.5px}
+.queue{background:#111827;border:1px solid #1f2a40;border-radius:10px;padding:12px}
+.queue ol{margin:6px 0 0;padding-left:18px;font-size:12.5px;color:#cfd8ea;max-height:none;overflow:visible}
+.queue li{padding:4px 0;border-bottom:1px solid #1a2438;list-style:decimal}
+.queue li:last-child{border-bottom:0}
+.queue .rn{color:#7f8ba3;font-size:11.5px}
+.tiles{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.tiles .t{background:#0f1725;border:1px solid #1f2a40;border-radius:8px;padding:7px 10px;min-width:190px;flex:1}
+.tiles .t span{display:block;font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:#7f8ba3}
+.tiles .t b{display:block;font-size:17px;margin-top:1px}
+.tiles .t em{display:block;font-style:normal;font-size:10px;line-height:14px;color:#6b7690;margin-top:2px}
+.lane{margin-bottom:14px;border:1px solid #1f2a40;border-radius:10px;overflow:hidden}
+.lane h3{margin:0;padding:8px 11px;background:#141c2c;border-bottom:1px solid #1f2a40;font-size:12.5px;color:#e6ebf5;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.lane h3 .rank{font-weight:400;color:#7f8ba3;font-size:11.5px}
+.lane .lm{padding:7px 11px;background:#0d1421;border-bottom:1px solid #1a2438;font-size:11.5px;color:#9aa7bf}
+.lane .lm b{color:#bfe3c8;font-weight:600}
+table.d{width:100%;border-collapse:collapse;font-size:12px}
+table.d th{text-align:left;padding:6px 9px;color:#7f8ba3;font-weight:600;background:#0f1725;border-bottom:1px solid #1a2438;font-size:11px;white-space:nowrap}
+table.d td{padding:7px 9px;border-bottom:1px solid #161f30;vertical-align:top;color:#cfd8ea}
+table.d tr:last-child td{border-bottom:0}
+table.d td.own b{color:#e6ebf5;display:block;font-size:12.5px}
+table.d td.own small{color:#7f8ba3;font-size:11px}
+.chip{display:inline-block;font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px;letter-spacing:.4px;white-space:nowrap}
+.chip.run{background:#12361f;color:#4ade80;border:1px solid #1f6b3a}
+.chip.ready{background:#0f2a4a;color:#7aa7ff;border:1px solid #2b4a86}
+.chip.wait{background:#3a2d0e;color:#fbbf24;border:1px solid #6b5316}
+.chip.block{background:#3a1414;color:#f87171;border:1px solid #6b1f1f}
+.chip.none{background:#1b2338;color:#8a96ad;border:1px solid #2a3550}
+.mut{color:#7f8ba3}
+.small{font-size:11px;color:#7f8ba3}
+.gates{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.gate{background:#111827;border:1px solid #1f2a40;border-radius:10px;padding:10px 11px}
+.gate b{display:block;font-size:12.5px;color:#e6ebf5;margin-bottom:4px}
+.gate p{margin:0;font-size:11.5px;color:#9aa7bf;line-height:1.45}
+.gate .ev{margin-top:6px;font-size:11px;color:#bfe3c8;background:#0b1220;border:1px solid #1d2840;border-radius:6px;padding:5px 7px;word-break:break-word}
+h2{font-size:15px;margin:18px 0 8px;color:#e6ebf5}
+footer{color:#6b7690;font-size:11.5px;margin-top:18px;border-top:1px solid #1f2a40;padding-top:10px}
+</style>
+</head><body>
+<header class="top">
+  <div class="brand"><span class="logo">V</span><div><b>Hiring pipeline dispatcher</b><small id="clock">loading</small></div></div>
+  <nav>
+    <a class="tablink" href="./">Agent offices</a>
+    <a class="tablink" href="dispatch.html" style="background:#3b6cff;border-color:#3b6cff;color:#fff">Dispatcher</a>
+    <a class="tablink" href="progress.html">Job search progress</a>
+  </nav>
+</header>
+<main class="dwrap">
+  <p class="lede">One dispatcher reads the recorded state of every hiring desk and picks the next batch to run. <b>Every field below is read from <code>data/agents.json</code></b>, the file rebuilt from the live agents. Nothing here is generated or simulated; a field the record does not hold says <b>not recorded</b>.</p>
+  <p class="rule" id="rule">Reading the recorded state...</p>
+
+  <div class="pick">
+    <div class="pcard" id="pick"></div>
+    <div class="queue" id="queue"></div>
+  </div>
+
+  <div class="tiles" id="depth"></div>
+
+  <h2>Lanes and desks, in dispatch order</h2>
+  <div id="lanes"></div>
+
+  <h2>Advance gates</h2>
+  <div class="gates" id="gates"></div>
+
+  <footer id="foot">Readiness is computed in the page from the recorded desk state: a desk is eligible only when its next run time has passed, it is not blocked, and it is not already running. Blocked desks are skipped and the dispatcher moves to the next eligible one instead of waiting. Page re-reads data/agents.json every 60 seconds. No email is sent by this pipeline; outbound stays a draft Sujay approves.</footer>
+</main>
+<script>
+'use strict';
+const LANE_ORDER=[
+  {id:'publish',title:'Publish and quality',rank:1,gate:'A row is published only after its check passed.'},
+  {id:'people',title:'People and email',rank:2,gate:'An address counts only when it is tied to the named person.'},
+  {id:'prospect',title:'Prospecting: boards and social',rank:3,gate:'A role enters the pool only from an opened posting.'}
+];
+const roomLane=t=>{
+  if(/Quality and publishing/i.test(t))return 'publish';
+  if(/People and email/i.test(t))return 'people';
+  if(/Board discovery|Social finders/i.test(t))return 'prospect';
+  if(/^Lead$/i.test(t.trim()))return 'lead';
+  return 'other';
+};
+const BLOCKED_STATES={awaiting:'awaiting setup',disabled:'disabled'};
+const RESULT_LABEL={found:'checked, found',none:'checked, nothing there',check_failed:'check failed',waiting_evidence:'waiting on evidence'};
+let DATA=null;
+const IST=(iso,o)=>iso?new Date(iso).toLocaleString('en-IN',Object.assign({timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hour12:false},o||{})):'';
+const D=(iso,o)=>iso?new Date(iso).toLocaleString('en-IN',Object.assign({timeZone:'Asia/Kolkata',day:'numeric',month:'short'},o||{})):'';
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function when(iso){if(!iso)return 'no run scheduled';const d=new Date(iso),n=new Date();
+  const sameDay=d.toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata'})===n.toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata'});
+  const tm=IST(iso);return sameDay?('today '+tm+' IST'):(D(iso)+' '+tm+' IST')}
+function mins(ms){const m=Math.round(ms/60000);if(m<60)return m+' min';const h=Math.floor(m/60),r=m%60;return h+' h'+(r?' '+r+' min':'')}
+
+function build(){
+  const jobs=DATA.offices.find(o=>o.id==='jobs');
+  const now=Date.now();
+  const lanes={};LANE_ORDER.forEach(l=>lanes[l.id]={...l,desks:[]});lanes.lead={id:'lead',title:'Pipeline lead',rank:0,desks:[]};
+  (jobs.rooms||[]).forEach(rm=>{
+    const laneId=roomLane(rm.title);const lane=lanes[laneId]||lanes.prospect;
+    rm.agents.forEach(k=>{
+      const a=DATA.agents[k];if(!a)return;
+      const wake=a.next_wake?new Date(a.next_wake).getTime():null;
+      const running=a.state==='active';
+      const blocked=!!BLOCKED_STATES[a.state];
+      const due=wake?wake<=now:false;
+      const overdue=due&&wake?now-wake:0;
+      const lr=a.last_result||null;
+      lane.desks.push({key:k,role:a.role,name:a.name,room:rm.title,state:a.state,status:a.status,statusAsOf:a.status_as_of,
+        lastActive:a.last_active,nextWake:a.next_wake,running,blocked,blockerText:blocked?(a.status||BLOCKED_STATES[a.state]):null,
+        due,overdue,wake,resultKind:lr&&lr.kind?lr.kind:null,resultDetail:lr?lr.detail:null,resultAt:lr?lr.at:null});
+    });
+  });
+  const all=Object.values(lanes).flatMap(l=>l.desks.map(d=>({...d,lane:l})));
+  const ready=all.filter(d=>d.lane.rank>0&&d.due&&!d.blocked&&!d.running)
+    .sort((x,y)=>x.lane.rank-y.lane.rank||y.overdue-x.overdue);
+  const upcoming=all.filter(d=>d.lane.rank>0&&!d.due&&!d.blocked&&!d.running&&d.wake)
+    .sort((x,y)=>x.wake-y.wake);
+  const running=all.filter(d=>d.running);
+  return {jobs,now,lanes,all,ready,upcoming,running,jobsPaused:!!jobs.paused};
+}
+
+function renderPick(S){
+  const el=document.getElementById('pick');
+  const run=S.running[0], pick=S.ready[0], nx=S.upcoming[0];
+  const blockedList=S.all.filter(d=>d.blocked);
+  if(!run&&!pick){
+    el.innerHTML=`<div class="k">Dispatcher state</div><div class="who">Nothing is due right now</div>
+      <div class="why">${nx?('Next up is <b>'+esc(nx.role)+'</b> in the '+esc(nx.lane.title)+' lane, due '+when(nx.nextWake)+' ('+mins(nx.wake-S.now)+' from now).'):'No desk has a run time recorded.'}
+      ${blockedList.length?('Blocked and skipped: '+blockedList.map(d=>esc(d.role)).join(', ')+'.'):'No desk is blocked.'}
+      ${S.jobsPaused?'<b>Office paused: '+esc(S.jobs.paused_note||'')+'</b>':''}</div>`;
+    return;
+  }
+  const head=run?run:pick;
+  const why=run
+    ? `Working now in the ${esc(run.lane.title)} lane, rank ${run.lane.rank}. Last recorded outcome: ${esc(run.status||'not recorded')}.`
+    : `Picked because it is the highest-ranked lane that is due and unblocked: lane rank <code>${pick.lane.rank}</code> (${esc(pick.lane.title)}), run time <code>${when(pick.nextWake)}</code>, overdue <code>${mins(pick.overdue)}</code>, no recorded blocker.`;
+  const after=run&&pick?`<div class="why">Next pick when that frees: <b>${esc(pick.role)}</b> (${esc(pick.lane.title)}, ${mins(pick.overdue)} overdue).</div>`:'';
+  el.innerHTML=`<div class="k">${run?'Running now':'Next pick'}</div>
+    <div class="who">${esc(head.role)}</div>
+    <div class="lane">${esc(head.lane.title)} &middot; ${esc(head.name)} &middot; <span class="chip ${run?'run':'ready'}">${run?'RUNNING':'READY'}</span></div>
+    <div class="why">${why}</div>${after}
+    <div class="why small">Outcome recorded ${esc(head.statusAsOf?when(head.statusAsOf):'never')}: ${esc(head.status||'not recorded')}</div>`;
+}
+
+function renderQueue(S){
+  const el=document.getElementById('queue');
+  const next=S.ready.filter(d=>!(S.running[0]&&d.key===S.running[0].key)).slice(0,6);
+  const blocked=S.all.filter(d=>d.blocked);
+  const head=next.length?'<div class="k" style="font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:#7f8ba3">Order after this pick</div>':'<div class="k" style="font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:#7f8ba3">Coming up, earliest first</div>';
+  const items=(next.length?next:S.upcoming.slice(0,6)).map(d=>`<li><b>${esc(d.role)}</b> <span class="rn">&middot; ${esc(d.lane.title)} &middot; due ${when(d.nextWake)}${d.due?' &middot; '+mins(d.overdue)+' overdue':''}</span></li>`).join('');
+  const bl=blocked.map(d=>`<li><b>${esc(d.role)}</b> <span class="chip block">SKIPPED</span> <span class="rn">${esc(d.blockerText||'blocked')}</span></li>`).join('');
+  el.innerHTML=`${head}
+    <ol>${items||'<li class="mut">No desk has a run time recorded.</li>'}${bl}</ol>`;
+}
+
+function renderDepth(S){
+  const t=DATA.today||{};const el=document.getElementById('depth');
+  const v=t.verified,r=t.roles,p=t.pdf;
+  const stale=x=>x&&x.stale?' <b style="color:#f87171">check failed</b>':(x?' <b style="color:#4ade80">checked</b>':'');
+  const rows=[];
+  if(r)rows.push(['Roles found today',String(r.value),`${r.rows} rows from ${r.companies} companies &middot; read ${IST(r.read_at)} IST${stale(r)}`]);
+  if(v)rows.push([v.mode==='since'?'Verified people addresses today':'Verified people addresses',(v.value>0?'+':'')+v.value,
+    (v.mode==='since'?'net since '+v.since+' IST &middot; ':'')+v.total+' verified of '+v.people_rows+' people rows'+stale(v)]);
+  if(p&&p.when)rows.push(['Last list delivered',p.when,`${p.jobs} jobs and ${p.contacts} contact entries`]);
+  el.innerHTML=rows.map(x=>`<div class="t"><span>${esc(x[0])}</span><b>${esc(x[1])}</b><em>${x[2]}</em></div>`).join('');
+}
+
+function laneMeasure(id){
+  const t=DATA.today||{};
+  if(id==='publish'){const p=t.pdf;return p&&p.when?('last list delivered '+p.when+' \u00b7 '+p.jobs+' jobs and '+p.contacts+' contact entries'):'no delivery recorded'}
+  if(id==='people'){const v=t.verified;if(!v)return 'no address measure recorded';
+    return v.total+' verified of '+v.people_rows+' people rows \u00b7 '+(v.stale?'check failed, last read '+IST(v.read_at)+' IST':'checked '+IST(v.read_at)+' IST')}
+  if(id==='prospect'){const r=t.roles;if(!r)return 'no roles measure recorded';
+    return r.value+' roles today from '+r.rows+' rows at '+r.companies+' companies \u00b7 '+(r.stale?'check failed, last read '+IST(r.read_at)+' IST':'checked '+IST(r.read_at)+' IST')}
+  return '';
+}
+function renderLanes(S){
+  const el=document.getElementById('lanes');
+  const order=[...LANE_ORDER.map(l=>S.lanes[l.id]),S.lanes.lead].filter(Boolean);
+  el.innerHTML=order.map(lane=>{
+    const rows=lane.desks.slice().sort((a,b)=>(a.wake||0)-(b.wake||0)).map(d=>{
+      let chip='<span class="chip none">OFF</span>',why='';
+      if(d.running){chip='<span class="chip run">RUNNING</span>';why='working now'}
+      else if(d.blocked){chip='<span class="chip block">BLOCKED</span>';why=esc(d.blockerText||'blocked')}
+      else if(d.due){chip='<span class="chip ready">READY</span>';why=mins(d.overdue)+' overdue'}
+      else {chip='<span class="chip wait">NOT DUE</span>';why='next run '+when(d.nextWake)}
+      let res;
+      if(d.resultKind){res=`<b>${esc(RESULT_LABEL[d.resultKind]||d.resultKind)}</b>${d.resultDetail?'<br><span class="small">'+esc(d.resultDetail)+'</span>':''}`}
+      else if(d.state==='awaiting'){res='<span class="chip wait">WAITING ON EVIDENCE</span><div class="small" style="margin-top:3px">desk is awaiting setup: '+esc(d.status||'')+'</div>'}
+      else {res='<span class="mut">not recorded</span>'}
+      return `<tr>
+        <td class="own"><b>${esc(d.role)}</b><small>${esc(d.name)} &middot; ${esc(d.room)}</small></td>
+        <td>${chip}<div class="small" style="margin-top:3px">${why}</div></td>
+        <td>${esc(d.status||'not recorded')}<div class="small">recorded ${esc(d.statusAsOf?when(d.statusAsOf):'never')}</div></td>
+        <td>${res}</td>
+        <td class="small">${d.lastActive?'last active '+esc(when(d.lastActive)):'no activity recorded'}</td>
+      </tr>`;
+    }).join('');
+    const note=lane.gate?`<span class="rank">rank ${lane.rank} &middot; ${esc(lane.gate)}</span>`:`<span class="rank">orchestrates the lanes, never picked as a batch</span>`;
+    const meas=laneMeasure(lane.id);
+    return `<div class="lane"><h3><span>${esc(lane.title)} &middot; ${lane.desks.length} desk${lane.desks.length===1?'':'s'}</span>${note}</h3>${meas?`<div class="lm"><b>Lane result:</b> ${esc(meas)}</div>`:''}
+      <table class="d"><thead><tr><th>Desk (owner)</th><th>Dispatch state</th><th>Last recorded outcome</th><th>Zero result means</th><th>Activity</th></tr></thead><tbody>${rows||'<tr><td colspan="5" class="mut">No desk recorded in this lane.</td></tr>'}</tbody></table></div>`;
+  }).join('');
+}
+
+function renderGates(S){
+  const t=DATA.today||{};const v=t.verified,r=t.roles,p=t.pdf;
+  const g=[
+    ['An address counts only when it is tied to the named person','A row may move from people to verified only when the address belongs to the named person on the company domain. Shared inboxes and colleague addresses do not count as a verified person.',
+      v&&v.note?('recorded: '+v.note):'no audit note recorded in the last read'],
+    ['A zero result says which kind it is','Every batch must record whether it checked and found nothing, failed to check, or is waiting on evidence. The tile read times carry that: a failed read is marked, a clean read is marked checked.',
+      (r?('roles: '+(r.stale?'check failed, last read '+IST(r.read_at)+' IST':'checked '+IST(r.read_at)+' IST')):'roles: not recorded')+' &middot; '+(v?('addresses: '+(v.stale?'check failed, last read '+IST(v.read_at)+' IST':'checked '+IST(v.read_at)+' IST')):'addresses: not recorded')],
+    ['Publish only what passed its check','The public list is built from checked rows only, and the repo carries roles only, never contact data.',
+      p&&p.when?('last delivery '+p.when+', '+p.jobs+' jobs and '+p.contacts+' contact entries'):'no delivery recorded'],
+    ['Nothing is sent without his approval','Outbound email stays a draft he approves. The dispatcher can order work; it cannot send.',
+      'standing rule from Sujay: review the list before sending']
+  ];
+  document.getElementById('gates').innerHTML=g.map(x=>`<div class="gate"><b>${esc(x[0])}</b><p>${esc(x[1])}</p><div class="ev">${x[2]}</div></div>`).join('');
+}
+
+function render(){
+  if(!DATA){return}
+  const S=build();
+  document.getElementById('clock').textContent='recorded state as of '+IST(DATA.generated_at)+' IST';
+  document.getElementById('rule').innerHTML=`Dispatch order: <b>1 publish and quality</b>, <b>2 people and email</b>, <b>3 prospecting</b>. A desk is eligible only when its next run time has passed, it is not blocked and it is not already running. Within a lane the desk that has been due longest goes first. A blocked desk is skipped, not waited on, so it cannot starve the other lanes.`;
+  renderPick(S);renderQueue(S);renderDepth(S);renderLanes(S);renderGates(S);
+  document.getElementById('foot').innerHTML=`Readiness is computed in the page from the recorded desk state in data/agents.json (rebuilt ${esc(IST(DATA.generated_at))} IST). A field the record does not hold says <b>not recorded</b> instead of guessing. Page re-reads the file every 60 seconds. No email is sent by this pipeline; outbound stays a draft Sujay approves.`;
+}
+async function poll(){
+  try{
+    const r=await fetch('data/agents.json?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw new Error('agents '+r.status);
+    DATA=await r.json();render();
+  }catch(e){
+    document.getElementById('rule').textContent='Could not read data/agents.json ('+e+'). Showing nothing rather than a guess.';
+  }
+}
+poll();setInterval(poll,60000);setInterval(render,30000);
+</script>
+</body></html>
