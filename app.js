@@ -144,7 +144,7 @@ function renderToday(){
   const v=t.verified,vSince=v.mode==='since';
   const staleNote=x=>x&&x.stale?(' \u00b7 sheet unreachable, last read '+(x.read_at?IST(x.read_at)+' IST':'never')):'';
   el.innerHTML=[
-    ['Roles found today',String(t.roles.value),t.roles.rows+' rows from '+t.roles.companies+' companies \u00b7 outreach tracker, '+asof+' IST'+staleNote(t.roles)],
+    ['Roles found today',String(t.roles.value),t.roles.rows+' rows from '+t.roles.companies+' companies'+(t.roles.untitled_rows?' \u00b7 '+t.roles.untitled_rows+' without a company or role title':'')+' \u00b7 outreach tracker, '+asof+' IST'+staleNote(t.roles)],
     ['Verified people addresses',Number(v.total).toLocaleString('en-IN'),
       Number(v.people_rows).toLocaleString('en-IN')+' named rows'+
       (t.addresses?' \u00b7 '+Number(t.addresses.recorded).toLocaleString('en-IN')+' addresses recorded (rows)'+(t.addresses.disagreements?' \u00b7 '+t.addresses.disagreements+' H/L disagreement'+(t.addresses.disagreements===1?'':'s'):''):'')+
