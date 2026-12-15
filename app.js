@@ -138,6 +138,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','
 const SL={active:'Working now',standing_by:'Standing by',off:'Off',awaiting:'Awaiting setup',disabled:'Disabled',merged:'Merged into lead'};
 function renderToday(){
   const el=document.getElementById('today-strip');if(!el)return;
+  const o0=office();if(o0&&o0.strip===false){el.innerHTML='';return}
   const t=DATA&&DATA.today;if(!t){el.innerHTML='';return}
   const asof=IST(t.as_of);
   const v=t.verified,vSince=v.mode==='since';
@@ -165,7 +166,7 @@ function render(){
     (a.last_active?`<div style="margin-top:6px;color:#aab6cc;font-size:12px">Last activity: ${esc(IST(a.last_active,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}))} IST</div>`:'')+
     (a.next_wake?`<div style="color:#aab6cc;font-size:12px">Next scheduled run: ${esc(IST(a.next_wake,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}))} IST</div>`:'')+
     ((a.links||[]).length?`<div class="links">Connected to: ${a.links.map(l=>{const t=DATA.agents[l.to];return `<span>${esc(t?t.role:l.to==='ledger'?'contacts ledger':l.to)}: ${esc(l.label)}</span>`}).join('')}</div>`:''):`<h3>No agents here</h3><p>This office is off.</p>`;
-  const feed=DATA.feed||[];
+  const oo=office();const feed=(oo&&oo.strip===false)?[]:(DATA.feed||[]);
   document.getElementById('feed').innerHTML=feed.map(f=>`<li>${esc(f.text)}<small>${esc(asOf(f.at))}</small></li>`).join('')||'<li>No reports recorded yet.</li>';
   const L=document.getElementById('ledger');
   if(o.ledger&&HIRING&&HIRING.days){
