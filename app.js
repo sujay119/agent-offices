@@ -92,7 +92,7 @@ function drawRooms(o,t){
   cx.fillText(o.pipeline_title||'PIPELINE',W/2,28);
   tiny(o.pipeline_note||'Every desk is a real Instinct agent. Green = working now, grey = off. Nothing is simulated.',W/2,46,'#7f8ba3');
   const BL='rgba(122,167,255,.9)';
-  for(let i=0;i<rooms.length-1;i++){const y1=BY(i)+BH+2,y2=BY(i+1)-2;arrow(BX+120,y1,BX+120,y2,BL);if(rooms[i].handoff)tiny(rooms[i].handoff,BX+160,BY(i)+BH+20,BL,'left')}
+  for(let i=0;i<rooms.length-1;i++){if((rooms[i].group||'pipeline')!==(rooms[i+1].group||'pipeline'))continue;const y1=BY(i)+BH+2,y2=BY(i+1)-2;arrow(BX+120,y1,BX+120,y2,BL);if(rooms[i].handoff)tiny(rooms[i].handoff,BX+160,BY(i)+BH+20,BL,'left')}
   rooms.forEach((rm,i)=>{
     const ag=rm.agents.map(k=>DATA.agents[k]),nOn=ag.filter(a=>a.state==='active').length,nLive=ag.filter(a=>a.state!=='merged').length,y0=BY(i);
     const col=nOn?'#4ade80':'#6b7690';
