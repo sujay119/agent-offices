@@ -1,0 +1,539 @@
+{
+ "desks": {
+  "article-job-boards-daily-search": {
+   "detail": "no row filed under a matching tracker name",
+   "kind": "not_recorded",
+   "last_filed": null,
+   "tabs": [],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": null,
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "daily-jobs-repo-publisher": {
+   "detail": "no row filed under a matching tracker name",
+   "kind": "not_recorded",
+   "last_filed": null,
+   "tabs": [],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": null,
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "daily-startup-job-leads-and-apollo-conta": {
+   "detail": "no row filed under a matching tracker name",
+   "kind": "not_recorded",
+   "last_filed": null,
+   "tabs": [],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": null,
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "email-desk-1-addresses": {
+   "detail": "no row filed today",
+   "kind": "not_recorded",
+   "last_filed": "2026-12-11T05:46:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": "Email desk 1",
+   "week": {
+    "check_failed": 0,
+    "found": 179,
+    "none": 22,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "github-job-boards-desk": {
+   "detail": "4 rows today: 4 checked, nothing there",
+   "kind": "none",
+   "last_filed": "2026-12-15T09:40:00+05:30",
+   "matched_by": "alias",
+   "tabs": [
+    "OPEN COMPANIES"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 4,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": "GitHub desk",
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 21,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "linkedin-hiring-a": {
+   "detail": "no row filed under a matching tracker name",
+   "kind": "not_recorded",
+   "last_filed": null,
+   "tabs": [],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": null,
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "outreach-tracker": {
+   "detail": "no row filed under a matching tracker name",
+   "kind": "not_recorded",
+   "last_filed": null,
+   "tabs": [],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": null,
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "people-desk-1-decision-makers": {
+   "detail": "49 rows today: 1 found, 1 checked, nothing there, 47 no verdict yet",
+   "kind": "mixed",
+   "last_filed": "2026-12-15T14:20:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 1,
+    "none": 1,
+    "other": 0,
+    "waiting": 47
+   },
+   "tracker_name": "People desk 1",
+   "week": {
+    "check_failed": 0,
+    "found": 24,
+    "none": 18,
+    "other": 11,
+    "waiting": 2426
+   }
+  },
+  "people-desk-4-indians-inside": {
+   "detail": "no row filed under a matching tracker name",
+   "kind": "not_recorded",
+   "last_filed": null,
+   "tabs": [],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": null,
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "pipeline-analyst": {
+   "detail": "no row filed under a matching tracker name",
+   "kind": "not_recorded",
+   "last_filed": null,
+   "tabs": [],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": null,
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   }
+  },
+  "portal-member-a": {
+   "detail": "11 rows today: 7 found, 4 checked, nothing there",
+   "kind": "mixed",
+   "last_filed": "2026-12-15T09:56:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 7,
+    "none": 4,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": "Portal member A",
+   "week": {
+    "check_failed": 0,
+    "found": 92,
+    "none": 29,
+    "other": 1,
+    "waiting": 5
+   }
+  },
+  "portal-member-b": {
+   "detail": "11 rows today: 11 checked, nothing there",
+   "kind": "none",
+   "last_filed": "2026-12-15T14:05:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 11,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": "Portal member B",
+   "week": {
+    "check_failed": 0,
+    "found": 77,
+    "none": 102,
+    "other": 1,
+    "waiting": 2
+   }
+  },
+  "portal-member-e-vc-boards": {
+   "detail": "47 rows today: 30 found, 9 checked, nothing there, 8 no verdict yet",
+   "kind": "mixed",
+   "last_filed": "2026-12-15T10:40:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 30,
+    "none": 9,
+    "other": 0,
+    "waiting": 8
+   },
+   "tracker_name": "Portal member E",
+   "week": {
+    "check_failed": 0,
+    "found": 140,
+    "none": 159,
+    "other": 0,
+    "waiting": 40
+   }
+  },
+  "portal-member-f-vc-boards-2": {
+   "detail": "27 rows today: 27 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2026-12-15T13:57:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 27
+   },
+   "tracker_name": "Portal member F",
+   "week": {
+    "check_failed": 0,
+    "found": 120,
+    "none": 63,
+    "other": 5,
+    "waiting": 27
+   }
+  },
+  "portal-member-g-india-vc-boards": {
+   "detail": "9 rows today: 9 found",
+   "kind": "found",
+   "last_filed": "2026-12-15T09:13:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 9,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": "Portal member G",
+   "week": {
+    "check_failed": 0,
+    "found": 243,
+    "none": 73,
+    "other": 0,
+    "waiting": 1
+   }
+  },
+  "portal-member-h-js-only-boards": {
+   "detail": "40 rows today: 28 found, 8 checked, nothing there, 4 no verdict yet",
+   "kind": "mixed",
+   "last_filed": "2026-12-15T12:40:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 28,
+    "none": 8,
+    "other": 0,
+    "waiting": 4
+   },
+   "tracker_name": "Portal member H (Instinct)",
+   "week": {
+    "check_failed": 0,
+    "found": 183,
+    "none": 104,
+    "other": 3,
+    "waiting": 14
+   }
+  },
+  "portal-member-i-india-portals": {
+   "detail": "19 rows today: 14 found, 5 no verdict yet",
+   "kind": "mixed",
+   "last_filed": "2026-12-15T10:19:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 14,
+    "none": 0,
+    "other": 0,
+    "waiting": 5
+   },
+   "tracker_name": "Portal member I",
+   "week": {
+    "check_failed": 0,
+    "found": 152,
+    "none": 177,
+    "other": 0,
+    "waiting": 9
+   }
+  },
+  "twitter-hiring-a": {
+   "detail": "no row filed under a matching tracker name",
+   "kind": "not_recorded",
+   "last_filed": null,
+   "tabs": [],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   },
+   "tracker_name": null,
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 0
+   }
+  }
+ },
+ "generated_at": "2026-12-15T14:44:25.409181+05:30",
+ "rows_read": 9796,
+ "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
+ "unmatched_tracker_names": [
+  {
+   "last_filed": "2026-12-12T00:24:00+05:30",
+   "name": "Portal member C",
+   "rows": 2736,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T15:50:00+05:30",
+   "name": "X finder (Instinct)",
+   "rows": 586,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T15:34:00+05:30",
+   "name": "India-referral desk",
+   "rows": 480,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T17:12:00+05:30",
+   "name": "People desk 3",
+   "rows": 475,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T17:51:00+05:30",
+   "name": "email-fetcher",
+   "rows": 203,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-14T19:26:00+05:30",
+   "name": "Remote boards desk (Instinct)",
+   "rows": 194,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-15T08:54:00+05:30",
+   "name": "Team A - LinkedIn finder (Instinct)",
+   "rows": 124,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T15:49:00+05:30",
+   "name": "Finder cell 3 - Wellfound India",
+   "rows": 107,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T13:37:00+05:30",
+   "name": "People desk 2",
+   "rows": 103,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-14T15:12:00+05:30",
+   "name": "Investor list (Breakout List)",
+   "rows": 83,
+   "tabs": [
+    "OPEN COMPANIES"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T13:06:00+05:30",
+   "name": "HN desk (Instinct)",
+   "rows": 71,
+   "tabs": [
+    "OPEN COMPANIES"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T14:13:00+05:30",
+   "name": "Finder cell 2 member 3",
+   "rows": 56,
+   "tabs": [
+    "OPEN COMPANIES"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T13:48:00+05:30",
+   "name": "India contacts desk (Instinct)",
+   "rows": 50,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-10T14:08:00+05:30",
+   "name": "Small startups research (Instinct)",
+   "rows": 5,
+   "tabs": [
+    "PEOPLE"
+   ]
+  }
+ ],
+ "window": "today since 00:00 IST, plus the last 7 days"
+}
