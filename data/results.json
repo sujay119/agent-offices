@@ -82,9 +82,9 @@
    "week": {
     "check_failed": 0,
     "found": 179,
-    "none": 22,
+    "none": 21,
     "other": 0,
-    "waiting": 0
+    "waiting": 1
    }
   },
   "github-job-boards-desk": {
@@ -154,7 +154,7 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "70 rows today: 1 found, 1 checked, nothing there, 68 no verdict yet",
+   "detail": "70 rows today: 1 found, 69 no verdict yet",
    "kind": "mixed",
    "last_filed": "2026-12-15T17:48:00+05:30",
    "matched_by": "name",
@@ -164,17 +164,17 @@
    "today": {
     "check_failed": 0,
     "found": 1,
-    "none": 1,
+    "none": 0,
     "other": 0,
-    "waiting": 68
+    "waiting": 69
    },
    "tracker_name": "People desk 1",
    "week": {
     "check_failed": 0,
     "found": 24,
-    "none": 18,
+    "none": 3,
     "other": 11,
-    "waiting": 2447
+    "waiting": 2462
    }
   },
   "people-desk-4-indians-inside": {
@@ -220,7 +220,7 @@
    }
   },
   "portal-member-a": {
-   "detail": "11 rows today: 7 found, 4 checked, nothing there",
+   "detail": "11 rows today: 7 found, 4 no verdict yet",
    "kind": "mixed",
    "last_filed": "2026-12-15T09:56:00+05:30",
    "matched_by": "name",
@@ -231,17 +231,17 @@
    "today": {
     "check_failed": 0,
     "found": 7,
-    "none": 4,
+    "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 4
    },
    "tracker_name": "Portal member A",
    "week": {
     "check_failed": 0,
     "found": 92,
-    "none": 29,
-    "other": 1,
-    "waiting": 5
+    "none": 10,
+    "other": 0,
+    "waiting": 25
    }
   },
   "portal-member-b": {
@@ -314,9 +314,9 @@
    "week": {
     "check_failed": 0,
     "found": 120,
-    "none": 63,
+    "none": 53,
     "other": 5,
-    "waiting": 51
+    "waiting": 61
    }
   },
   "portal-member-g-india-vc-boards": {
@@ -344,7 +344,7 @@
    }
   },
   "portal-member-h-js-only-boards": {
-   "detail": "40 rows today: 31 found, 9 checked, nothing there",
+   "detail": "40 rows today: 31 found, 1 checked, nothing there, 8 no verdict yet",
    "kind": "mixed",
    "last_filed": "2026-12-15T12:40:00+05:30",
    "matched_by": "name",
@@ -355,17 +355,17 @@
    "today": {
     "check_failed": 0,
     "found": 31,
-    "none": 9,
+    "none": 1,
     "other": 0,
-    "waiting": 0
+    "waiting": 8
    },
    "tracker_name": "Portal member H (Instinct)",
    "week": {
     "check_failed": 0,
     "found": 194,
-    "none": 107,
+    "none": 82,
     "other": 3,
-    "waiting": 0
+    "waiting": 25
    }
   },
   "portal-member-i-india-portals": {
@@ -388,9 +388,9 @@
    "week": {
     "check_failed": 0,
     "found": 155,
-    "none": 177,
+    "none": 76,
     "other": 0,
-    "waiting": 6
+    "waiting": 107
    }
   },
   "twitter-hiring-a": {
@@ -415,7 +415,7 @@
    }
   }
  },
- "generated_at": "2026-12-15T17:33:20.553419+05:30",
+ "generated_at": "2026-12-15T18:03:22.562778+05:30",
  "rows_read": 9841,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
