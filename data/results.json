@@ -154,9 +154,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "71 rows today: 1 found, 70 no verdict yet",
+   "detail": "84 rows today: 1 found, 83 no verdict yet",
    "kind": "mixed",
-   "last_filed": "2026-12-15T18:20:00+05:30",
+   "last_filed": "2026-12-15T22:25:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -166,7 +166,7 @@
     "found": 1,
     "none": 0,
     "other": 0,
-    "waiting": 70
+    "waiting": 83
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -174,7 +174,7 @@
     "found": 24,
     "none": 3,
     "other": 11,
-    "waiting": 2463
+    "waiting": 2476
    }
   },
   "people-desk-4-indians-inside": {
@@ -295,7 +295,7 @@
    }
   },
   "portal-member-f-vc-boards-2": {
-   "detail": "64 rows today: 51 no verdict yet, 13 status not classified",
+   "detail": "64 rows today: 11 found, 1 checked, nothing there, 51 no verdict yet, 1 status not classified",
    "kind": "mixed",
    "last_filed": "2026-12-15T19:22:00+05:30",
    "matched_by": "name",
@@ -305,17 +305,17 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
-    "none": 0,
-    "other": 13,
+    "found": 11,
+    "none": 1,
+    "other": 1,
     "waiting": 51
    },
    "tracker_name": "Portal member F",
    "week": {
     "check_failed": 0,
-    "found": 120,
-    "none": 53,
-    "other": 18,
+    "found": 131,
+    "none": 54,
+    "other": 6,
     "waiting": 61
    }
   },
@@ -415,8 +415,8 @@
    }
   }
  },
- "generated_at": "2026-12-15T22:03:25.271465+05:30",
- "rows_read": 9856,
+ "generated_at": "2026-12-15T22:33:25.506225+05:30",
+ "rows_read": 9869,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
