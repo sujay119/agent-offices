@@ -363,9 +363,9 @@
    "tracker_name": "Portal member H (Instinct)",
    "week": {
     "check_failed": 0,
-    "found": 194,
-    "none": 18,
-    "other": 3,
+    "found": 162,
+    "none": 17,
+    "other": 36,
     "waiting": 87
    }
   },
@@ -416,7 +416,7 @@
    }
   }
  },
- "generated_at": "2026-12-16T17:33:24.683281+05:30",
+ "generated_at": "2026-12-16T18:03:23.386368+05:30",
  "rows_read": 9598,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
