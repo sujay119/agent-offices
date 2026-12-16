@@ -82,9 +82,9 @@
    "week": {
     "check_failed": 0,
     "found": 182,
-    "none": 18,
+    "none": 17,
     "other": 0,
-    "waiting": 0
+    "waiting": 1
    }
   },
   "github-job-boards-desk": {
@@ -155,9 +155,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "105 rows today: 1 found, 104 no verdict yet",
+   "detail": "110 rows today: 1 found, 109 no verdict yet",
    "kind": "mixed",
-   "last_filed": "2026-12-16T17:20:00+05:30",
+   "last_filed": "2026-12-16T19:30:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -167,15 +167,15 @@
     "found": 1,
     "none": 0,
     "other": 0,
-    "waiting": 104
+    "waiting": 109
    },
    "tracker_name": "People desk 1",
    "week": {
     "check_failed": 0,
-    "found": 38,
-    "none": 9,
+    "found": 33,
+    "none": 3,
     "other": 11,
-    "waiting": 2504
+    "waiting": 2520
    }
   },
   "people-desk-4-indians-inside": {
@@ -246,9 +246,9 @@
    }
   },
   "portal-member-b": {
-   "detail": "11 rows today: 2 found, 9 no verdict yet",
+   "detail": "12 rows today: 2 found, 10 no verdict yet",
    "kind": "mixed",
-   "last_filed": "2026-12-16T10:50:00+05:30",
+   "last_filed": "2026-12-16T19:20:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -259,7 +259,7 @@
     "found": 2,
     "none": 0,
     "other": 0,
-    "waiting": 9
+    "waiting": 10
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -267,7 +267,7 @@
     "found": 79,
     "none": 102,
     "other": 1,
-    "waiting": 11
+    "waiting": 12
    }
   },
   "portal-member-e-vc-boards": {
@@ -290,9 +290,9 @@
    "week": {
     "check_failed": 0,
     "found": 141,
-    "none": 158,
+    "none": 157,
     "other": 18,
-    "waiting": 21
+    "waiting": 22
    }
   },
   "portal-member-f-vc-boards-2": {
@@ -416,8 +416,8 @@
    }
   }
  },
- "generated_at": "2026-12-16T19:03:24.822002+05:30",
- "rows_read": 9598,
+ "generated_at": "2026-12-16T20:03:23.931513+05:30",
+ "rows_read": 9605,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -430,9 +430,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-16T10:45:00+05:30",
+   "last_filed": "2026-12-16T19:21:00+05:30",
    "name": "India-referral desk",
-   "rows": 493,
+   "rows": 494,
    "tabs": [
     "PEOPLE"
    ]
