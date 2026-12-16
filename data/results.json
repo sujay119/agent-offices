@@ -246,9 +246,9 @@
    }
   },
   "portal-member-b": {
-   "detail": "2 rows today: 1 found, 1 checked, nothing there",
+   "detail": "11 rows today: 1 found, 1 checked, nothing there, 9 no verdict yet",
    "kind": "mixed",
-   "last_filed": "2026-12-16T02:15:00+05:30",
+   "last_filed": "2026-12-16T10:50:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -259,7 +259,7 @@
     "found": 1,
     "none": 1,
     "other": 0,
-    "waiting": 0
+    "waiting": 9
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -267,7 +267,7 @@
     "found": 78,
     "none": 103,
     "other": 1,
-    "waiting": 2
+    "waiting": 11
    }
   },
   "portal-member-e-vc-boards": {
@@ -416,8 +416,8 @@
    }
   }
  },
- "generated_at": "2026-12-16T10:33:22.834388+05:30",
- "rows_read": 10014,
+ "generated_at": "2026-12-16T11:03:23.805299+05:30",
+ "rows_read": 10026,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -438,9 +438,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-16T02:16:00+05:30",
+   "last_filed": "2026-12-16T10:45:00+05:30",
    "name": "India-referral desk",
-   "rows": 492,
+   "rows": 495,
    "tabs": [
     "PEOPLE"
    ]
