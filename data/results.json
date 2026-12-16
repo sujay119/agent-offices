@@ -370,8 +370,8 @@
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "11 rows today: 11 no verdict yet",
-   "kind": "waiting",
+   "detail": "11 rows today: 1 found, 10 no verdict yet",
+   "kind": "mixed",
    "last_filed": "2026-12-16T10:19:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -380,18 +380,18 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 1,
     "none": 0,
     "other": 0,
-    "waiting": 11
+    "waiting": 10
    },
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 157,
+    "found": 158,
     "none": 76,
     "other": 0,
-    "waiting": 116
+    "waiting": 115
    }
   },
   "twitter-hiring-a": {
@@ -416,7 +416,7 @@
    }
   }
  },
- "generated_at": "2026-12-16T13:03:22.201273+05:30",
+ "generated_at": "2026-12-16T13:33:31.515819+05:30",
  "rows_read": 10027,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
