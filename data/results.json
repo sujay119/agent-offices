@@ -315,9 +315,9 @@
    "week": {
     "check_failed": 0,
     "found": 131,
-    "none": 54,
+    "none": 52,
     "other": 6,
-    "waiting": 61
+    "waiting": 63
    }
   },
   "portal-member-g-india-vc-boards": {
@@ -364,9 +364,9 @@
    "week": {
     "check_failed": 0,
     "found": 194,
-    "none": 82,
+    "none": 18,
     "other": 3,
-    "waiting": 25
+    "waiting": 89
    }
   },
   "portal-member-i-india-portals": {
@@ -416,7 +416,7 @@
    }
   }
  },
- "generated_at": "2026-12-16T12:03:23.558534+05:30",
+ "generated_at": "2026-12-16T12:33:23.854665+05:30",
  "rows_read": 10027,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
