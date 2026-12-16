@@ -84,7 +84,7 @@
     "found": 182,
     "none": 18,
     "other": 0,
-    "waiting": 1
+    "waiting": 0
    }
   },
   "github-job-boards-desk": {
@@ -172,10 +172,10 @@
    "tracker_name": "People desk 1",
    "week": {
     "check_failed": 0,
-    "found": 36,
+    "found": 35,
     "none": 9,
     "other": 11,
-    "waiting": 2560
+    "waiting": 2504
    }
   },
   "people-desk-4-indians-inside": {
@@ -290,7 +290,7 @@
    "week": {
     "check_failed": 0,
     "found": 141,
-    "none": 159,
+    "none": 158,
     "other": 18,
     "waiting": 21
    }
@@ -314,10 +314,10 @@
    "tracker_name": "Portal member F",
    "week": {
     "check_failed": 0,
-    "found": 131,
+    "found": 128,
     "none": 52,
-    "other": 6,
-    "waiting": 63
+    "other": 5,
+    "waiting": 54
    }
   },
   "portal-member-g-india-vc-boards": {
@@ -366,7 +366,7 @@
     "found": 194,
     "none": 18,
     "other": 3,
-    "waiting": 89
+    "waiting": 87
    }
   },
   "portal-member-i-india-portals": {
@@ -391,7 +391,7 @@
     "found": 158,
     "none": 76,
     "other": 0,
-    "waiting": 115
+    "waiting": 110
    }
   },
   "twitter-hiring-a": {
@@ -416,8 +416,8 @@
    }
   }
  },
- "generated_at": "2026-12-16T16:33:23.321153+05:30",
- "rows_read": 10027,
+ "generated_at": "2026-12-16T17:03:22.980114+05:30",
+ "rows_read": 9589,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -430,17 +430,17 @@
    ]
   },
   {
-   "last_filed": "2026-12-10T15:50:00+05:30",
-   "name": "X finder (Instinct)",
-   "rows": 586,
+   "last_filed": "2026-12-16T10:45:00+05:30",
+   "name": "India-referral desk",
+   "rows": 493,
    "tabs": [
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-16T10:45:00+05:30",
-   "name": "India-referral desk",
-   "rows": 495,
+   "last_filed": "2026-12-10T15:50:00+05:30",
+   "name": "X finder (Instinct)",
+   "rows": 401,
    "tabs": [
     "PEOPLE"
    ]
@@ -448,15 +448,7 @@
   {
    "last_filed": "2026-12-10T17:12:00+05:30",
    "name": "People desk 3",
-   "rows": 475,
-   "tabs": [
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2026-12-10T17:51:00+05:30",
-   "name": "email-fetcher",
-   "rows": 203,
+   "rows": 380,
    "tabs": [
     "PEOPLE"
    ]
@@ -464,16 +456,24 @@
   {
    "last_filed": "2026-12-15T19:24:00+05:30",
    "name": "Remote boards desk (Instinct)",
-   "rows": 195,
+   "rows": 194,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
   {
+   "last_filed": "2026-12-10T17:51:00+05:30",
+   "name": "email-fetcher",
+   "rows": 190,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
    "last_filed": "2026-12-16T08:53:00+05:30",
    "name": "Team A - LinkedIn finder (Instinct)",
-   "rows": 126,
+   "rows": 123,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -482,17 +482,9 @@
   {
    "last_filed": "2026-12-10T15:49:00+05:30",
    "name": "Finder cell 3 - Wellfound India",
-   "rows": 107,
+   "rows": 106,
    "tabs": [
     "OPEN COMPANIES",
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2026-12-10T13:37:00+05:30",
-   "name": "People desk 2",
-   "rows": 103,
-   "tabs": [
     "PEOPLE"
    ]
   },
@@ -513,6 +505,14 @@
    ]
   },
   {
+   "last_filed": "2026-12-10T13:37:00+05:30",
+   "name": "People desk 2",
+   "rows": 69,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
    "last_filed": "2026-12-10T14:13:00+05:30",
    "name": "Finder cell 2 member 3",
    "rows": 56,
@@ -523,7 +523,7 @@
   {
    "last_filed": "2026-12-10T13:48:00+05:30",
    "name": "India contacts desk (Instinct)",
-   "rows": 50,
+   "rows": 26,
    "tabs": [
     "PEOPLE"
    ]
@@ -531,7 +531,7 @@
   {
    "last_filed": "2026-12-10T14:08:00+05:30",
    "name": "Small startups research (Instinct)",
-   "rows": 5,
+   "rows": 4,
    "tabs": [
     "PEOPLE"
    ]
