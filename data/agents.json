@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T02:33:09Z",
+ "generated_at": "2026-12-16T03:03:09Z",
  "today": {
-  "as_of": "2026-12-16T02:33:09Z",
+  "as_of": "2026-12-16T03:03:09Z",
   "roles": {
    "value": 4,
    "rows": 4,
    "companies": 4,
    "untitled_rows": 0,
    "stale": false,
-   "read_at": "2026-12-16T02:33:09Z"
+   "read_at": "2026-12-16T03:03:09Z"
   },
   "verified": {
    "mode": "since",
@@ -17,7 +17,7 @@
    "people_rows": 5463,
    "since": "08:00",
    "stale": false,
-   "read_at": "2026-12-16T02:33:09Z"
+   "read_at": "2026-12-16T03:03:09Z"
   },
   "addresses": {
    "recorded": 1493,
@@ -163,7 +163,7 @@
    "state": "off",
    "about": "Build the daily email-addresses PDF and have it ready for the 20:00 delivery every evening.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:58:18Z",
    "next_wake": "2026-12-16T14:30:00Z"
   },
@@ -175,7 +175,7 @@
    "state": "off",
    "about": "You own one thing. He asked for this on 10 December and accepted the design where the repo carries roles only, never contact data.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "next_wake": "2026-12-16T04:00:00Z"
   },
   "priya-front-end": {
@@ -186,7 +186,7 @@
    "state": "off",
    "about": "Builds the text side in front of the model: Indic normalisation, G2P and pronunciation lexicons, Hinglish, then streaming and barge-in.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z"
+   "status_as_of": "2026-12-16T03:03:09Z"
   },
   "priya-data-and-rights": {
    "key": "priya-data-and-rights",
@@ -196,7 +196,7 @@
    "state": "off",
    "about": "Surveys every openly licensed Indic speech corpus and what each open-weight teacher's licence grants, and prices recording our own.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z"
+   "status_as_of": "2026-12-16T03:03:09Z"
   },
   "priya-distillation-scientist": {
    "key": "priya-distillation-scientist",
@@ -206,7 +206,7 @@
    "state": "off",
    "about": "Hunts a method that makes a small model better, not just smaller: distillation, consistency models, preference tuning, three testable hypotheses.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z"
+   "status_as_of": "2026-12-16T03:03:09Z"
   },
   "priya-rtf-desk": {
    "key": "priya-rtf-desk",
@@ -216,7 +216,7 @@
    "state": "off",
    "about": "Measures real-time factor for IndicF5 in each of its 11 languages, on the GPU he would rent, with the log behind every number.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z"
+   "status_as_of": "2026-12-16T03:03:09Z"
   },
   "priya-research-lead": {
    "key": "priya-research-lead",
@@ -226,7 +226,7 @@
    "state": "off",
    "about": "Leads the Priya TTS measurement programme: the test plan, the exact metrics and what each result would mean, then the running record and the public write-up.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z"
+   "status_as_of": "2026-12-16T03:03:09Z"
   },
   "pipeline-analyst": {
    "key": "pipeline-analyst",
@@ -236,7 +236,7 @@
    "state": "off",
    "about": "Its job: make the desks that find roles better, and prove it with numbers. One page a day at 17:30 IST.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "next_wake": "2026-12-16T11:50:00Z"
   },
   "github-job-boards-desk": {
@@ -247,7 +247,7 @@
    "state": "off",
    "about": "GitHub job source: five repo lists (a 2027 internship, a 2027 internship and new-grad, open-source internships and college-specific programs and 2 more), swept daily.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:42:32Z",
    "next_wake": "2026-12-16T04:00:00Z"
   },
@@ -259,7 +259,7 @@
    "state": "off",
    "about": "ApplyBot public feed, Arbeitnow, web3.career and Crypto Jobs List.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:09:15Z",
    "next_wake": "2026-12-16T06:00:00Z"
   },
@@ -271,7 +271,7 @@
    "state": "off",
    "about": "Ten venture boards: Greylock, Felicis, Battery Ventures, Menlo Ventures and 6 more.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:42:40Z",
    "next_wake": "2026-12-16T13:51:23Z"
   },
@@ -283,7 +283,7 @@
    "state": "off",
    "about": "For the companies on the hiring board, find the Indians who work there, and their email addresses where an address is printed on a page.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:45:45Z",
    "next_wake": "2026-12-16T04:40:00Z"
   },
@@ -295,7 +295,7 @@
    "state": "off",
    "about": "Stage three of the chain: turn a named person into their real email address.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:46:03Z",
    "next_wake": "2026-12-16T05:10:00Z"
   },
@@ -307,9 +307,9 @@
    "state": "off",
    "about": "Stage two of the chain: turn companies into named decision makers.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
-   "last_active": "2026-12-16T01:45:39Z",
-   "next_wake": "2026-12-16T02:41:00Z"
+   "status_as_of": "2026-12-16T03:03:09Z",
+   "last_active": "2026-12-16T02:43:51Z",
+   "next_wake": "2026-12-16T03:41:00Z"
   },
   "portal-member-i-india-portals": {
    "key": "portal-member-i-india-portals",
@@ -319,7 +319,7 @@
    "state": "off",
    "about": "Ten India job portals: Instahyre, Cutshort, Hirist, Unstop and 6 more.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:42:38Z",
    "next_wake": "2026-12-16T04:45:00Z"
   },
@@ -331,7 +331,7 @@
    "state": "off",
    "about": "Ten JavaScript-only and login-light job boards: YC Work at a Startup, Turing, Pangian, Working Not Working and 6 more.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:42:49Z",
    "next_wake": "2026-12-16T04:35:00Z"
   },
@@ -343,7 +343,7 @@
    "state": "off",
    "about": "Ten India venture capital talent boards: Peak XV (formerly Sequoia India), Elevation Capital, Accel India, Blume Ventures and 6 more.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:42:41Z",
    "next_wake": "2026-12-16T03:30:00Z"
   },
@@ -355,7 +355,7 @@
    "state": "off",
    "about": "Ten job sites: startups.gallery, jobs24x, SaaSHub startup job boards, Dribbble Jobs and 6 more.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:44:18Z",
    "next_wake": "2026-12-16T05:00:00Z"
   },
@@ -367,7 +367,7 @@
    "state": "off",
    "about": "Ten job sites: We Work Remotely, Remote OK, Remotive, Jobspresso and 6 more.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T22:01:30Z",
    "next_wake": "2026-12-16T03:30:00Z"
   },
@@ -379,7 +379,7 @@
    "state": "off",
    "about": "Owns the outreach tracker. Build him one sheet he can open and see the whole campaign in.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "next_wake": "2026-12-16T14:00:00Z"
   },
   "linkedin-hiring-a": {
@@ -390,7 +390,7 @@
    "state": "off",
    "about": "Founder and CTO posts that name a specific role they are hiring for at a funded startup.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:41:22Z",
    "next_wake": "2026-12-16T03:00:00Z"
   },
@@ -402,7 +402,7 @@
    "state": "off",
    "about": "Founders and early employees posting that they are hiring, where the company has raised in the last eighteen months or is in an accelerator batch.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:42:52Z",
    "next_wake": "2026-12-16T13:43:08Z"
   },
@@ -414,7 +414,7 @@
    "state": "off",
    "about": "Daily startup job research and decision-maker contacts, with no outbound emails or sending-account connection.",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T02:33:09Z",
+   "status_as_of": "2026-12-16T03:03:09Z",
    "last_active": "2026-12-15T20:42:47Z",
    "next_wake": "2026-12-16T12:30:00Z"
   }
