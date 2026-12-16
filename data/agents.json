@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T14:03:11Z",
+ "generated_at": "2026-12-16T14:33:10Z",
  "today": {
-  "as_of": "2026-12-16T14:03:11Z",
+  "as_of": "2026-12-16T14:33:10Z",
   "roles": {
    "value": 76,
    "rows": 85,
    "companies": 73,
    "untitled_rows": 2,
    "stale": false,
-   "read_at": "2026-12-16T14:03:11Z"
+   "read_at": "2026-12-16T14:33:10Z"
   },
   "verified": {
    "mode": "since",
@@ -17,12 +17,12 @@
    "people_rows": 5063,
    "since": "08:00",
    "stale": false,
-   "read_at": "2026-12-16T14:03:11Z"
+   "read_at": "2026-12-16T14:33:10Z"
   },
   "addresses": {
-   "recorded": 1077,
-   "not_found": 2848,
-   "disagreements": 6
+   "recorded": 1042,
+   "not_found": 2849,
+   "disagreements": 5
   },
   "pdf": {
    "when": "Mon 14 Dec, 06:15 PM IST",
@@ -43,6 +43,7 @@
    "pipeline_note": "Every desk is a real Instinct agent. Green = working now, grey = off. Nothing is simulated.",
    "agents": [
     "daily-startup-job-leads-and-apollo-conta",
+    "sheet-owner",
     "github-job-boards-desk",
     "portal-member-f-vc-boards-2",
     "portal-member-i-india-portals",
@@ -57,8 +58,7 @@
     "people-desk-1-decision-makers",
     "daily-emails-pdf",
     "daily-jobs-repo-publisher",
-    "pipeline-analyst",
-    "outreach-tracker"
+    "pipeline-analyst"
    ],
    "rooms": [
     {
@@ -71,18 +71,19 @@
     {
      "title": "Board discovery · part 1",
      "agents": [
+      "sheet-owner",
       "github-job-boards-desk",
       "portal-member-f-vc-boards-2",
       "portal-member-i-india-portals",
       "portal-member-h-js-only-boards",
-      "portal-member-g-india-vc-boards",
-      "portal-member-b"
+      "portal-member-g-india-vc-boards"
      ],
      "group": "pipeline"
     },
     {
      "title": "Board discovery · part 2",
      "agents": [
+      "portal-member-b",
       "portal-member-a"
      ],
      "group": "pipeline",
@@ -112,8 +113,7 @@
      "agents": [
       "daily-emails-pdf",
       "daily-jobs-repo-publisher",
-      "pipeline-analyst",
-      "outreach-tracker"
+      "pipeline-analyst"
      ],
      "group": "pipeline",
      "handoff": "checked rows, tracker and the public list"
@@ -122,17 +122,28 @@
   }
  ],
  "agents": {
+  "sheet-owner": {
+   "key": "sheet-owner",
+   "id": "sheet-owner",
+   "role": "Sheet owner",
+   "name": "Desk",
+   "state": "off",
+   "about": "Owns the job tracker spreadsheet for Sujay",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:24:04Z"
+  },
   "daily-emails-pdf": {
    "key": "daily-emails-pdf",
    "id": "daily-emails-pdf",
    "role": "Daily emails PDF",
    "name": "Publishing desk",
-   "state": "off",
+   "state": "active",
    "about": "Build the daily email-addresses PDF and have it ready for the 20:00 delivery every evening",
-   "status": "Off — not running",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T13:52:38Z",
-   "next_wake": "2026-12-16T14:30:00Z"
+   "status": "Working — active in the last 5 minutes",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:33:04Z",
+   "next_wake": "2026-12-17T14:30:00Z"
   },
   "daily-jobs-repo-publisher": {
    "key": "daily-jobs-repo-publisher",
@@ -142,7 +153,7 @@
    "state": "off",
    "about": "You own one thing. He asked for this on 10 December and accepted the design where the repo carries roles only, never contact data",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T14:03:11Z",
+   "status_as_of": "2026-12-16T14:33:10Z",
    "last_active": "2026-12-16T04:52:39Z",
    "next_wake": "2026-12-17T04:00:00Z"
   },
@@ -154,7 +165,7 @@
    "state": "off",
    "about": "Its job: make the desks that find roles better, and prove it with numbers. One page a day at 17:30 IST",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T14:03:11Z",
+   "status_as_of": "2026-12-16T14:33:10Z",
    "last_active": "2026-12-16T12:00:56Z",
    "next_wake": "2026-12-17T11:50:00Z"
   },
@@ -163,11 +174,11 @@
    "id": "github-job-boards-desk",
    "role": "GitHub job boards desk",
    "name": "Board desk",
-   "state": "active",
+   "state": "off",
    "about": "GitHub job source: five repo lists (a 2027 internship, a 2027 internship and new-grad, open-source internships and college-specific programs and 2 more), swept daily",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:02:54Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:09:28Z",
    "next_wake": "2026-12-17T04:00:00Z"
   },
   "portal-member-f-vc-boards-2": {
@@ -175,11 +186,11 @@
    "id": "portal-member-f-vc-boards-2",
    "role": "Portal member F - VC boards 2",
    "name": "Board desk",
-   "state": "active",
+   "state": "off",
    "about": "Ten venture boards: Greylock, Felicis, Battery Ventures, Menlo Ventures and 6 more",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:02:55Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:08:03Z",
    "next_wake": "2026-12-17T13:51:50Z"
   },
   "people-desk-4-indians-inside": {
@@ -187,11 +198,11 @@
    "id": "people-desk-4-indians-inside",
    "role": "People desk 4 - Indians inside",
    "name": "People desk",
-   "state": "active",
+   "state": "off",
    "about": "For the companies on the hiring board, find the Indians who work there, and their email addresses where an address is printed on a page",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:03:08Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:08:01Z",
    "next_wake": "2026-12-17T04:40:00Z"
   },
   "email-desk-1-addresses": {
@@ -199,11 +210,11 @@
    "id": "email-desk-1-addresses",
    "role": "Email desk 1 - addresses",
    "name": "Email desk",
-   "state": "active",
+   "state": "off",
    "about": "Stage three of the chain: turn a named person into their real email address",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:03:08Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:09:06Z",
    "next_wake": "2026-12-17T05:10:00Z"
   },
   "people-desk-1-decision-makers": {
@@ -211,11 +222,11 @@
    "id": "people-desk-1-decision-makers",
    "role": "People desk 1 - decision makers",
    "name": "People desk",
-   "state": "active",
+   "state": "off",
    "about": "Stage two of the chain: turn companies into named decision makers",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:02:57Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:08:19Z",
    "next_wake": "2026-12-16T14:41:00Z"
   },
   "portal-member-i-india-portals": {
@@ -223,11 +234,11 @@
    "id": "portal-member-i-india-portals",
    "role": "Portal member I - India portals",
    "name": "Board desk",
-   "state": "active",
+   "state": "off",
    "about": "Ten India job portals: Instahyre, Cutshort, Hirist, Unstop and 6 more",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:03:13Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:08:00Z",
    "next_wake": "2026-12-17T04:45:00Z"
   },
   "portal-member-h-js-only-boards": {
@@ -235,11 +246,11 @@
    "id": "portal-member-h-js-only-boards",
    "role": "Portal member H - JS-only boards",
    "name": "Board desk",
-   "state": "active",
+   "state": "off",
    "about": "Ten JavaScript-only and login-light job boards: YC Work at a Startup, Turing, Pangian, Working Not Working and 6 more",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:02:42Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:08:17Z",
    "next_wake": "2026-12-17T04:35:00Z"
   },
   "portal-member-g-india-vc-boards": {
@@ -247,11 +258,11 @@
    "id": "portal-member-g-india-vc-boards",
    "role": "Portal member G - India VC boards",
    "name": "Board desk",
-   "state": "active",
+   "state": "off",
    "about": "Ten India venture capital talent boards: Peak XV (formerly Sequoia India), Elevation Capital, Accel India, Blume Ventures and 6 more",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:03:08Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:08:11Z",
    "next_wake": "2026-12-17T03:30:00Z"
   },
   "portal-member-b": {
@@ -259,11 +270,11 @@
    "id": "portal-member-b",
    "role": "Portal member B",
    "name": "Board desk",
-   "state": "active",
+   "state": "off",
    "about": "Ten job sites: startups.gallery, jobs24x, SaaSHub startup job boards, Dribbble Jobs and 6 more",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:02:56Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:07:55Z",
    "next_wake": "2026-12-17T05:00:00Z"
   },
   "portal-member-a": {
@@ -271,35 +282,23 @@
    "id": "portal-member-a",
    "role": "Portal member A",
    "name": "Board desk",
-   "state": "active",
+   "state": "off",
    "about": "Ten job sites: We Work Remotely, Remote OK, Remotive, Jobspresso and 6 more",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:02:24Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:08:21Z",
    "next_wake": "2026-12-16T21:58:52Z"
-  },
-  "outreach-tracker": {
-   "key": "outreach-tracker",
-   "id": "outreach-tracker",
-   "role": "outreach tracker",
-   "name": "Tracker desk",
-   "state": "active",
-   "about": "Owns the outreach tracker. Build him one sheet he can open and see the whole campaign in",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:02:32Z",
-   "next_wake": "2026-12-17T14:00:00Z"
   },
   "linkedin-hiring-a": {
    "key": "linkedin-hiring-a",
    "id": "linkedin-hiring-a",
    "role": "linkedin hiring - A",
    "name": "Finder desk",
-   "state": "active",
+   "state": "off",
    "about": "Founder and CTO posts that name a specific role they are hiring for at a funded startup",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:02:54Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:07:58Z",
    "next_wake": "2026-12-17T03:00:00Z"
   },
   "twitter-hiring-a": {
@@ -307,11 +306,11 @@
    "id": "twitter-hiring-a",
    "role": "twitter hiring - A",
    "name": "Finder desk",
-   "state": "active",
+   "state": "off",
    "about": "Founders and early employees posting that they are hiring, where the company has raised in the last eighteen months or is in an accelerator batch",
-   "status": "Working — active in the last 5 minutes",
-   "status_as_of": "2026-12-16T14:03:11Z",
-   "last_active": "2026-12-16T14:03:07Z",
+   "status": "Off — not running",
+   "status_as_of": "2026-12-16T14:33:10Z",
+   "last_active": "2026-12-16T14:08:32Z",
    "next_wake": "2026-12-17T13:43:25Z"
   },
   "daily-startup-job-leads-and-apollo-conta": {
@@ -322,7 +321,7 @@
    "state": "off",
    "about": "Daily startup job research and decision-maker contacts, with no outbound emails or sending-account connection",
    "status": "Off — not running",
-   "status_as_of": "2026-12-16T14:03:11Z",
+   "status_as_of": "2026-12-16T14:33:10Z",
    "last_active": "2026-12-16T13:02:28Z",
    "next_wake": "2026-12-17T12:30:00Z"
   }
