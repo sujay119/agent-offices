@@ -155,9 +155,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "100 rows today: 100 no verdict yet",
+   "detail": "101 rows today: 101 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2026-12-16T02:25:00+05:30",
+   "last_filed": "2026-12-16T10:20:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -167,7 +167,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 100
+    "waiting": 101
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -175,7 +175,7 @@
     "found": 36,
     "none": 9,
     "other": 11,
-    "waiting": 2558
+    "waiting": 2559
    }
   },
   "people-desk-4-indians-inside": {
@@ -321,7 +321,7 @@
    }
   },
   "portal-member-g-india-vc-boards": {
-   "detail": "7 rows today: 5 no verdict yet, 2 status not classified",
+   "detail": "7 rows today: 1 found, 4 no verdict yet, 2 status not classified",
    "kind": "mixed",
    "last_filed": "2026-12-16T09:12:00+05:30",
    "matched_by": "name",
@@ -330,18 +330,18 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 1,
     "none": 0,
     "other": 2,
-    "waiting": 5
+    "waiting": 4
    },
    "tracker_name": "Portal member G",
    "week": {
     "check_failed": 0,
-    "found": 243,
+    "found": 244,
     "none": 72,
     "other": 3,
-    "waiting": 6
+    "waiting": 5
    }
   },
   "portal-member-h-js-only-boards": {
@@ -370,9 +370,9 @@
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-15T10:19:00+05:30",
+   "detail": "11 rows today: 11 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2026-12-16T10:19:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -383,7 +383,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 11
    },
    "tracker_name": "Portal member I",
    "week": {
@@ -391,7 +391,7 @@
     "found": 157,
     "none": 76,
     "other": 0,
-    "waiting": 105
+    "waiting": 116
    }
   },
   "twitter-hiring-a": {
@@ -416,8 +416,8 @@
    }
   }
  },
- "generated_at": "2026-12-16T10:03:22.538576+05:30",
- "rows_read": 10002,
+ "generated_at": "2026-12-16T10:33:22.834388+05:30",
+ "rows_read": 10014,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
