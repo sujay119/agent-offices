@@ -64,16 +64,16 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-11T05:46:00+05:30",
+   "detail": "3 rows today: 3 found",
+   "kind": "found",
+   "last_filed": "2026-12-16T21:25:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 3,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -81,14 +81,14 @@
    "tracker_name": "Email desk 1",
    "week": {
     "check_failed": 0,
-    "found": 182,
+    "found": 185,
     "none": 17,
     "other": 0,
     "waiting": 1
    }
   },
   "github-job-boards-desk": {
-   "detail": "9 rows today: 4 found, 5 status not classified",
+   "detail": "8 rows today: 3 found, 5 status not classified",
    "kind": "mixed",
    "last_filed": "2026-12-16T09:52:00+05:30",
    "matched_by": "alias",
@@ -98,7 +98,7 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 4,
+    "found": 3,
     "none": 0,
     "other": 5,
     "waiting": 0
@@ -106,7 +106,7 @@
    "tracker_name": "GitHub desk",
    "week": {
     "check_failed": 0,
-    "found": 4,
+    "found": 3,
     "none": 21,
     "other": 5,
     "waiting": 0
@@ -155,9 +155,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "111 rows today: 1 found, 110 no verdict yet",
+   "detail": "399 rows today: 1 found, 398 no verdict yet",
    "kind": "mixed",
-   "last_filed": "2026-12-16T20:20:00+05:30",
+   "last_filed": "2026-12-16T21:35:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -167,7 +167,7 @@
     "found": 1,
     "none": 0,
     "other": 0,
-    "waiting": 110
+    "waiting": 398
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -175,7 +175,7 @@
     "found": 33,
     "none": 3,
     "other": 11,
-    "waiting": 2521
+    "waiting": 2809
    }
   },
   "people-desk-4-indians-inside": {
@@ -416,8 +416,8 @@
    }
   }
  },
- "generated_at": "2026-12-16T21:03:25.833554+05:30",
- "rows_read": 9606,
+ "generated_at": "2026-12-16T21:34:44.769844+05:30",
+ "rows_read": 9958,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -430,9 +430,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-16T19:21:00+05:30",
+   "last_filed": "2026-12-16T21:35:00+05:30",
    "name": "India-referral desk",
-   "rows": 494,
+   "rows": 552,
    "tabs": [
     "PEOPLE"
    ]
@@ -533,6 +533,15 @@
    "name": "Small startups research (Instinct)",
    "rows": 4,
    "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-16T21:08:00+05:30",
+   "name": "Job tracker owner (Instinct)",
+   "rows": 4,
+   "tabs": [
+    "OPEN COMPANIES",
     "PEOPLE"
    ]
   }
