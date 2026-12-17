@@ -416,8 +416,8 @@
    }
   }
  },
- "generated_at": "2026-12-17T09:03:22.153057+05:30",
- "rows_read": 9970,
+ "generated_at": "2026-12-17T09:33:21.915659+05:30",
+ "rows_read": 9979,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -529,19 +529,19 @@
    ]
   },
   {
-   "last_filed": "2026-12-10T14:08:00+05:30",
-   "name": "Small startups research (Instinct)",
-   "rows": 4,
+   "last_filed": "2026-12-17T09:26:00+05:30",
+   "name": "Job tracker owner (Instinct)",
+   "rows": 13,
    "tabs": [
+    "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-16T21:08:00+05:30",
-   "name": "Job tracker owner (Instinct)",
+   "last_filed": "2026-12-10T14:08:00+05:30",
+   "name": "Small startups research (Instinct)",
    "rows": 4,
    "tabs": [
-    "OPEN COMPANIES",
     "PEOPLE"
    ]
   }
