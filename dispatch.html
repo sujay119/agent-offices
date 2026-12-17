@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hiring pipeline dispatcher</title>
-<meta name="description" content="One dispatcher picks the next hiring batch by readiness from recorded desk state. Nothing simulated.">
+<meta name="description" content="One dispatcher picks the next hiring batch by readiness from recorded desk state.">
 <link rel="stylesheet" href="style.css">
 <style>
 body{background:#0b0f17}
@@ -66,7 +66,7 @@ footer{color:#6b7690;font-size:11.5px;margin-top:18px;border-top:1px solid #1f2a
   </nav>
 </header>
 <main class="dwrap">
-  <p class="lede">One dispatcher reads the recorded state of every hiring desk and picks the next batch to run. <b>Every field below is read from the office's own data files</b>: <code>data/agents.json</code>, rebuilt from the live agents, and <code>data/results.json</code>, the verdicts read out of the outreach tracker. Nothing here is generated or simulated; a field the record does not hold says <b>not recorded</b>.</p>
+  <p class="lede">One dispatcher reads the recorded state of every hiring desk and picks the next batch to run. <b>Every field below is read from the office's own data files</b>: <code>data/agents.json</code>, rebuilt from the live agents, and <code>data/results.json</code>, the verdicts read out of the outreach tracker. A field the record does not hold says <b>not recorded</b>.</p>
   <p class="rule" id="rule">Reading the recorded state...</p>
 
   <div class="pick">
