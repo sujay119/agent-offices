@@ -141,7 +141,7 @@ function renderToday(){
   const num=x=>Number(x||0).toLocaleString('en-IN');
   const staleNote=x=>x&&x.stale?(' \u00b7 sheet unreachable, last read '+(x.read_at?IST(x.read_at)+' IST':'never')):'';
   el.innerHTML=[
-    ['Contacts found today',num(ct.value),'people rows stamped today \u00b7 tracker read '+asof+' IST'+staleNote(ct)],
+    ['Contacts found today',num(ct.value),'people rows whose Found-at stamp is today \u00b7 tracker read '+asof+' IST'+staleNote(ct)],
     ['Addresses verified',num(v.total),
       (a.recorded?num(a.recorded)+' rows carry an address'+(a.disagreements?' \u00b7 '+a.disagreements+' H/L disagreement'+(a.disagreements===1?'':'s'):''):'')+
       (v.mode==='since'?' \u00b7 net '+(v.value>0?'+':'')+num(v.value)+' since '+v.since+' IST':'')+(v.note?' \u00b7 '+v.note:'')+staleNote(v)],
@@ -157,7 +157,7 @@ function render(){
   document.getElementById('clock').textContent=DATA?('Data as of '+IST(DATA.generated_at)+' IST'):'Loading';
   if(!DATA){document.getElementById('polled').textContent=err?'Data load failed ('+err+').':'';return}
   const o=office();
-  document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.tab||x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.filter(k=>DATA.agents[k].state!=='merged').length})${x.paused?' · paused':''}</button>`).join('')+'<a class="tablink" href="dispatch.html">Dispatcher</a><a class="tablink" href="progress.html">Job search progress</a>';
+  document.getElementById('tabs').innerHTML=DATA.offices.map(x=>`<button class="${x.id===cur?'on':''}" data-k="${x.id}">${esc(x.tab||x.title.replace(' Office','').replace(' Agency',''))} (${x.agents.filter(k=>DATA.agents[k].state!=='merged').length})${x.paused?' · paused':''}</button>`).join('')+'<a class="tablink" href="dispatch.html">Dispatcher</a><a class="tablink" href="progress.html">Contacts progress</a>';
   document.getElementById('oname').textContent=o.title+(o.paused?' (paused)':'');
   document.getElementById('odesc').innerHTML=esc(o.desc)+(o.paused?` <span style="display:inline-block;padding:2px 8px;border:1px solid #f5a524;color:#f5a524;border-radius:3px;font-size:11px;vertical-align:middle">PAUSED</span><br><span style="color:#f5a524;font-size:12px">${esc(o.paused_note||'')}</span>`:'');
   const ag=agentsOf(o);
