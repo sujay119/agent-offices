@@ -17,16 +17,15 @@
       <div class="stats" id="stats"></div>
     </div>
     <div class="today" id="today-strip"></div>
-    <div class="legend"><span class="dot on"></span> working now &nbsp; <span class="dot wait"></span> standing by (scheduled or waiting for events) &nbsp; <span class="dot off"></span> off &nbsp; Every desk is a real agent. Nothing is simulated.</div>
+    <div class="legend"><span class="dot on"></span> working now &nbsp; <span class="dot wait"></span> standing by (scheduled or waiting for events) &nbsp; <span class="dot off"></span> off &nbsp; Every desk is a real agent.</div>
     <div class="canvas-wrap"><canvas id="office" width="960" height="560"></canvas></div>
     <div class="roster" id="roster"></div>
-    <div class="panel" id="ledger" hidden></div>
   </section>
   <aside class="side">
     <div class="panel" id="agentpanel"></div>
     <div class="panel"><h3>Recent real reports</h3><ul id="feed"></ul></div>
   </aside>
 </main>
-<footer>Roles, what each desk does, status and reports come from data/agents.json, rebuilt from the live agents at the time shown in the header. The page re-fetches it every 60 seconds. Every desk is a real agent; nothing here is simulated, and a desk reads ON only while that agent is working. No agent identifiers, email addresses or contact details are published on this page. <span id="polled"></span></footer>
+<footer>Roles, what each desk does, status and reports come from data/agents.json, rebuilt from the live agents at the time shown in the header. The page re-fetches it every 60 seconds. Every desk is a real agent, and a desk reads ON only while that agent is working. No agent identifiers, email addresses or contact details are published on this page. <span id="polled"></span></footer>
 <script src="app.js"></script>
 </body></html>
