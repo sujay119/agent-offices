@@ -129,14 +129,14 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;paddi
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
   var TILES=[
-    ['contacts_today','Contacts found today','People rows whose Found-at stamp is today.'],
-    ['named_people','Named people','Every row on the people tab that names a person.'],
-    ['verified','Addresses verified','People rows whose email status says the address was verified on the company own site.'],
-    ['named_blank','Named people with no address yet','Named rows with no address recorded and no not-found reason.'],
-    ['rows_with_person','Company rows closed with a person','Posting rows whose people status records a person filed.'],
-    ['rows_no_person','Company rows, no person found','Posting rows whose people status records that none was found.'],
-    ['rows_open','Company rows still open','Posting rows with no people status yet.'],
-    ['companies_checked','Companies checked','Distinct companies on the board that carry a people status.']
+    ['contacts_today','Contacts found today','People rows whose Found-at stamp is today'],
+    ['named_people','Named people','Every row on the people tab that names a person'],
+    ['verified','Addresses verified','People rows whose email status says the address was verified on the company\u2019s own site'],
+    ['named_blank','Named people with no address yet','Named rows with no address recorded and no not-found reason'],
+    ['rows_with_person','Company rows closed with a person','Posting rows whose people status records a person filed'],
+    ['rows_no_person','Company rows, no person found','Posting rows whose people status records that none was found'],
+    ['rows_open','Company rows still open','Posting rows with no people status yet'],
+    ['companies_checked','Companies checked','Distinct companies on the board that carry a people status']
   ];
 
   function render(d){
@@ -151,7 +151,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;paddi
     snap.textContent='read '+asof+' IST';
     document.getElementById('totals').innerHTML=TILES.map(function(t){
       var extra='';
-      if(t[0]==='verified') extra=' of '+num(p.address_rows)+' rows carrying an address';
+      if(t[0]==='verified') extra=' \u00b7 of '+num(p.address_rows)+' rows carrying an address';
       if(t[0]==='companies_checked') extra=' \u00b7 '+num(c.flagged||0)+' rows need review';
       return '<div class="stat"><b>'+num(val[t[0]])+'</b><span>'+esc(t[1])+'</span><em>'+esc(t[2])+extra+' \u00b7 tracker, '+asof+' IST'+stale+'</em></div>';
     }).join('');
@@ -159,7 +159,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;paddi
     var items=[];
     if(dl.when){ items.push(['Contacts PDF','delivered '+dl.when,num(dl.contacts)+' '+esc(dl.kind)+', contacts only'+(dl.inboxes?', plus '+num(dl.inboxes)+' team inboxes in their own block':''),'read from the delivery message']); }
     items.push(['Contacts found','today',num(p.contacts_today)+' people rows stamped '+day,'tracker, '+asof+' IST']);
-    items.push(['Addresses','verified',num(p.verified)+' on the company own site, out of '+num(p.address_rows)+' rows carrying an address; '+num(p.not_found)+' recorded not-found with a reason','tracker, '+asof+' IST']);
+    items.push(['Addresses','verified',num(p.verified)+' on the company\u2019s own site, out of '+num(p.address_rows)+' rows carrying an address; '+num(p.not_found)+' recorded not-found with a reason','tracker, '+asof+' IST']);
     items.push(['People','named',num(p.named_people)+' named people on the board, '+num(p.named_blank)+' of them with no address yet','tracker, '+asof+' IST']);
     items.push(['Company board','people status',num(c.with_person)+' rows closed with a person, '+num(c.no_person)+' with no person found, '+num(c.open)+' still open, '+num(c.flagged||0)+' flagged for review across '+num(c.checked)+' companies','tracker, '+asof+' IST']);
     document.getElementById('results').innerHTML=items.map(function(it){
