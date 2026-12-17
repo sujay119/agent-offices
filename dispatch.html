@@ -173,25 +173,29 @@ function renderQueue(S){
 
 function renderDepth(S){
   const t=DATA.today||{};const el=document.getElementById('depth');
-  const v=t.verified,r=t.roles,p=t.pdf;
+  const v=t.verified,c=t.contacts,n=t.named,co=t.companies,p=t.pdf;
+  const num=x=>Number(x||0).toLocaleString('en-IN');
   const stale=x=>x&&x.stale?' <b style="color:#f87171">check failed</b>':(x?' <b style="color:#4ade80">checked</b>':'');
   const rows=[];
-  if(r)rows.push(['Roles found today',String(r.value),`${r.rows} rows from ${r.companies} companies${r.untitled_rows ? ` &middot; ${r.untitled_rows} without a company or role title` : ''} &middot; read ${IST(r.read_at)} IST${stale(r)}`]);
+  if(c)rows.push(['Contacts found today',num(c.value),`people rows stamped today &middot; read ${IST(c.read_at)} IST${stale(c)}`]);
+  if(n)rows.push(['People named',num(n.value),`${num(n.blank)} have no address yet &middot; named people on the board`]);
+  if(co)rows.push(['Companies checked',num(co.checked),`${num(co.with_person)} rows closed with a person &middot; ${num(co.no_person)} no person found &middot; ${num(co.open)} still open`]);
   if(v)rows.push(['Verified people addresses',Number(v.total).toLocaleString('en-IN'),
     Number(v.people_rows).toLocaleString('en-IN')+' named rows'+
     (t.addresses?' &middot; '+Number(t.addresses.recorded).toLocaleString('en-IN')+' addresses recorded (rows)'+(t.addresses.disagreements?' &middot; '+t.addresses.disagreements+' H/L disagreement'+(t.addresses.disagreements===1?'':'s'):''):'')+
     (v.mode==='since'?' &middot; net '+(v.value>0?'+':'')+v.value+' since '+esc(v.since)+' IST':'')+stale(v)]);
-  if(p&&p.when)rows.push(['Last list delivered',p.when,`${p.jobs} jobs and ${p.contacts} contact entries`]);
+  if(p&&p.when)rows.push(['Last contacts PDF',p.when,`${num(p.contacts)} ${p.kind}, contacts only${p.inboxes?' &middot; '+num(p.inboxes)+' team inboxes':''}`]);
   el.innerHTML=rows.map(x=>`<div class="t"><span>${esc(x[0])}</span><b>${esc(x[1])}</b><em>${x[2]}</em></div>`).join('');
 }
 
 function laneMeasure(id){
   const t=DATA.today||{};
-  if(id==='publish'){const p=t.pdf;return p&&p.when?('last list delivered '+p.when+' \u00b7 '+p.jobs+' jobs and '+p.contacts+' contact entries'):'no delivery recorded'}
+  if(id==='publish'){const p=t.pdf;return p&&p.when?('last contacts PDF '+p.when+' \u00b7 '+p.contacts+' '+p.kind+', contacts only'):'no delivery recorded'}
   if(id==='people'){const v=t.verified;if(!v)return 'no address measure recorded';
     return v.total+' verified of '+v.people_rows+' people rows \u00b7 '+(v.stale?'check failed, last read '+IST(v.read_at)+' IST':'checked '+IST(v.read_at)+' IST')}
-  if(id==='prospect'){const r=t.roles;if(!r)return 'no roles measure recorded';
-    return r.value+' roles today from '+r.rows+' rows at '+r.companies+' companies \u00b7 '+(r.stale?'check failed, last read '+IST(r.read_at)+' IST':'checked '+IST(r.read_at)+' IST')}
+  if(id==='prospect'){const c=t.contacts,co=t.companies;if(!c&&!co)return 'no contacts measure recorded';
+    const at=t.verified&&t.verified.read_at;
+    return (c?c.value+' contacts found today':'')+(co?' \u00b7 '+Number(co.checked).toLocaleString('en-IN')+' companies checked, '+Number(co.with_person).toLocaleString('en-IN')+' rows closed with a person':'')+' \u00b7 '+(c&&c.stale?'check failed, last read '+IST(c.read_at)+' IST':'checked '+IST(at)+' IST')}
   return '';
 }
 const KIND_LABEL={found:['FOUND','run'],none:['CHECKED, NOTHING THERE','ready'],check_failed:['CHECK FAILED','block'],waiting:['NO VERDICT YET','wait'],mixed:['MIXED','ready'],not_recorded:['NOT RECORDED','none']};
@@ -244,14 +248,14 @@ function renderLanes(S){
 }
 
 function renderGates(S){
-  const t=DATA.today||{};const v=t.verified,r=t.roles,p=t.pdf;
+  const t=DATA.today||{};const v=t.verified,c=t.contacts,p=t.pdf;
   const g=[
     ['An address counts only when it is tied to the named person','A row may move from people to verified only when the address belongs to the named person on the company domain. Shared inboxes and colleague addresses do not count as a verified person.',
       v&&v.note?('recorded: '+v.note):'no audit note recorded in the last read'],
     ['A zero result says which kind it is','Every batch must record whether it checked and found nothing, failed to check, or is waiting on evidence. The tile read times carry that: a failed read is marked, a clean read is marked checked.',
-      (r?('roles: '+(r.stale?'check failed, last read '+IST(r.read_at)+' IST':'checked '+IST(r.read_at)+' IST')):'roles: not recorded')+' &middot; '+(v?('addresses: '+(v.stale?'check failed, last read '+IST(v.read_at)+' IST':'checked '+IST(v.read_at)+' IST')):'addresses: not recorded')],
-    ['Publish only what passed its check','The public list is built from checked rows only, and the repo carries roles only, never contact data.',
-      p&&p.when?('last delivery '+p.when+', '+p.jobs+' jobs and '+p.contacts+' contact entries'):'no delivery recorded'],
+      (c?('contacts: '+(c.stale?'check failed, last read '+IST(c.read_at)+' IST':'checked '+IST(c.read_at)+' IST')):'contacts: not recorded')+' &middot; '+(v?('addresses: '+(v.stale?'check failed, last read '+IST(v.read_at)+' IST':'checked '+IST(v.read_at)+' IST')):'addresses: not recorded')],
+    ['Print only what passed its check','The contacts PDF is built from checked rows only: a name, a company and an address that a page printed. Nothing unchecked is printed.',
+      p&&p.when?('last delivery '+p.when+', '+p.contacts+' '+p.kind+', contacts only'):'no delivery recorded'],
     ['Nothing is sent without his approval','Outbound email stays a draft he approves. The dispatcher can order work; it cannot send.',
       'standing rule from Sujay: review the list before sending']
   ];
