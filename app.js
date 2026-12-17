@@ -137,15 +137,20 @@ function renderToday(){
   const o0=office();if(o0&&o0.strip===false){el.innerHTML='';return}
   const t=DATA&&DATA.today;if(!t){el.innerHTML='';return}
   const asof=IST(t.as_of);
-  const v=t.verified,vSince=v.mode==='since';
+  const v=t.verified||{},a=t.addresses||{},n=t.named||{},c=t.companies||{},ct=t.contacts||{},pdf=t.pdf||{};
+  const num=x=>Number(x||0).toLocaleString('en-IN');
   const staleNote=x=>x&&x.stale?(' \u00b7 sheet unreachable, last read '+(x.read_at?IST(x.read_at)+' IST':'never')):'';
   el.innerHTML=[
-    ['Roles found today',String(t.roles.value),t.roles.rows+' rows from '+t.roles.companies+' companies'+(t.roles.untitled_rows?' \u00b7 '+t.roles.untitled_rows+' without a company or role title':'')+' \u00b7 outreach tracker, '+asof+' IST'+staleNote(t.roles)],
-    ['Verified people addresses',Number(v.total).toLocaleString('en-IN'),
-      Number(v.people_rows).toLocaleString('en-IN')+' named rows'+
-      (t.addresses?' \u00b7 '+Number(t.addresses.recorded).toLocaleString('en-IN')+' addresses recorded (rows)'+(t.addresses.disagreements?' \u00b7 '+t.addresses.disagreements+' H/L disagreement'+(t.addresses.disagreements===1?'':'s'):''):'')+
-      (vSince?' \u00b7 net '+(v.value>0?'+':'')+v.value+' since '+v.since+' IST':'')+(v.note?' \u00b7 '+v.note:'')+staleNote(v)],
-    (t.pdf&&t.pdf.when)?['Last PDF delivered',t.pdf.when,t.pdf.jobs+' jobs and '+t.pdf.contacts+' contact entries \u00b7 as reported in the delivery message']:['Last PDF delivered','Not recorded','no delivery message found in the record']
+    ['Contacts found today',num(ct.value),'people rows stamped today \u00b7 tracker read '+asof+' IST'+staleNote(ct)],
+    ['Addresses verified',num(v.total),
+      (a.recorded?num(a.recorded)+' rows carry an address'+(a.disagreements?' \u00b7 '+a.disagreements+' H/L disagreement'+(a.disagreements===1?'':'s'):''):'')+
+      (v.mode==='since'?' \u00b7 net '+(v.value>0?'+':'')+num(v.value)+' since '+v.since+' IST':'')+(v.note?' \u00b7 '+v.note:'')+staleNote(v)],
+    ['People named',num(n.value),(n.blank?num(n.blank)+' have no address yet \u00b7 ':'')+'named people on the board'+staleNote(v)],
+    ['Companies checked',num(c.checked),
+      num(c.with_person)+' rows closed with a person \u00b7 '+num(c.no_person)+' no person found \u00b7 '+num(c.open)+' still open'+
+      (c.flagged?' \u00b7 '+num(c.flagged)+' need review':'')+staleNote(v)],
+    ['Last contacts PDF',pdf.when||'Not recorded',
+      pdf.when?(num(pdf.contacts)+' '+pdf.kind+', contacts only'+(pdf.inboxes?' \u00b7 '+num(pdf.inboxes)+' team inboxes in their own block':'')+' \u00b7 as reported in the delivery message'):'no delivery message found in the record']
   ].map(function(r){return '<div class="t"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b><em>'+esc(r[2])+'</em></div>'}).join('');
 }
 function render(){
