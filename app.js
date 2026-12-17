@@ -1,18 +1,14 @@
 'use strict';
-// Real agents only. Everything on screen comes from data/agents.json and data/hiring.json.
+// Real agents only. Everything on screen comes from data/agents.json.
 const SKIN=['#f1c9a5','#d9a06f','#b9794a','#8a5a3a','#f5d5b8'];
 const HAIR=['#2b1d14','#5a3a22','#c9a24a','#1b1b1b','#7a2e1f','#8f8f99'];
 const SHIRT=['#3b6cff','#e5484d','#30a46c','#f5a524','#8e4ec6','#12a594'];
 const COLORS={jobs:'#3b6cff',sellbird:'#e5a00d',hiring:'#3b6cff',marketing:'#e93d82',video:'#f5a524',core:'#12a594',study:'#8e4ec6',errands:'#30a46c'};
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
-let DATA=null,HIRING=null,err=null,lastPoll=null,cur='jobs',sel=null;
+let DATA=null,err=null,lastPoll=null,cur='jobs',sel=null;
 async function poll(){
   try{
     const r=await fetch('data/agents.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('agents '+r.status);DATA=await r.json();
-    try{const h=await fetch('data/hiring.json?t='+Date.now(),{cache:'no-store'});if(h.ok)HIRING=await h.json()}catch(e){}
-    try{const lv=await fetch('data/live.json?t='+Date.now(),{cache:'no-store'});if(lv.ok){const LIVE=await lv.json();
-      for(const k in DATA.agents){const d2=LIVE.desks&&LIVE.desks[DATA.agents[k].role];if(d2&&d2.count){DATA.agents[k].count=d2.count;DATA.agents[k].count_at=d2.at}}
-      DATA.live_as_of=LIVE.as_of}}catch(e){}
     err=null;lastPoll=new Date();
     if(!DATA.offices.find(o=>o.id===cur))cur=DATA.offices[0].id;
   }catch(e){err=String(e)}
@@ -90,7 +86,7 @@ function drawRooms(o,t){
   rect(0,0,W,H,'#0e1420');
   cx.fillStyle='#e6ebf5';cx.font='bold 13px monospace';cx.textAlign='center';
   cx.fillText(o.pipeline_title||'PIPELINE',W/2,28);
-  tiny(o.pipeline_note||'Every desk is a real Instinct agent. Green = working now, grey = off. Nothing is simulated.',W/2,46,'#7f8ba3');
+  tiny(o.pipeline_note||'Every desk is a real Instinct agent. Green = working now, grey = off.',W/2,46,'#7f8ba3');
   const BL='rgba(122,167,255,.9)';
   for(let i=0;i<rooms.length-1;i++){if((rooms[i].group||'pipeline')!==(rooms[i+1].group||'pipeline'))continue;const y1=BY(i)+BH+2,y2=BY(i+1)-2;arrow(BX+120,y1,BX+120,y2,BL);if(rooms[i].handoff)tiny(rooms[i].handoff,BX+160,BY(i)+BH+20,BL,'left')}
   rooms.forEach((rm,i)=>{
@@ -163,7 +159,7 @@ function render(){
   if(!ag.find(a=>a.key===sel))sel=ag.length?ag[0].key:null;
   const cnt=s=>ag.filter(a=>a.state===s).length;
   document.getElementById('stats').innerHTML=`<div class="stat"><b>${ag.filter(a=>a.state!=='merged').length}</b><span>${o.unit||'real agents'}${cnt('merged')?' ('+cnt('merged')+' merged into leads)':''}</span></div><div class="stat"><b>${cnt('active')}</b><span>working now</span></div><div class="stat"><b>${cnt('standing_by')}</b><span>standing by</span></div><div class="stat"><b>${cnt('off')}</b><span>off</span></div>${cnt('awaiting')?`<div class="stat"><b>${cnt('awaiting')}</b><span>awaiting setup</span></div>`:''}${cnt('disabled')?`<div class="stat"><b>${cnt('disabled')}</b><span>disabled</span></div>`:''}`;
-  document.getElementById('roster').innerHTML=ag.length?ag.map(a=>`<div class="card ${a.key===sel?'sel':''} ${a.state==='off'?'offc':''}" data-k="${a.key}"><div class="n"><b><span class="dot ${a.state==='active'?'on':(a.state==='standing_by'||a.state==='awaiting')?'wait':'off'}"></span>${esc(a.role)}</b><span class="tag ${a.state==='off'?'off':'real'}">${a.stale?'STALE':SL[a.state]}</span></div><div class="r">${esc(a.name)}</div>${a.about?`<div class="ab">${esc(a.about)}</div>`:''}${a.url?`<div style="margin:2px 0 4px"><a href="${esc(a.url)}" target="_blank" rel="noopener" style="color:#7aa7ff;font-size:12px;text-decoration:none">${esc(a.url_label||a.url)}</a></div>`:''}<div class="t">${esc(a.status)}</div><div class="asof">${esc(asOf(a.status_as_of))}</div>${a.roles?`<div class="links">${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div>`:''}</div>`).join(''):`<div class="empty">This office is off. No agent exists for it right now, and nothing is simulated to fill it.</div>`;
+  document.getElementById('roster').innerHTML=ag.length?ag.map(a=>`<div class="card ${a.key===sel?'sel':''} ${a.state==='off'?'offc':''}" data-k="${a.key}"><div class="n"><b><span class="dot ${a.state==='active'?'on':(a.state==='standing_by'||a.state==='awaiting')?'wait':'off'}"></span>${esc(a.role)}</b><span class="tag ${a.state==='off'?'off':'real'}">${a.stale?'STALE':SL[a.state]}</span></div><div class="r">${esc(a.name)}</div>${a.about?`<div class="ab">${esc(a.about)}</div>`:''}${a.url?`<div style="margin:2px 0 4px"><a href="${esc(a.url)}" target="_blank" rel="noopener" style="color:#7aa7ff;font-size:12px;text-decoration:none">${esc(a.url_label||a.url)}</a></div>`:''}<div class="t">${esc(a.status)}</div><div class="asof">${esc(asOf(a.status_as_of))}</div>${a.roles?`<div class="links">${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div>`:''}</div>`).join(''):`<div class="empty">This office is off. No agent exists for it right now.</div>`;
   const a=ag.find(x=>x.key===sel);
   document.getElementById('agentpanel').innerHTML=a?`<h3>${esc(a.role)}</h3><div class="r" style="color:#7f8ba3;font-size:12px">${esc(a.name)}</div><p>${esc(a.about)}</p>${a.roles?`<div class="links">5 roles: ${a.roles.map(r=>`<span>${esc(r)}</span>`).join('')}</div><div style="font-size:11px;color:#7f8ba3;margin:4px 0 8px">${esc(a.roles_note||'')}</div>`:''}<div>${esc(a.status)} <small style="color:#7f8ba3">${esc(asOf(a.status_as_of))}</small></div>`+
     (a.url?`<div style="margin-top:6px"><a href="${esc(a.url)}" target="_blank" rel="noopener" style="color:#7aa7ff;font-size:12px">${esc(a.url_label||a.url)}</a></div>`:'')+
@@ -172,12 +168,6 @@ function render(){
     ((a.links||[]).length?`<div class="links">Connected to: ${a.links.map(l=>{const t=DATA.agents[l.to];return `<span>${esc(t?t.role:l.to==='ledger'?'contacts ledger':l.to)}: ${esc(l.label)}</span>`}).join('')}</div>`:''):`<h3>No agents here</h3><p>This office is off.</p>`;
   const oo=office();const feed=(oo&&oo.strip===false)?[]:(DATA.feed||[]);
   document.getElementById('feed').innerHTML=feed.map(f=>`<li>${esc(f.text)}<small>${esc(asOf(f.at))}</small></li>`).join('')||'<li>No reports recorded yet.</li>';
-  const L=document.getElementById('ledger');
-  if(o.ledger&&HIRING&&HIRING.days){
-    const days=Object.entries(HIRING.days),mx=Math.max(...days.map(d=>d[1]));
-    const recent=HIRING.contacts.slice(-8).reverse();
-    L.hidden=false;L.innerHTML=`<h3>Real contacts ledger <span class="tag real">REAL</span></h3><div style="color:#8a96ad;font-size:12px">${HIRING.total} contacts logged by the daily leads agent for job outreach. Emails masked.</div><div class="bars">${days.map(d=>`<div title="${d[0]}: ${d[1]}" style="height:${Math.max(4,d[1]/mx*100)}%"><span>${d[1]}</span></div>`).join('')}</div><div class="bl">${days.map(d=>`<span>${d[0].slice(8)}</span>`).join('')}</div><table style="margin-top:10px"><tr><th>Date</th><th>Contact</th><th>Company</th><th>Location</th></tr>${recent.map(c=>`<tr><td>${esc(c.date)}</td><td>${esc(c.name)}</td><td>${esc(c.company)}</td><td>${esc(c.loc)}</td></tr>`).join('')}</table>`;
-  }else L.hidden=true;
   renderToday();
   document.getElementById('polled').textContent=err?('Data load failed ('+err+'), showing last known data.'):(lastPoll?('Page last checked for new data '+lastPoll.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata'})+' IST.'):'');
 }
