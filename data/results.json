@@ -64,9 +64,9 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "4 rows today: 4 status not classified",
+   "detail": "1 rows today: 1 status not classified",
    "kind": "other",
-   "last_filed": "2026-12-17T10:30:00+05:30",
+   "last_filed": "2026-12-18T08:05:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -75,7 +75,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 4,
+    "other": 1,
     "waiting": 0
    },
    "tracker_name": "Email desk 1",
@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 37,
+    "other": 8,
     "waiting": 0
    }
   },
@@ -155,9 +155,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "2 rows today: 2 no verdict yet",
+   "detail": "8 rows today: 8 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2026-12-17T10:49:00+05:30",
+   "last_filed": "2026-12-18T02:33:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -167,15 +167,15 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 2
+    "waiting": 8
    },
    "tracker_name": "People desk 1",
    "week": {
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 473,
-    "waiting": 1817
+    "other": 434,
+    "waiting": 734
    }
   },
   "people-desk-4-indians-inside": {
@@ -221,9 +221,9 @@
    }
   },
   "portal-member-a": {
-   "detail": "6 rows today: 6 no verdict yet",
+   "detail": "3 rows today: 3 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2026-12-17T09:56:00+05:30",
+   "last_filed": "2026-12-18T03:33:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -234,13 +234,13 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 6
+    "waiting": 3
    },
    "tracker_name": "Portal member A",
    "week": {
     "check_failed": 0,
-    "found": 56,
-    "none": 8,
+    "found": 47,
+    "none": 5,
     "other": 1,
     "waiting": 30
    }
@@ -248,7 +248,7 @@
   "portal-member-b": {
    "detail": "2 rows today: 2 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2026-12-17T10:45:00+05:30",
+   "last_filed": "2026-12-18T08:00:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -265,9 +265,9 @@
    "week": {
     "check_failed": 0,
     "found": 2,
-    "none": 78,
+    "none": 48,
     "other": 10,
-    "waiting": 2
+    "waiting": 4
    }
   },
   "portal-member-e-vc-boards": {
@@ -289,10 +289,10 @@
    "tracker_name": "Portal member E",
    "week": {
     "check_failed": 0,
-    "found": 91,
-    "none": 71,
+    "found": 80,
+    "none": 43,
     "other": 18,
-    "waiting": 21
+    "waiting": 1
    }
   },
   "portal-member-f-vc-boards-2": {
@@ -314,39 +314,40 @@
    "tracker_name": "Portal member F",
    "week": {
     "check_failed": 0,
-    "found": 21,
-    "none": 8,
-    "other": 4,
+    "found": 18,
+    "none": 6,
+    "other": 3,
     "waiting": 52
    }
   },
   "portal-member-g-india-vc-boards": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-16T09:12:00+05:30",
+   "detail": "1 rows today: 1 status not classified",
+   "kind": "other",
+   "last_filed": "2026-12-18T08:01:00+05:30",
    "matched_by": "name",
    "tabs": [
-    "OPEN COMPANIES"
+    "OPEN COMPANIES",
+    "PEOPLE"
    ],
    "today": {
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 1,
     "waiting": 0
    },
    "tracker_name": "Portal member G",
    "week": {
     "check_failed": 0,
-    "found": 33,
+    "found": 28,
     "none": 3,
     "other": 3,
-    "waiting": 1
+    "waiting": 0
    }
   },
   "portal-member-h-js-only-boards": {
-   "detail": "14 rows today: 14 no verdict yet",
-   "kind": "waiting",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-17T12:30:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -358,20 +359,20 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 14
+    "waiting": 0
    },
    "tracker_name": "Portal member H (Instinct)",
    "week": {
     "check_failed": 0,
-    "found": 107,
+    "found": 87,
     "none": 0,
     "other": 36,
-    "waiting": 83
+    "waiting": 65
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "18 rows today: 18 no verdict yet",
-   "kind": "waiting",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-17T10:24:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -383,13 +384,13 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 18
+    "waiting": 0
    },
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 76,
-    "none": 17,
+    "found": 65,
+    "none": 6,
     "other": 0,
     "waiting": 25
    }
@@ -416,8 +417,8 @@
    }
   }
  },
- "generated_at": "2026-12-17T22:33:25.793168+05:30",
- "rows_read": 10043,
+ "generated_at": "2026-12-18T08:03:29.949255+05:30",
+ "rows_read": 10991,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -454,6 +455,23 @@
    ]
   },
   {
+   "last_filed": "2026-12-18T08:00:00+05:30",
+   "name": "VC boards desk 2",
+   "rows": 374,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-18T08:05:00+05:30",
+   "name": "VC boards desk 1",
+   "rows": 340,
+   "tabs": [
+    "OPEN COMPANIES"
+   ]
+  },
+  {
    "last_filed": "2026-12-17T19:29:00+05:30",
    "name": "Remote boards desk (Instinct)",
    "rows": 195,
@@ -471,12 +489,20 @@
    ]
   },
   {
-   "last_filed": "2026-12-17T10:36:00+05:30",
+   "last_filed": "2026-12-18T02:26:00+05:30",
    "name": "Team A - LinkedIn finder (Instinct)",
-   "rows": 134,
+   "rows": 143,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-18T02:10:00+05:30",
+   "name": "VC boards desk 4",
+   "rows": 132,
+   "tabs": [
+    "OPEN COMPANIES"
    ]
   },
   {
@@ -494,6 +520,15 @@
    "rows": 83,
    "tabs": [
     "OPEN COMPANIES"
+   ]
+  },
+  {
+   "last_filed": "2026-12-18T07:58:00+05:30",
+   "name": "VC boards desk 3",
+   "rows": 77,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
    ]
   },
   {
