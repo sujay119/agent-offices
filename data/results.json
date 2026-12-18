@@ -174,8 +174,8 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 434,
-    "waiting": 734
+    "other": 435,
+    "waiting": 733
    }
   },
   "people-desk-4-indians-inside": {
@@ -417,7 +417,7 @@
    }
   }
  },
- "generated_at": "2026-12-18T19:36:06.020561+05:30",
+ "generated_at": "2026-12-18T20:03:05.541086+05:30",
  "rows_read": 11080,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
@@ -455,9 +455,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-18T10:02:00+05:30",
+   "last_filed": "2026-12-18T19:37:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 373,
+   "rows": 377,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -498,9 +498,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-18T19:30:00+05:30",
+   "last_filed": "2026-12-18T19:46:00+05:30",
    "name": "VC boards desk 3",
-   "rows": 161,
+   "rows": 160,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -524,14 +524,6 @@
    ]
   },
   {
-   "last_filed": "2026-12-18T02:10:00+05:30",
-   "name": "VC boards desk 4",
-   "rows": 72,
-   "tabs": [
-    "OPEN COMPANIES"
-   ]
-  },
-  {
    "last_filed": "2026-12-10T13:06:00+05:30",
    "name": "HN desk (Instinct)",
    "rows": 71,
@@ -545,6 +537,14 @@
    "rows": 69,
    "tabs": [
     "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-18T02:10:00+05:30",
+   "name": "VC boards desk 4",
+   "rows": 69,
+   "tabs": [
+    "OPEN COMPANIES"
    ]
   },
   {
