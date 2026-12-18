@@ -221,9 +221,9 @@
    }
   },
   "portal-member-a": {
-   "detail": "3 rows today: 3 no verdict yet",
+   "detail": "4 rows today: 4 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2026-12-18T03:33:00+05:30",
+   "last_filed": "2026-12-18T10:00:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -234,7 +234,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 3
+    "waiting": 4
    },
    "tracker_name": "Portal member A",
    "week": {
@@ -242,7 +242,7 @@
     "found": 47,
     "none": 5,
     "other": 1,
-    "waiting": 30
+    "waiting": 31
    }
   },
   "portal-member-b": {
@@ -417,8 +417,8 @@
    }
   }
  },
- "generated_at": "2026-12-18T09:33:24.152350+05:30",
- "rows_read": 10949,
+ "generated_at": "2026-12-18T10:03:22.517990+05:30",
+ "rows_read": 10952,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -455,9 +455,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-18T08:00:00+05:30",
+   "last_filed": "2026-12-18T10:02:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 371,
+   "rows": 373,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
