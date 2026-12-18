@@ -321,9 +321,9 @@
    }
   },
   "portal-member-g-india-vc-boards": {
-   "detail": "16 rows today: 16 status not classified",
+   "detail": "17 rows today: 17 status not classified",
    "kind": "other",
-   "last_filed": "2026-12-18T19:31:00+05:30",
+   "last_filed": "2026-12-18T21:00:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -333,7 +333,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 16,
+    "other": 17,
     "waiting": 0
    },
    "tracker_name": "Portal member G",
@@ -341,7 +341,7 @@
     "check_failed": 0,
     "found": 28,
     "none": 3,
-    "other": 18,
+    "other": 19,
     "waiting": 0
    }
   },
@@ -417,8 +417,8 @@
    }
   }
  },
- "generated_at": "2026-12-18T20:36:08.310052+05:30",
- "rows_read": 11080,
+ "generated_at": "2026-12-18T21:02:05.253459+05:30",
+ "rows_read": 11081,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
