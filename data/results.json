@@ -417,8 +417,8 @@
    }
   }
  },
- "generated_at": "2026-12-18T08:33:25.471320+05:30",
- "rows_read": 10988,
+ "generated_at": "2026-12-18T09:03:26.470504+05:30",
+ "rows_read": 11017,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -489,9 +489,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-18T02:26:00+05:30",
+   "last_filed": "2026-12-18T08:59:00+05:30",
    "name": "Team A - LinkedIn finder (Instinct)",
-   "rows": 143,
+   "rows": 172,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
