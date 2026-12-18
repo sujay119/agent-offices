@@ -417,8 +417,8 @@
    }
   }
  },
- "generated_at": "2026-12-18T08:03:29.949255+05:30",
- "rows_read": 10991,
+ "generated_at": "2026-12-18T08:33:25.471320+05:30",
+ "rows_read": 10988,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -466,7 +466,7 @@
   {
    "last_filed": "2026-12-18T08:05:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 340,
+   "rows": 337,
    "tabs": [
     "OPEN COMPANIES"
    ]
