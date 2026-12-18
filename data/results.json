@@ -265,9 +265,9 @@
    "week": {
     "check_failed": 0,
     "found": 2,
-    "none": 48,
+    "none": 26,
     "other": 10,
-    "waiting": 7
+    "waiting": 29
    }
   },
   "portal-member-e-vc-boards": {
@@ -417,8 +417,8 @@
    }
   }
  },
- "generated_at": "2026-12-18T11:33:26.133444+05:30",
- "rows_read": 10974,
+ "generated_at": "2026-12-18T12:03:28.230726+05:30",
+ "rows_read": 10973,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -526,7 +526,7 @@
   {
    "last_filed": "2026-12-18T02:10:00+05:30",
    "name": "VC boards desk 4",
-   "rows": 73,
+   "rows": 72,
    "tabs": [
     "OPEN COMPANIES"
    ]
