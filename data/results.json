@@ -417,8 +417,8 @@
    }
   }
  },
- "generated_at": "2026-12-18T09:03:26.470504+05:30",
- "rows_read": 11017,
+ "generated_at": "2026-12-18T09:33:24.152350+05:30",
+ "rows_read": 10949,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -457,7 +457,7 @@
   {
    "last_filed": "2026-12-18T08:00:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 374,
+   "rows": 371,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -466,7 +466,7 @@
   {
    "last_filed": "2026-12-18T08:05:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 337,
+   "rows": 331,
    "tabs": [
     "OPEN COMPANIES"
    ]
@@ -498,14 +498,6 @@
    ]
   },
   {
-   "last_filed": "2026-12-18T02:10:00+05:30",
-   "name": "VC boards desk 4",
-   "rows": 132,
-   "tabs": [
-    "OPEN COMPANIES"
-   ]
-  },
-  {
    "last_filed": "2026-12-10T15:49:00+05:30",
    "name": "Finder cell 3 - Wellfound India",
    "rows": 106,
@@ -529,6 +521,14 @@
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-18T02:10:00+05:30",
+   "name": "VC boards desk 4",
+   "rows": 73,
+   "tabs": [
+    "OPEN COMPANIES"
    ]
   },
   {
