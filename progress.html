@@ -157,7 +157,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;paddi
     }).join('');
     document.getElementById('defs').innerHTML=TILES.map(function(t){return '<b>'+esc(t[1])+'</b> '+esc(t[2])}).join('<br>');
     var items=[];
-    if(dl.when){ items.push(['Contacts PDF','delivered '+dl.when,num(dl.contacts)+' '+esc(dl.kind)+', contacts only'+(dl.inboxes?', plus '+num(dl.inboxes)+' team inboxes in their own block':''),'read from the delivery message']); }
+    if(dl.when){ items.push(['Contacts PDF','delivered '+dl.when,num(dl.contacts)+' '+esc(dl.kind)+(dl.hiring_contacts?', '+num(dl.hiring_contacts)+' hiring contacts':'')+', contacts only'+(dl.inboxes?', plus '+num(dl.inboxes)+' team inboxes in their own block':''),'read from the delivery message']); }
     items.push(['Contacts found','today',num(p.contacts_today)+' people rows stamped '+day,'tracker, '+asof+' IST']);
     items.push(['Addresses','verified',num(p.verified)+' on the company\u2019s own site, out of '+num(p.address_rows)+' rows carrying an address; '+num(p.not_found)+' recorded not-found with a reason','tracker, '+asof+' IST']);
     items.push(['People','named',num(p.named_people)+' named people on the board, '+num(p.named_blank)+' of them with no address yet','tracker, '+asof+' IST']);
@@ -168,6 +168,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;paddi
     document.getElementById('dlv').innerHTML=
       '<div class="row"><dt>Delivered</dt><dd>'+esc(dl.when||'not recorded')+'</dd></div>'+
       (dl.when?'<div class="row"><dt>Named contacts</dt><dd>'+num(dl.contacts)+'</dd></div>':'')+
+      (dl.hiring_contacts?'<div class="row"><dt>Hiring contacts</dt><dd>'+num(dl.hiring_contacts)+'</dd></div>':'')+
       (dl.inboxes?'<div class="row"><dt>Team inboxes</dt><dd>'+num(dl.inboxes)+'</dd></div>':'')+
       (dl.when?'<div class="row"><dt>Shape</dt><dd>contacts only, no roles</dd></div>':'');
     document.getElementById('stops').textContent=
