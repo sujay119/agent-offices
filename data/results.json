@@ -113,23 +113,27 @@
    }
   },
   "linkedin-hiring-a": {
-   "detail": "no row filed under a matching tracker name",
-   "kind": "not_recorded",
-   "last_filed": null,
-   "tabs": [],
+   "detail": "23 rows today: 2 found, 21 status not classified",
+   "kind": "mixed",
+   "last_filed": "2026-12-19T08:58:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 2,
     "none": 0,
-    "other": 0,
+    "other": 21,
     "waiting": 0
    },
-   "tracker_name": null,
+   "tracker_name": "linkedin hiring - A",
    "week": {
     "check_failed": 0,
-    "found": 0,
-    "none": 0,
-    "other": 0,
+    "found": 5,
+    "none": 9,
+    "other": 21,
     "waiting": 0
    }
   },
@@ -321,9 +325,9 @@
    }
   },
   "portal-member-g-india-vc-boards": {
-   "detail": "13 rows today: 13 status not classified",
+   "detail": "15 rows today: 15 status not classified",
    "kind": "other",
-   "last_filed": "2026-12-19T09:10:00+05:30",
+   "last_filed": "2026-12-19T17:30:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -333,7 +337,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 13,
+    "other": 15,
     "waiting": 0
    },
    "tracker_name": "Portal member G",
@@ -341,7 +345,7 @@
     "check_failed": 0,
     "found": 17,
     "none": 3,
-    "other": 32,
+    "other": 34,
     "waiting": 0
    }
   },
@@ -417,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-19T17:05:48.767114+05:30",
- "rows_read": 11385,
+ "generated_at": "2026-12-19T17:34:39.067051+05:30",
+ "rows_read": 11387,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -481,15 +485,6 @@
    ]
   },
   {
-   "last_filed": "2026-12-19T08:58:00+05:30",
-   "name": "Team A - LinkedIn finder (Instinct)",
-   "rows": 195,
-   "tabs": [
-    "OPEN COMPANIES",
-    "PEOPLE"
-   ]
-  },
-  {
    "last_filed": "2026-12-10T17:51:00+05:30",
    "name": "email-fetcher",
    "rows": 190,
@@ -501,6 +496,15 @@
    "last_filed": "2026-12-19T10:15:00+05:30",
    "name": "VC boards desk 3",
    "rows": 173,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-18T08:59:00+05:30",
+   "name": "Team A - LinkedIn finder (Instinct)",
+   "rows": 160,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
