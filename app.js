@@ -150,7 +150,7 @@ function renderToday(){
       num(c.with_person)+' rows closed with a person \u00b7 '+num(c.no_person)+' no person found \u00b7 '+num(c.open)+' still open'+
       (c.flagged?' \u00b7 '+num(c.flagged)+' need review':'')+staleNote(v)],
     ['Last contacts PDF',pdf.when||'Not recorded',
-      pdf.when?(num(pdf.contacts)+' '+pdf.kind+', contacts only'+(pdf.inboxes?' \u00b7 '+num(pdf.inboxes)+' team inboxes in their own block':'')+' \u00b7 as reported in the delivery message'):'no delivery message found in the record']
+      pdf.when?(num(pdf.contacts)+' '+pdf.kind+(pdf.hiring_contacts?', '+num(pdf.hiring_contacts)+' hiring contacts':'')+', contacts only'+(pdf.inboxes?' \u00b7 '+num(pdf.inboxes)+' team inboxes in their own block':'')+' \u00b7 as reported in the delivery message'):'no delivery message found in the record']
   ].map(function(r){return '<div class="t"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b><em>'+esc(r[2])+'</em></div>'}).join('');
 }
 function render(){
