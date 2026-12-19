@@ -417,8 +417,8 @@
    }
   }
  },
- "generated_at": "2026-12-19T08:34:39.740678+05:30",
- "rows_read": 11079,
+ "generated_at": "2026-12-19T09:03:39.149501+05:30",
+ "rows_read": 11102,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -481,19 +481,19 @@
    ]
   },
   {
-   "last_filed": "2026-12-10T17:51:00+05:30",
-   "name": "email-fetcher",
-   "rows": 190,
+   "last_filed": "2026-12-19T08:58:00+05:30",
+   "name": "Team A - LinkedIn finder (Instinct)",
+   "rows": 195,
    "tabs": [
+    "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-18T08:59:00+05:30",
-   "name": "Team A - LinkedIn finder (Instinct)",
-   "rows": 172,
+   "last_filed": "2026-12-10T17:51:00+05:30",
+   "name": "email-fetcher",
+   "rows": 190,
    "tabs": [
-    "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
