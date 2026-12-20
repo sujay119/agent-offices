@@ -64,9 +64,9 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-18T08:05:00+05:30",
+   "detail": "3 rows today: 3 status not classified",
+   "kind": "other",
+   "last_filed": "2026-12-20T14:00:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -75,7 +75,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 3,
     "waiting": 0
    },
    "tracker_name": "Email desk 1",
@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 8,
+    "other": 11,
     "waiting": 0
    }
   },
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-20T13:35:45.541937+05:30",
- "rows_read": 11395,
+ "generated_at": "2026-12-20T14:04:38.186368+05:30",
+ "rows_read": 11398,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
