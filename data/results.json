@@ -64,9 +64,9 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "87 rows today: 87 status not classified",
+   "detail": "96 rows today: 96 status not classified",
    "kind": "other",
-   "last_filed": "2026-12-21T11:10:00+05:30",
+   "last_filed": "2026-12-21T11:35:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -75,7 +75,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 87,
+    "other": 96,
     "waiting": 0
    },
    "tracker_name": "Email desk 1",
@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 98,
+    "other": 107,
     "waiting": 0
    }
   },
@@ -375,9 +375,9 @@
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-20T11:56:00+05:30",
+   "detail": "6 rows today: 6 found",
+   "kind": "found",
+   "last_filed": "2026-12-21T11:13:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -385,7 +385,7 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 6,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -393,7 +393,7 @@
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 19,
+    "found": 25,
     "none": 5,
     "other": 2,
     "waiting": 38
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-21T11:02:34.108070+05:30",
- "rows_read": 11534,
+ "generated_at": "2026-12-21T11:33:33.196561+05:30",
+ "rows_read": 11568,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -476,9 +476,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-21T09:45:00+05:30",
+   "last_filed": "2026-12-21T11:35:00+05:30",
    "name": "VC boards desk 3",
-   "rows": 199,
+   "rows": 218,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
