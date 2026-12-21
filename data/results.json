@@ -421,14 +421,23 @@
    }
   }
  },
- "generated_at": "2026-12-21T19:01:35.273888+05:30",
- "rows_read": 11724,
+ "generated_at": "2026-12-21T19:33:37.039435+05:30",
+ "rows_read": 12364,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
    "last_filed": "2026-12-12T00:24:00+05:30",
    "name": "Portal member C",
    "rows": 2736,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-21T19:25:00+05:30",
+   "name": "Remote boards desk (Instinct)",
+   "rows": 836,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -479,15 +488,6 @@
    "last_filed": "2026-12-21T14:10:00+05:30",
    "name": "VC boards desk 3",
    "rows": 223,
-   "tabs": [
-    "OPEN COMPANIES",
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2026-12-18T19:22:00+05:30",
-   "name": "Remote boards desk (Instinct)",
-   "rows": 196,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
