@@ -113,9 +113,9 @@
    }
   },
   "linkedin-hiring-a": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-20T09:10:00+05:30",
+   "detail": "13 rows today: 1 found, 12 status not classified",
+   "kind": "mixed",
+   "last_filed": "2026-12-21T09:12:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -123,17 +123,17 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 1,
     "none": 0,
-    "other": 0,
+    "other": 12,
     "waiting": 0
    },
    "tracker_name": "linkedin hiring - A",
    "week": {
     "check_failed": 0,
-    "found": 8,
+    "found": 9,
     "none": 0,
-    "other": 32,
+    "other": 44,
     "waiting": 0
    }
   },
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-21T09:05:41.023975+05:30",
- "rows_read": 11398,
+ "generated_at": "2026-12-21T10:05:48.836379+05:30",
+ "rows_read": 11438,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -443,9 +443,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-20T09:13:00+05:30",
+   "last_filed": "2026-12-21T09:41:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 573,
+   "rows": 578,
    "tabs": [
     "OPEN COMPANIES"
    ]
@@ -467,9 +467,18 @@
    ]
   },
   {
-   "last_filed": "2026-12-20T09:52:00+05:30",
+   "last_filed": "2026-12-21T09:30:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 359,
+   "rows": 360,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-21T09:45:00+05:30",
+   "name": "VC boards desk 3",
+   "rows": 199,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -489,15 +498,6 @@
    "name": "email-fetcher",
    "rows": 190,
    "tabs": [
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2026-12-20T09:25:00+05:30",
-   "name": "VC boards desk 3",
-   "rows": 179,
-   "tabs": [
-    "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
@@ -568,9 +568,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-20T09:47:00+05:30",
+   "last_filed": "2026-12-21T09:53:00+05:30",
    "name": "Job tracker owner (Instinct)",
-   "rows": 19,
+   "rows": 20,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
