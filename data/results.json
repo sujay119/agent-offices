@@ -64,9 +64,9 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-21T14:20:00+05:30",
+   "detail": "41 rows today: 41 status not classified",
+   "kind": "other",
+   "last_filed": "2026-12-22T09:50:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -75,7 +75,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 41,
     "waiting": 0
    },
    "tracker_name": "Email desk 1",
@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 258,
+    "other": 299,
     "waiting": 0
    }
   },
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-22T09:35:40.221378+05:30",
- "rows_read": 12377,
+ "generated_at": "2026-12-22T10:06:51.119993+05:30",
+ "rows_read": 12478,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -476,18 +476,18 @@
    ]
   },
   {
-   "last_filed": "2026-12-21T09:30:00+05:30",
+   "last_filed": "2026-12-22T09:58:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 360,
+   "rows": 362,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-21T14:10:00+05:30",
+   "last_filed": "2026-12-22T09:50:00+05:30",
    "name": "VC boards desk 3",
-   "rows": 223,
+   "rows": 281,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
