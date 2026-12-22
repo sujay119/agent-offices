@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-22T07:07:49Z",
+ "generated_at": "2026-12-22T07:35:07Z",
  "today": {
-  "as_of": "2026-12-22T07:07:49Z",
+  "as_of": "2026-12-22T07:35:07Z",
   "contacts": {
-   "value": 531,
+   "value": 520,
    "date": "2026-12-22",
-   "named_people": 6363,
+   "named_people": 6352,
    "stale": false,
-   "read_at": "2026-12-22T07:07:49Z"
+   "read_at": "2026-12-22T07:35:07Z"
   },
   "verified": {
    "mode": "since",
-   "value": 529,
-   "total": 2187,
-   "people_rows": 6363,
+   "value": 518,
+   "total": 2176,
+   "people_rows": 6352,
    "since": "08:00",
    "stale": false,
-   "read_at": "2026-12-22T07:07:49Z"
+   "read_at": "2026-12-22T07:35:07Z"
   },
   "named": {
-   "value": 6363,
+   "value": 6352,
    "blank": 254
   },
   "companies": {
@@ -31,7 +31,7 @@
    "flagged": 1003
   },
   "addresses": {
-   "recorded": 2308,
+   "recorded": 2297,
    "not_found": 2875,
    "disagreements": 5
   },
@@ -43,14 +43,14 @@
   }
  },
  "progress": {
-  "as_of": "2026-12-22T07:07:49Z",
-  "read_at": "2026-12-22T07:07:49Z",
+  "as_of": "2026-12-22T07:35:07Z",
+  "read_at": "2026-12-22T07:35:07Z",
   "stale": false,
-  "contacts_today": 531,
-  "named_people": 6363,
+  "contacts_today": 520,
+  "named_people": 6352,
   "named_blank": 254,
-  "verified": 2187,
-  "address_rows": 2308,
+  "verified": 2176,
+  "address_rows": 2297,
   "not_found": 2875,
   "disagreements": 5,
   "companies": {
@@ -184,7 +184,7 @@
    "state": "off",
    "about": "Find named hiring contacts in European university career-fair catalogues and file them to the outreach tracker",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T05:53:03Z"
   },
   "video-editing-project": {
@@ -195,7 +195,7 @@
    "state": "off",
    "about": "Set up video editing as a standing project of its own, separate from the hiring pipeline work",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z"
+   "status_as_of": "2026-12-22T07:35:07Z"
   },
   "vc-boards-desk-4-browser-only": {
    "key": "vc-boards-desk-4-browser-only",
@@ -205,7 +205,7 @@
    "state": "off",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "next_wake": "2026-12-27T15:00:00Z"
   },
   "vc-boards-desk-3": {
@@ -216,7 +216,7 @@
    "state": "off",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T05:33:10Z",
    "next_wake": "2026-12-23T04:40:00Z"
   },
@@ -228,7 +228,7 @@
    "state": "off",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T04:28:17Z",
    "next_wake": "2026-12-23T03:40:00Z"
   },
@@ -240,7 +240,7 @@
    "state": "off",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T03:41:57Z",
    "next_wake": "2026-12-23T03:30:00Z"
   },
@@ -252,7 +252,7 @@
    "state": "off",
    "about": "Build his daily email contacts PDF and hand it to main for delivery",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "next_wake": "2026-12-31T14:05:00Z"
   },
   "sheet-owner": {
@@ -263,7 +263,7 @@
    "state": "off",
    "about": "Owns the job tracker spreadsheet for Sujay",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T03:34:13Z",
    "next_wake": "2026-12-23T03:30:00Z"
   },
@@ -275,7 +275,7 @@
    "state": "off",
    "about": "Its job: make the desks that find roles better, and prove it with numbers. One page a day at 17:30 IST",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "next_wake": "2026-12-22T11:50:00Z"
   },
   "github-job-boards-desk": {
@@ -286,7 +286,7 @@
    "state": "off",
    "about": "GitHub job source: five repo lists (a 2027 internship, a 2027 internship and new-grad, open-source internships and college-specific programs and 2 more), swept daily",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "next_wake": "2026-12-28T04:00:00Z"
   },
   "portal-member-f-vc-boards-2": {
@@ -297,7 +297,7 @@
    "state": "off",
    "about": "Ten venture boards: Greylock, Felicis, Battery Ventures, Menlo Ventures and 6 more",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "next_wake": "2026-12-23T13:30:00Z"
   },
   "people-desk-4-indians-inside": {
@@ -308,7 +308,7 @@
    "state": "off",
    "about": "For the companies on the hiring board, find the Indians who work there, and their email addresses where an address is printed on a page",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T05:11:28Z",
    "next_wake": "2026-12-23T04:40:00Z"
   },
@@ -320,9 +320,9 @@
    "state": "off",
    "about": "Stage three of the chain: turn a named person into their real email address",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
-   "last_active": "2026-12-22T05:32:37Z",
-   "next_wake": "2026-12-22T05:50:00Z"
+   "status_as_of": "2026-12-22T07:35:07Z",
+   "last_active": "2026-12-22T07:17:17Z",
+   "next_wake": "2026-12-23T05:10:00Z"
   },
   "people-desk-1-decision-makers": {
    "key": "people-desk-1-decision-makers",
@@ -332,7 +332,7 @@
    "state": "off",
    "about": "Stage two of the chain: turn companies into named decision makers",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T06:43:25Z",
    "next_wake": "2026-12-22T18:41:00Z"
   },
@@ -344,7 +344,7 @@
    "state": "off",
    "about": "Ten India job portals: Instahyre, Cutshort, Hirist, Unstop and 6 more",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T05:49:16Z",
    "next_wake": "2026-12-23T04:45:00Z"
   },
@@ -356,7 +356,7 @@
    "state": "off",
    "about": "Ten JavaScript-only and login-light job boards: YC Work at a Startup, Turing, Pangian, Working Not Working and 6 more",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "next_wake": "2026-12-28T04:30:00Z"
   },
   "portal-member-g-india-vc-boards": {
@@ -367,7 +367,7 @@
    "state": "off",
    "about": "Ten India venture capital talent boards: Peak XV (formerly Sequoia India), Elevation Capital, Accel India, Blume Ventures and 6 more",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T04:39:11Z",
    "next_wake": "2026-12-22T14:45:00Z"
   },
@@ -379,7 +379,7 @@
    "state": "off",
    "about": "Ten job sites: startups.gallery, jobs24x, SaaSHub startup job boards, Dribbble Jobs and 6 more",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T05:12:55Z",
    "next_wake": "2026-12-23T05:00:00Z"
   },
@@ -391,7 +391,7 @@
    "state": "off",
    "about": "Ten job sites: We Work Remotely, Remote OK, Remotive, Jobspresso and 6 more",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T05:22:55Z",
    "next_wake": "2026-12-22T22:02:49Z"
   },
@@ -403,7 +403,7 @@
    "state": "off",
    "about": "Founder and CTO posts that name a specific role they are hiring for at a funded startup",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "last_active": "2026-12-22T03:47:27Z",
    "next_wake": "2026-12-23T03:00:00Z"
   },
@@ -415,7 +415,7 @@
    "state": "off",
    "about": "Founders and early employees posting that they are hiring, where the company has raised in the last eighteen months or is in an accelerator batch",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "next_wake": "2026-12-22T13:45:13Z"
   },
   "decision-maker-finder": {
@@ -426,7 +426,7 @@
    "state": "off",
    "about": "Finds named decision makers at startups that are hiring, and the address a page prints for them. No outbound email, no sending account",
    "status": "Off — not running",
-   "status_as_of": "2026-12-22T07:07:49Z",
+   "status_as_of": "2026-12-22T07:35:07Z",
    "next_wake": "2026-12-22T12:30:00Z"
   }
  },
@@ -436,8 +436,8 @@
    "at": "2026-12-21T17:36:30+05:30"
   },
   {
-   "text": "Tracker read: 6,363 named people, 2,187 addresses verified, 3,988 companies checked.",
-   "at": "2026-12-22T07:07:49Z"
+   "text": "Tracker read: 6,352 named people, 2,176 addresses verified, 3,988 companies checked.",
+   "at": "2026-12-22T07:35:07Z"
   }
  ]
 }
