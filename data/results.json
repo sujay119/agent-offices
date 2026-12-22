@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-22T08:31:55.866838+05:30",
- "rows_read": 12367,
+ "generated_at": "2026-12-22T09:05:57.458221+05:30",
+ "rows_read": 12370,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -568,9 +568,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-21T09:53:00+05:30",
+   "last_filed": "2026-12-22T09:04:00+05:30",
    "name": "Job tracker owner (Instinct)",
-   "rows": 20,
+   "rows": 23,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
