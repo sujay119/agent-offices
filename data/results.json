@@ -64,9 +64,9 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "98 rows today: 98 status not classified",
+   "detail": "108 rows today: 108 status not classified",
    "kind": "other",
-   "last_filed": "2026-12-22T11:00:00+05:30",
+   "last_filed": "2026-12-22T12:50:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -75,7 +75,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 98,
+    "other": 108,
     "waiting": 0
    },
    "tracker_name": "Email desk 1",
@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 356,
+    "other": 366,
     "waiting": 0
    }
   },
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-22T12:38:02.152467+05:30",
- "rows_read": 12907,
+ "generated_at": "2026-12-22T13:05:18.769353+05:30",
+ "rows_read": 12896,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -497,7 +497,7 @@
   {
    "last_filed": "2026-12-22T11:50:00+05:30",
    "name": "Career-fair desk EU (Instinct)",
-   "rows": 242,
+   "rows": 221,
    "tabs": [
     "PEOPLE"
    ]
