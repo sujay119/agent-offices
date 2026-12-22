@@ -64,9 +64,9 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "41 rows today: 41 status not classified",
+   "detail": "98 rows today: 98 status not classified",
    "kind": "other",
-   "last_filed": "2026-12-22T09:50:00+05:30",
+   "last_filed": "2026-12-22T11:00:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -75,7 +75,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 41,
+    "other": 98,
     "waiting": 0
    },
    "tracker_name": "Email desk 1",
@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 299,
+    "other": 356,
     "waiting": 0
    }
   },
@@ -250,9 +250,9 @@
    }
   },
   "portal-member-b": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-21T10:52:00+05:30",
+   "detail": "4 rows today: 4 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2026-12-22T10:50:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -263,7 +263,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 4
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -271,7 +271,7 @@
     "found": 2,
     "none": 0,
     "other": 10,
-    "waiting": 20
+    "waiting": 24
    }
   },
   "portal-member-e-vc-boards": {
@@ -375,9 +375,9 @@
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-21T11:13:00+05:30",
+   "detail": "28 rows today: 28 found",
+   "kind": "found",
+   "last_filed": "2026-12-22T11:01:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -385,7 +385,7 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 28,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -393,7 +393,7 @@
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 8,
+    "found": 36,
     "none": 3,
     "other": 2,
     "waiting": 38
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-22T10:33:56.554922+05:30",
- "rows_read": 12478,
+ "generated_at": "2026-12-22T11:06:10.244755+05:30",
+ "rows_read": 12579,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -444,10 +444,11 @@
    ]
   },
   {
-   "last_filed": "2026-12-21T10:21:00+05:30",
+   "last_filed": "2026-12-22T10:43:00+05:30",
    "name": "India-referral desk",
-   "rows": 583,
+   "rows": 586,
    "tabs": [
+    "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
@@ -485,9 +486,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-22T09:50:00+05:30",
+   "last_filed": "2026-12-22T11:10:00+05:30",
    "name": "VC boards desk 3",
-   "rows": 281,
+   "rows": 290,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
