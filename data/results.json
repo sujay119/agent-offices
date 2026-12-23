@@ -375,9 +375,9 @@
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-22T11:18:00+05:30",
+   "detail": "48 rows today: 48 found",
+   "kind": "found",
+   "last_filed": "2026-12-23T11:38:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -385,7 +385,7 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 48,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -393,7 +393,7 @@
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 121,
+    "found": 169,
     "none": 0,
     "other": 2,
     "waiting": 31
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-23T11:34:38.776664+05:30",
- "rows_read": 12980,
+ "generated_at": "2026-12-23T12:02:40.561367+05:30",
+ "rows_read": 13152,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -461,6 +461,15 @@
    ]
   },
   {
+   "last_filed": "2026-12-23T13:10:00+05:30",
+   "name": "VC boards desk 3",
+   "rows": 444,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
    "last_filed": "2026-12-10T15:50:00+05:30",
    "name": "X finder (Instinct)",
    "rows": 401,
@@ -480,15 +489,6 @@
    "last_filed": "2026-12-23T09:17:00+05:30",
    "name": "VC boards desk 2",
    "rows": 366,
-   "tabs": [
-    "OPEN COMPANIES",
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2026-12-23T13:10:00+05:30",
-   "name": "VC boards desk 3",
-   "rows": 320,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
