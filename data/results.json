@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-24T16:04:43.109956+05:30",
- "rows_read": 13370,
+ "generated_at": "2026-12-24T16:32:40.717918+05:30",
+ "rows_read": 13397,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -583,6 +583,22 @@
    "rows": 25,
    "tabs": [
     "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": null,
+   "name": "People desk 2 (retired)",
+   "rows": 22,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": null,
+   "name": "People desk 3 (retired)",
+   "rows": 5,
+   "tabs": [
     "PEOPLE"
    ]
   },
