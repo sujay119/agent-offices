@@ -113,9 +113,9 @@
    }
   },
   "linkedin-hiring-a": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-23T08:52:00+05:30",
+   "detail": "22 rows today: 2 found, 5 checked, nothing there, 15 status not classified",
+   "kind": "mixed",
+   "last_filed": "2026-12-24T09:13:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -123,17 +123,17 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
-    "none": 0,
-    "other": 0,
+    "found": 2,
+    "none": 5,
+    "other": 15,
     "waiting": 0
    },
    "tracker_name": "linkedin hiring - A",
    "week": {
     "check_failed": 0,
-    "found": 16,
-    "none": 7,
-    "other": 66,
+    "found": 18,
+    "none": 12,
+    "other": 81,
     "waiting": 0
    }
   },
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-24T09:02:42.014544+05:30",
- "rows_read": 13241,
+ "generated_at": "2026-12-24T09:35:44.133664+05:30",
+ "rows_read": 13268,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -453,9 +453,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-23T10:01:00+05:30",
+   "last_filed": "2026-12-24T09:14:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 585,
+   "rows": 588,
    "tabs": [
     "OPEN COMPANIES"
    ]
@@ -577,9 +577,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-22T09:04:00+05:30",
+   "last_filed": "2026-12-24T09:09:00+05:30",
    "name": "Job tracker owner (Instinct)",
-   "rows": 23,
+   "rows": 25,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
