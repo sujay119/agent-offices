@@ -325,9 +325,9 @@
    }
   },
   "portal-member-g-india-vc-boards": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-23T11:25:00+05:30",
+   "detail": "9 rows today: 9 status not classified",
+   "kind": "other",
+   "last_filed": "2026-12-24T10:30:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -337,7 +337,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 9,
     "waiting": 0
    },
    "tracker_name": "Portal member G",
@@ -345,7 +345,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 2,
-    "other": 63,
+    "other": 72,
     "waiting": 0
    }
   },
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-24T10:03:42.082755+05:30",
- "rows_read": 13268,
+ "generated_at": "2026-12-24T10:34:40.184308+05:30",
+ "rows_read": 13280,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -486,9 +486,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-23T09:17:00+05:30",
+   "last_filed": "2026-12-24T10:09:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 366,
+   "rows": 369,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
