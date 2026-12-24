@@ -64,8 +64,8 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "6 rows today: 6 status not classified",
-   "kind": "other",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-23T10:50:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -75,7 +75,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 6,
+    "other": 0,
     "waiting": 0
    },
    "tracker_name": "Email desk 1",
@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 368,
+    "other": 364,
     "waiting": 0
    }
   },
@@ -113,8 +113,8 @@
    }
   },
   "linkedin-hiring-a": {
-   "detail": "31 rows today: 2 found, 7 checked, nothing there, 22 status not classified",
-   "kind": "mixed",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-23T08:52:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -123,9 +123,9 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 2,
-    "none": 7,
-    "other": 22,
+    "found": 0,
+    "none": 0,
+    "other": 0,
     "waiting": 0
    },
    "tracker_name": "linkedin hiring - A",
@@ -179,7 +179,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 10
+    "waiting": 8
    }
   },
   "people-desk-4-indians-inside": {
@@ -225,8 +225,8 @@
    }
   },
   "portal-member-a": {
-   "detail": "1 rows today: 1 status not classified",
-   "kind": "other",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-23T03:36:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -237,7 +237,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 1,
+    "other": 0,
     "waiting": 0
    },
    "tracker_name": "Portal member A",
@@ -246,12 +246,12 @@
     "found": 0,
     "none": 0,
     "other": 1,
-    "waiting": 21
+    "waiting": 15
    }
   },
   "portal-member-b": {
-   "detail": "3 rows today: 3 no verdict yet",
-   "kind": "waiting",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-23T10:47:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -263,7 +263,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 3
+    "waiting": 0
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -271,7 +271,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 27
+    "waiting": 25
    }
   },
   "portal-member-e-vc-boards": {
@@ -325,8 +325,8 @@
    }
   },
   "portal-member-g-india-vc-boards": {
-   "detail": "31 rows today: 31 status not classified",
-   "kind": "other",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-23T11:25:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -337,7 +337,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 31,
+    "other": 0,
     "waiting": 0
    },
    "tracker_name": "Portal member G",
@@ -371,12 +371,12 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 20
+    "waiting": 5
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "48 rows today: 48 found",
-   "kind": "found",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-23T11:38:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -385,7 +385,7 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 48,
+    "found": 0,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -396,7 +396,7 @@
     "found": 169,
     "none": 0,
     "other": 2,
-    "waiting": 31
+    "waiting": 13
    }
   },
   "twitter-hiring-a": {
@@ -421,7 +421,7 @@
    }
   }
  },
- "generated_at": "2026-12-23T22:31:38.551226+05:30",
+ "generated_at": "2026-12-24T08:03:38.185123+05:30",
  "rows_read": 13241,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
