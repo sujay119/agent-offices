@@ -113,9 +113,9 @@
    }
   },
   "linkedin-hiring-a": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-24T11:04:00+05:30",
+   "detail": "22 rows today: 22 status not classified",
+   "kind": "other",
+   "last_filed": "2026-12-25T09:19:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -125,7 +125,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 22,
     "waiting": 0
    },
    "tracker_name": "linkedin hiring - A",
@@ -133,7 +133,7 @@
     "check_failed": 0,
     "found": 15,
     "none": 13,
-    "other": 81,
+    "other": 103,
     "waiting": 0
    }
   },
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-25T09:02:36.348606+05:30",
- "rows_read": 13475,
+ "generated_at": "2026-12-25T09:33:37.632139+05:30",
+ "rows_read": 13497,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
