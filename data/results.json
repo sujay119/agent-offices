@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-26T10:03:15.440587+05:30",
- "rows_read": 13480,
+ "generated_at": "2026-12-26T10:33:17.396895+05:30",
+ "rows_read": 13511,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -478,19 +478,19 @@
    ]
   },
   {
-   "last_filed": "2026-12-10T17:12:00+05:30",
-   "name": "People desk 3",
-   "rows": 377,
+   "last_filed": "2026-12-26T10:16:00+05:30",
+   "name": "VC boards desk 2",
+   "rows": 400,
    "tabs": [
+    "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-24T10:09:00+05:30",
-   "name": "VC boards desk 2",
-   "rows": 369,
+   "last_filed": "2026-12-10T17:12:00+05:30",
+   "name": "People desk 3",
+   "rows": 377,
    "tabs": [
-    "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
