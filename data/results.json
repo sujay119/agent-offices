@@ -250,9 +250,9 @@
    }
   },
   "portal-member-b": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-25T10:45:00+05:30",
+   "detail": "3 rows today: 3 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2026-12-26T10:52:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -263,7 +263,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 3
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -271,7 +271,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 25
+    "waiting": 28
    }
   },
   "portal-member-e-vc-boards": {
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-26T10:33:17.396895+05:30",
- "rows_read": 13511,
+ "generated_at": "2026-12-26T11:03:17.663906+05:30",
+ "rows_read": 13514,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
