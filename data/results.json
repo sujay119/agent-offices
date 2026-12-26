@@ -113,8 +113,8 @@
    }
   },
   "linkedin-hiring-a": {
-   "detail": "22 rows today: 22 status not classified",
-   "kind": "other",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-25T09:19:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -125,15 +125,15 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 22,
+    "other": 0,
     "waiting": 0
    },
    "tracker_name": "linkedin hiring - A",
    "week": {
     "check_failed": 0,
-    "found": 15,
+    "found": 13,
     "none": 13,
-    "other": 103,
+    "other": 82,
     "waiting": 0
    }
   },
@@ -227,7 +227,7 @@
   "portal-member-a": {
    "detail": "2 rows today: 2 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2026-12-25T03:38:00+05:30",
+   "last_filed": "2026-12-26T03:39:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -246,12 +246,12 @@
     "found": 0,
     "none": 0,
     "other": 1,
-    "waiting": 14
+    "waiting": 13
    }
   },
   "portal-member-b": {
-   "detail": "3 rows today: 3 no verdict yet",
-   "kind": "waiting",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-25T10:45:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -263,7 +263,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 3
+    "waiting": 0
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -271,7 +271,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 29
+    "waiting": 25
    }
   },
   "portal-member-e-vc-boards": {
@@ -321,7 +321,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 3
+    "waiting": 0
    }
   },
   "portal-member-g-india-vc-boards": {
@@ -345,7 +345,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 2,
-    "other": 55,
+    "other": 40,
     "waiting": 0
    }
   },
@@ -371,7 +371,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 1
+    "waiting": 0
    }
   },
   "portal-member-i-india-portals": {
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-25T22:33:44.604442+05:30",
- "rows_read": 13468,
+ "generated_at": "2026-12-26T08:05:45.386611+05:30",
+ "rows_read": 13470,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
