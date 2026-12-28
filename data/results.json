@@ -350,9 +350,9 @@
    }
   },
   "portal-member-h-js-only-boards": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-19T12:30:00+05:30",
+   "detail": "2 rows today: 2 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2026-12-28T11:32:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -363,7 +363,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 2
    },
    "tracker_name": "Portal member H (Instinct)",
    "week": {
@@ -371,7 +371,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 2
    }
   },
   "portal-member-i-india-portals": {
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-28T11:03:41.254058+05:30",
- "rows_read": 13604,
+ "generated_at": "2026-12-28T11:34:42.409647+05:30",
+ "rows_read": 13606,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
