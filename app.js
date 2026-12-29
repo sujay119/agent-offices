@@ -145,7 +145,7 @@ function renderToday(){
     ['Addresses verified',num(v.total),
       (a.recorded?num(a.recorded)+' rows carry an address'+(a.disagreements?' \u00b7 '+a.disagreements+' H/L disagreement'+(a.disagreements===1?'':'s'):''):'')+
       (v.mode==='since'?' \u00b7 net '+(v.value>0?'+':'')+num(v.value)+' since '+v.since+' IST':'')+(v.note?' \u00b7 '+v.note:'')+staleNote(v)],
-    ['People named',num(n.value),(n.blank?num(n.blank)+' have no address yet \u00b7 ':'')+'named people on the board'+staleNote(v)],
+    ['Contacts named',num(n.value),(n.blank?num(n.blank)+' have no address yet \u00b7 ':'')+'named contacts on the board'+staleNote(v)],
     ['Companies checked',num(c.checked),
       num(c.with_person)+' rows closed with a person \u00b7 '+num(c.no_person)+' no person found \u00b7 '+num(c.open)+' still open'+
       (c.flagged?' \u00b7 '+num(c.flagged)+' need review':'')+staleNote(v)],
