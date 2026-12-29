@@ -66,7 +66,7 @@
   "email-desk-1-addresses": {
    "detail": "no row filed today",
    "kind": "not_recorded",
-   "last_filed": "2026-12-26T10:47:00+05:30",
+   "last_filed": "2026-12-27T09:39:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 22,
+    "other": 25,
     "waiting": 0
    }
   },
@@ -131,7 +131,7 @@
    "tracker_name": "linkedin hiring - A",
    "week": {
     "check_failed": 0,
-    "found": 7,
+    "found": 12,
     "none": 13,
     "other": 104,
     "waiting": 0
@@ -161,7 +161,7 @@
   "people-desk-1-decision-makers": {
    "detail": "no row filed today",
    "kind": "not_recorded",
-   "last_filed": "2026-12-24T11:03:00+05:30",
+   "last_filed": "2026-12-26T10:14:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -179,7 +179,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 137
+    "waiting": 400
    }
   },
   "people-desk-4-indians-inside": {
@@ -252,7 +252,7 @@
   "portal-member-b": {
    "detail": "no row filed today",
    "kind": "not_recorded",
-   "last_filed": "2026-12-27T10:40:00+05:30",
+   "last_filed": "2026-12-28T10:50:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -271,7 +271,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 17
+    "waiting": 98
    }
   },
   "portal-member-e-vc-boards": {
@@ -327,7 +327,7 @@
   "portal-member-g-india-vc-boards": {
    "detail": "no row filed today",
    "kind": "not_recorded",
-   "last_filed": "2026-12-25T09:26:00+05:30",
+   "last_filed": "2026-12-28T09:07:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -345,7 +345,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 70,
+    "other": 105,
     "waiting": 0
    }
   },
@@ -377,7 +377,7 @@
   "portal-member-i-india-portals": {
    "detail": "no row filed today",
    "kind": "not_recorded",
-   "last_filed": "2026-12-25T11:05:00+05:30",
+   "last_filed": "2026-12-28T10:20:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -393,7 +393,7 @@
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 656,
+    "found": 911,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -421,10 +421,19 @@
    }
   }
  },
- "generated_at": "2026-12-29T08:11:17.966655+05:30",
- "rows_read": 16285,
+ "generated_at": "2026-12-29T08:17:41.564570+05:30",
+ "rows_read": 20047,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
+  {
+   "last_filed": "2026-12-28T09:30:00+05:30",
+   "name": "VC boards desk 1",
+   "rows": 3183,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
   {
    "last_filed": "2026-12-12T00:24:00+05:30",
    "name": "Portal member C",
@@ -435,36 +444,27 @@
    ]
   },
   {
-   "last_filed": "2026-12-26T10:16:00+05:30",
+   "last_filed": "2026-12-28T10:05:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 1302,
+   "rows": 1786,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-27T09:20:00+05:30",
-   "name": "VC boards desk 1",
-   "rows": 1180,
-   "tabs": [
-    "OPEN COMPANIES",
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2026-12-26T19:24:00+05:30",
-   "name": "Remote boards desk (Instinct)",
-   "rows": 1056,
-   "tabs": [
-    "OPEN COMPANIES",
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2026-12-25T10:42:00+05:30",
+   "last_filed": "2026-12-28T10:40:00+05:30",
    "name": "India-referral desk",
-   "rows": 831,
+   "rows": 1257,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-28T19:21:00+05:30",
+   "name": "Remote boards desk (Instinct)",
+   "rows": 1208,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -504,6 +504,15 @@
    ]
   },
   {
+   "last_filed": "2026-12-28T09:40:00+05:30",
+   "name": "VC boards desk 4",
+   "rows": 188,
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ]
+  },
+  {
    "last_filed": "2026-12-22T11:50:00+05:30",
    "name": "Career-fair desk EU (Instinct)",
    "rows": 162,
@@ -515,15 +524,6 @@
    "last_filed": "2026-12-18T08:59:00+05:30",
    "name": "Team A - LinkedIn finder (Instinct)",
    "rows": 160,
-   "tabs": [
-    "OPEN COMPANIES",
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2026-12-28T09:37:00+05:30",
-   "name": "VC boards desk 4",
-   "rows": 144,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -591,6 +591,14 @@
    "last_filed": null,
    "name": "People desk 2 (retired)",
    "rows": 22,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-26T20:40:00+05:30",
+   "name": "Daily emails PDF",
+   "rows": 11,
    "tabs": [
     "PEOPLE"
    ]
