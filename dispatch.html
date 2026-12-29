@@ -178,7 +178,7 @@ function renderDepth(S){
   const stale=x=>x&&x.stale?' <b style="color:#f87171">check failed</b>':(x?' <b style="color:#4ade80">checked</b>':'');
   const rows=[];
   if(c)rows.push(['Contacts found today',num(c.value),`people rows whose Found-at stamp is today &middot; read ${IST(c.read_at)} IST${stale(c)}`]);
-  if(n)rows.push(['People named',num(n.value),`${num(n.blank)} have no address yet &middot; named people on the board`]);
+  if(n)rows.push(['Contacts named',num(n.value),`${num(n.blank)} have no address yet &middot; named contacts on the board`]);
   if(co)rows.push(['Companies checked',num(co.checked),`${num(co.with_person)} rows closed with a person &middot; ${num(co.no_person)} no person found &middot; ${num(co.open)} still open`]);
   if(v)rows.push(['Verified people addresses',Number(v.total).toLocaleString('en-IN'),
     Number(v.people_rows).toLocaleString('en-IN')+' named rows'+
