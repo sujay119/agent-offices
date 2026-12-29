@@ -160,7 +160,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;paddi
     if(dl.when){ items.push(['Contacts PDF','delivered '+dl.when,num(dl.contacts)+' '+esc(dl.kind)+', contacts only'+(dl.inboxes?', plus '+num(dl.inboxes)+' team inboxes in their own block':''),'read from the delivery message']); }
     items.push(['Contacts found','today',num(p.contacts_today)+' people rows stamped '+day,'tracker, '+asof+' IST']);
     items.push(['Addresses','verified',num(p.verified)+' on the company\u2019s own site, out of '+num(p.address_rows)+' rows carrying an address; '+num(p.not_found)+' recorded not-found with a reason','tracker, '+asof+' IST']);
-    items.push(['People','named',num(p.named_people)+' named people on the board, '+num(p.named_blank)+' of them with no address yet','tracker, '+asof+' IST']);
+    items.push(['Contacts','named',num(p.named_people)+' named contacts on the board, '+num(p.named_blank)+' of them with no address yet','tracker, '+asof+' IST']);
     items.push(['Company board','people status',num(c.with_person)+' rows closed with a person, '+num(c.no_person)+' with no person found, '+num(c.open)+' still open, '+num(c.flagged||0)+' flagged for review across '+num(c.checked)+' companies','tracker, '+asof+' IST']);
     document.getElementById('results').innerHTML=items.map(function(it){
       return '<li><span class="head"><b>'+esc(it[0])+'</b><em>'+esc(it[1])+'</em></span><span class="detail">'+it[2]+' <span style="color:var(--muted)">\u00b7 '+esc(it[3])+'</span></span></li>';
@@ -171,7 +171,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:16px;paddi
       (dl.inboxes?'<div class="row"><dt>Team inboxes</dt><dd>'+num(dl.inboxes)+'</dd></div>':'')+
       (dl.when?'<div class="row"><dt>Shape</dt><dd>contacts only, no roles</dd></div>':'');
     document.getElementById('stops').textContent=
-      num(p.named_blank)+' named people still have no address. On the company board, '+num(c.no_person)+' rows record that no person was found and '+num(c.open)+' have not been looked at yet; '+num(c.flagged||0)+' rows are flagged for review.';
+      num(p.named_blank)+' named contacts still have no address. On the company board, '+num(c.no_person)+' rows record that no person was found and '+num(c.open)+' have not been looked at yet; '+num(c.flagged||0)+' rows are flagged for review.';
     foot.textContent='Figures read from the tracker at '+asof+' IST on '+day+'. The page re-reads it every time it opens.';
   }
   fetch('data/agents.json?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
