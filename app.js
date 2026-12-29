@@ -86,7 +86,7 @@ function drawRooms(o,t){
   rect(0,0,W,H,'#0e1420');
   cx.fillStyle='#e6ebf5';cx.font='bold 13px monospace';cx.textAlign='center';
   cx.fillText(o.pipeline_title||'PIPELINE',W/2,28);
-  tiny(o.pipeline_note||'Every desk is a real Instinct agent. Green = working now, grey = off.',W/2,46,'#7f8ba3');
+  tiny(o.pipeline_note||'Every desk is a real Instinct agent. Green = working now, amber = standing by, grey = not known now.',W/2,46,'#7f8ba3');
   const BL='rgba(122,167,255,.9)';
   for(let i=0;i<rooms.length-1;i++){if((rooms[i].group||'pipeline')!==(rooms[i+1].group||'pipeline'))continue;const y1=BY(i)+BH+2,y2=BY(i+1)-2;arrow(BX+120,y1,BX+120,y2,BL);if(rooms[i].handoff)tiny(rooms[i].handoff,BX+160,BY(i)+BH+20,BL,'left')}
   rooms.forEach((rm,i)=>{
