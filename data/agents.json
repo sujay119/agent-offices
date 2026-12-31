@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T07:03:26Z",
+ "generated_at": "2026-12-31T08:01:26Z",
  "today": {
-  "as_of": "2026-12-31T07:03:26Z",
+  "as_of": "2026-12-31T08:01:26Z",
   "contacts": {
    "value": 320,
    "date": "2026-12-31",
    "named_people": 14648,
    "stale": false,
-   "read_at": "2026-12-31T06:34:55Z"
+   "read_at": "2026-12-31T07:36:57Z"
   },
   "verified": {
    "mode": "total",
@@ -16,7 +16,7 @@
    "people_rows": 14648,
    "since": "08:00",
    "stale": false,
-   "read_at": "2026-12-31T06:34:55Z"
+   "read_at": "2026-12-31T07:36:57Z"
   },
   "named": {
    "value": 14648,
@@ -44,8 +44,8 @@
   }
  },
  "progress": {
-  "as_of": "2026-12-31T07:03:26Z",
-  "read_at": "2026-12-31T06:34:55Z",
+  "as_of": "2026-12-31T08:01:26Z",
+  "read_at": "2026-12-31T07:36:57Z",
   "stale": false,
   "contacts_today": 320,
   "named_people": 14648,
@@ -168,7 +168,7 @@
    "state": "standing_by",
    "about": "You own the daily commit to his public GitHub repo github.com/jobs, which he asked for so his contribution graph stays green (\"make a repo called jobs",
    "status": "Standing by — next run 23:20 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2026-12-31T17:50:00Z"
   },
   "vc-boards-desk-4-browser-only": {
@@ -179,7 +179,7 @@
    "state": "standing_by",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Standing by — next run 21:00 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-03T15:30:00Z"
   },
   "vc-boards-desk-3": {
@@ -190,7 +190,7 @@
    "state": "standing_by",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Standing by — next run 10:10 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T04:40:00Z"
   },
   "vc-boards-desk-2": {
@@ -201,7 +201,7 @@
    "state": "standing_by",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Standing by — next run 09:10 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T03:40:00Z"
   },
   "vc-boards-desk-1": {
@@ -212,7 +212,7 @@
    "state": "standing_by",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Standing by — next run 09:00 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T03:30:00Z"
   },
   "daily-emails-pdf": {
@@ -223,7 +223,7 @@
    "state": "standing_by",
    "about": "Build his daily email contacts PDF and hand it to main for delivery",
    "status": "Standing by — next run 19:35 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2026-12-31T14:05:00Z"
   },
   "sheet-owner": {
@@ -234,7 +234,7 @@
    "state": "standing_by",
    "about": "Owns the job tracker spreadsheet for Sujay",
    "status": "Standing by — next run 17:00 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2026-12-31T11:30:00Z"
   },
   "pipeline-analyst": {
@@ -245,7 +245,7 @@
    "state": "standing_by",
    "about": "Its job: make the desks that find roles better, and prove it with numbers. One page a day at 17:30 IST",
    "status": "Standing by — next run 17:20 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2026-12-31T11:50:00Z"
   },
   "github-job-boards-desk": {
@@ -256,7 +256,7 @@
    "state": "standing_by",
    "about": "GitHub job source: five repo lists (a 2027 internship, a 2027 internship and new-grad, open-source internships and college-specific programs and 2 more), swept daily",
    "status": "Standing by — next run 09:30 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T04:00:00Z"
   },
   "people-desk-4-indians-inside": {
@@ -267,7 +267,7 @@
    "state": "standing_by",
    "about": "For the companies on the hiring board, find the Indians who work there, and their email addresses where an address is printed on a page",
    "status": "Standing by — next run 10:10 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T04:40:00Z"
   },
   "email-desk-1-addresses": {
@@ -278,7 +278,7 @@
    "state": "standing_by",
    "about": "Stage three of the chain: turn a named person into their real email address",
    "status": "Standing by — next run 09:30 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T04:00:00Z"
   },
   "people-desk-1-decision-makers": {
@@ -289,7 +289,7 @@
    "state": "standing_by",
    "about": "Stage two of the chain: turn companies into named decision makers",
    "status": "Standing by — next run 00:11 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2026-12-31T18:41:00Z"
   },
   "portal-member-i-india-portals": {
@@ -300,7 +300,7 @@
    "state": "standing_by",
    "about": "Ten India job portals: Instahyre, Cutshort, Hirist, Unstop and 6 more",
    "status": "Standing by — next run 10:15 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T04:45:00Z"
   },
   "portal-member-h-js-only-boards": {
@@ -311,7 +311,7 @@
    "state": "standing_by",
    "about": "Ten JavaScript-only and login-light job boards: YC Work at a Startup, Turing, Pangian, Working Not Working and 6 more",
    "status": "Standing by — next run 09:00 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-02T03:30:00Z"
   },
   "portal-member-g-india-vc-boards": {
@@ -322,7 +322,7 @@
    "state": "standing_by",
    "about": "Ten India venture capital talent boards: Peak XV (formerly Sequoia India), Elevation Capital, Accel India, Blume Ventures and 6 more",
    "status": "Standing by — next run 09:00 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T03:30:00Z"
   },
   "portal-member-b": {
@@ -333,7 +333,7 @@
    "state": "standing_by",
    "about": "Ten job sites: startups.gallery, jobs24x, SaaSHub startup job boards, Dribbble Jobs and 6 more",
    "status": "Standing by — next run 10:00 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T04:30:00Z"
   },
   "portal-member-a": {
@@ -344,7 +344,7 @@
    "state": "standing_by",
    "about": "Ten job sites: We Work Remotely, Remote OK, Remotive, Jobspresso and 6 more",
    "status": "Standing by — next run 03:38 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2026-12-31T22:08:44Z"
   },
   "linkedin-hiring-a": {
@@ -355,7 +355,7 @@
    "state": "standing_by",
    "about": "Founder and CTO posts that name a specific role they are hiring for at a funded startup",
    "status": "Standing by — next run 08:30 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2027-01-01T03:00:00Z"
   },
   "twitter-hiring-a": {
@@ -366,7 +366,7 @@
    "state": "standing_by",
    "about": "Founders and early employees posting that they are hiring, where the company has raised in the last eighteen months or is in an accelerator batch",
    "status": "Standing by — next run 20:45 IST",
-   "status_as_of": "2026-12-31T07:03:26Z",
+   "status_as_of": "2026-12-31T08:01:26Z",
    "next_wake": "2026-12-31T15:15:00Z"
   }
  },
@@ -377,7 +377,7 @@
   },
   {
    "text": "Tracker read: 14,648 named contacts, 7,246 addresses verified, 4,400 companies checked.",
-   "at": "2026-12-31T06:34:55Z"
+   "at": "2026-12-31T07:36:57Z"
   }
  ]
 }
