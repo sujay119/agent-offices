@@ -250,9 +250,9 @@
    }
   },
   "portal-member-b": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-30T10:55:00+05:30",
+   "detail": "113 rows today: 113 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2026-12-31T10:55:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -263,7 +263,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 113
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -271,7 +271,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 599
+    "waiting": 712
    }
   },
   "portal-member-e-vc-boards": {
@@ -375,9 +375,9 @@
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-30T10:21:00+05:30",
+   "detail": "28 rows today: 28 found",
+   "kind": "found",
+   "last_filed": "2026-12-31T10:50:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -385,7 +385,7 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 0,
+    "found": 28,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -393,7 +393,7 @@
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 830,
+    "found": 858,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-31T10:38:07.311528+05:30",
- "rows_read": 22036,
+ "generated_at": "2026-12-31T11:04:01.294118+05:30",
+ "rows_read": 22223,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -596,9 +596,41 @@
    ]
   },
   {
+   "last_filed": "2026-12-31T10:56:00+05:30",
+   "name": "Hiring-signals desk 1",
+   "rows": 21,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
    "last_filed": "2026-12-26T20:40:00+05:30",
    "name": "Daily emails PDF",
    "rows": 11,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-31T10:52:00+05:30",
+   "name": "Product Hunt desk",
+   "rows": 10,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-31T10:51:00+05:30",
+   "name": "Funding wire desk",
+   "rows": 7,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-31T11:10:00+05:30",
+   "name": "Hunt/enrichment desk",
+   "rows": 6,
    "tabs": [
     "PEOPLE"
    ]
@@ -622,6 +654,14 @@
   {
    "last_filed": "2026-12-23T11:07:00+05:30",
    "name": "VC boards desk 4 - vet associations",
+   "rows": 2,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2026-12-31T10:57:00+05:30",
+   "name": "Product Hunt long-tail desk",
    "rows": 2,
    "tabs": [
     "PEOPLE"
