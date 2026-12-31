@@ -83,7 +83,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 19,
+    "other": 5,
     "waiting": 0
    }
   },
@@ -113,8 +113,8 @@
    }
   },
   "linkedin-hiring-a": {
-   "detail": "4 rows today: 3 checked, nothing there, 1 status not classified",
-   "kind": "mixed",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-30T09:08:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -124,16 +124,16 @@
    "today": {
     "check_failed": 0,
     "found": 0,
-    "none": 3,
-    "other": 1,
+    "none": 0,
+    "other": 0,
     "waiting": 0
    },
    "tracker_name": "linkedin hiring - A",
    "week": {
     "check_failed": 0,
-    "found": 13,
-    "none": 11,
-    "other": 91,
+    "found": 11,
+    "none": 5,
+    "other": 76,
     "waiting": 0
    }
   },
@@ -159,9 +159,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "170 rows today: 170 no verdict yet",
+   "detail": "20 rows today: 20 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2026-12-30T13:05:00+05:30",
+   "last_filed": "2026-12-31T00:25:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -171,7 +171,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 170
+    "waiting": 20
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -179,7 +179,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 570
+    "waiting": 399
    }
   },
   "people-desk-4-indians-inside": {
@@ -225,9 +225,34 @@
    }
   },
   "portal-member-a": {
+   "detail": "1 rows today: 1 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2026-12-31T03:42:00+05:30",
+   "matched_by": "name",
+   "tabs": [
+    "OPEN COMPANIES",
+    "PEOPLE"
+   ],
+   "today": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 1
+   },
+   "tracker_name": "Portal member A",
+   "week": {
+    "check_failed": 0,
+    "found": 0,
+    "none": 0,
+    "other": 0,
+    "waiting": 8
+   }
+  },
+  "portal-member-b": {
    "detail": "no row filed today",
    "kind": "not_recorded",
-   "last_filed": "2026-12-28T03:41:00+05:30",
+   "last_filed": "2026-12-30T10:55:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -240,38 +265,13 @@
     "other": 0,
     "waiting": 0
    },
-   "tracker_name": "Portal member A",
-   "week": {
-    "check_failed": 0,
-    "found": 0,
-    "none": 0,
-    "other": 0,
-    "waiting": 7
-   }
-  },
-  "portal-member-b": {
-   "detail": "108 rows today: 108 no verdict yet",
-   "kind": "waiting",
-   "last_filed": "2026-12-30T10:55:00+05:30",
-   "matched_by": "name",
-   "tabs": [
-    "OPEN COMPANIES",
-    "PEOPLE"
-   ],
-   "today": {
-    "check_failed": 0,
-    "found": 0,
-    "none": 0,
-    "other": 0,
-    "waiting": 108
-   },
    "tracker_name": "Portal member B",
    "week": {
     "check_failed": 0,
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 605
+    "waiting": 599
    }
   },
   "portal-member-e-vc-boards": {
@@ -345,7 +345,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 90,
+    "other": 81,
     "waiting": 0
    }
   },
@@ -375,8 +375,8 @@
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "107 rows today: 107 found",
-   "kind": "found",
+   "detail": "no row filed today",
+   "kind": "not_recorded",
    "last_filed": "2026-12-30T10:21:00+05:30",
    "matched_by": "name",
    "tabs": [
@@ -385,7 +385,7 @@
    ],
    "today": {
     "check_failed": 0,
-    "found": 107,
+    "found": 0,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -393,7 +393,7 @@
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 980,
+    "found": 830,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2026-12-30T22:36:05.549016+05:30",
- "rows_read": 21616,
+ "generated_at": "2026-12-31T08:08:07.088760+05:30",
+ "rows_read": 21637,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
