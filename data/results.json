@@ -64,9 +64,9 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-27T09:39:00+05:30",
+   "detail": "21 rows today: 21 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2027-01-01T10:22:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -76,7 +76,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 21
    },
    "tracker_name": "Email desk 1",
    "week": {
@@ -84,13 +84,13 @@
     "found": 0,
     "none": 0,
     "other": 5,
-    "waiting": 0
+    "waiting": 21
    }
   },
   "github-job-boards-desk": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-31T09:55:00+05:30",
+   "detail": "326 rows today: 326 status not classified",
+   "kind": "other",
+   "last_filed": "2027-01-01T10:26:00+05:30",
    "matched_by": "alias",
    "tabs": [
     "OPEN COMPANIES",
@@ -100,7 +100,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 326,
     "waiting": 0
    },
    "tracker_name": "GitHub desk",
@@ -108,7 +108,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 300,
+    "other": 626,
     "waiting": 0
    }
   },
@@ -159,9 +159,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "39 rows today: 39 no verdict yet",
+   "detail": "893 rows today: 893 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2027-01-01T08:42:00+05:30",
+   "last_filed": "2027-01-01T10:56:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -171,7 +171,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 39
+    "waiting": 893
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -179,7 +179,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 463
+    "waiting": 1317
    }
   },
   "people-desk-4-indians-inside": {
@@ -250,9 +250,9 @@
    }
   },
   "portal-member-b": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-31T10:55:00+05:30",
+   "detail": "45 rows today: 45 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2027-01-01T10:45:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -263,7 +263,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 45
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -271,7 +271,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 709
+    "waiting": 754
    }
   },
   "portal-member-e-vc-boards": {
@@ -421,14 +421,14 @@
    }
   }
  },
- "generated_at": "2027-01-01T10:09:28.264964+05:30",
- "rows_read": 23051,
+ "generated_at": "2027-01-01T11:09:06.369425+05:30",
+ "rows_read": 24327,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
-   "last_filed": "2027-01-01T09:25:00+05:30",
+   "last_filed": "2027-01-01T10:44:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 4074,
+   "rows": 4097,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -446,16 +446,16 @@
   {
    "last_filed": "2027-01-01T09:20:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 1985,
+   "rows": 1986,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-31T00:00:00+05:30",
+   "last_filed": "2027-01-01T00:00:00+05:30",
    "name": "India-referral desk",
-   "rows": 1516,
+   "rows": 1519,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -620,9 +620,17 @@
    ]
   },
   {
-   "last_filed": "2026-12-31T10:51:00+05:30",
+   "last_filed": "2027-01-01T10:46:00+05:30",
    "name": "Funding wire desk",
-   "rows": 7,
+   "rows": 8,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2027-01-01T10:52:00+05:30",
+   "name": "Product Hunt long-tail desk",
+   "rows": 8,
    "tabs": [
     "PEOPLE"
    ]
@@ -630,14 +638,6 @@
   {
    "last_filed": "2026-12-31T11:10:00+05:30",
    "name": "Hunt/enrichment desk",
-   "rows": 6,
-   "tabs": [
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2027-01-01T09:32:00+05:30",
-   "name": "Product Hunt long-tail desk",
    "rows": 6,
    "tabs": [
     "PEOPLE"
