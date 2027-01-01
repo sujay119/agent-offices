@@ -64,7 +64,7 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "21 rows today: 21 no verdict yet",
+   "detail": "3 rows today: 3 no verdict yet",
    "kind": "waiting",
    "last_filed": "2027-01-01T10:22:00+05:30",
    "matched_by": "name",
@@ -76,7 +76,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 21
+    "waiting": 3
    },
    "tracker_name": "Email desk 1",
    "week": {
@@ -84,7 +84,7 @@
     "found": 0,
     "none": 0,
     "other": 5,
-    "waiting": 21
+    "waiting": 3
    }
   },
   "github-job-boards-desk": {
@@ -159,9 +159,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "1566 rows today: 1566 no verdict yet",
+   "detail": "1552 rows today: 1552 no verdict yet",
    "kind": "waiting",
-   "last_filed": "2027-01-01T12:39:00+05:30",
+   "last_filed": "2027-01-01T16:31:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -171,7 +171,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 1566
+    "waiting": 1552
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -179,7 +179,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 1990
+    "waiting": 1976
    }
   },
   "people-desk-4-indians-inside": {
@@ -345,7 +345,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 55,
+    "other": 54,
     "waiting": 0
    }
   },
@@ -393,7 +393,7 @@
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 419,
+    "found": 430,
     "none": 0,
     "other": 0,
     "waiting": 0
@@ -421,14 +421,14 @@
    }
   }
  },
- "generated_at": "2027-01-01T16:04:55.312974+05:30",
- "rows_read": 25011,
+ "generated_at": "2027-01-01T17:06:52.873220+05:30",
+ "rows_read": 24978,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
    "last_filed": "2027-01-01T12:31:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 4104,
+   "rows": 4094,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -444,9 +444,9 @@
    ]
   },
   {
-   "last_filed": "2027-01-01T09:20:00+05:30",
+   "last_filed": "2027-01-01T16:44:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 1990,
+   "rows": 1992,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
