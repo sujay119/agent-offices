@@ -1,25 +1,25 @@
 {
- "generated_at": "2027-01-01T03:39:04Z",
+ "generated_at": "2027-01-01T04:40:06Z",
  "today": {
-  "as_of": "2027-01-01T03:39:04Z",
+  "as_of": "2027-01-01T04:40:06Z",
   "contacts": {
-   "value": 3,
+   "value": 756,
    "date": "2027-01-01",
-   "named_people": 14658,
+   "named_people": 15411,
    "stale": false,
-   "read_at": "2027-01-01T03:38:28Z"
+   "read_at": "2027-01-01T04:39:28Z"
   },
   "verified": {
    "mode": "since",
-   "value": 3,
-   "total": 9727,
-   "people_rows": 14658,
+   "value": 701,
+   "total": 10425,
+   "people_rows": 15411,
    "since": "08:00",
    "stale": false,
-   "read_at": "2027-01-01T03:38:28Z"
+   "read_at": "2027-01-01T04:39:28Z"
   },
   "named": {
-   "value": 14658,
+   "value": 15411,
    "blank": 465
   },
   "companies": {
@@ -31,7 +31,7 @@
    "flagged": 1639
   },
   "addresses": {
-   "recorded": 10484,
+   "recorded": 11237,
    "not_found": 2801,
    "disagreements": 5
   },
@@ -44,14 +44,14 @@
   }
  },
  "progress": {
-  "as_of": "2027-01-01T03:39:04Z",
-  "read_at": "2027-01-01T03:38:28Z",
+  "as_of": "2027-01-01T04:40:06Z",
+  "read_at": "2027-01-01T04:39:28Z",
   "stale": false,
-  "contacts_today": 3,
-  "named_people": 14658,
+  "contacts_today": 756,
+  "named_people": 15411,
   "named_blank": 465,
-  "verified": 9727,
-  "address_rows": 10484,
+  "verified": 10425,
+  "address_rows": 11237,
   "not_found": 2801,
   "disagreements": 5,
   "companies": {
@@ -172,7 +172,7 @@
    "state": "unknown",
    "about": "He asked for this directly and wants it fast",
    "status": "Not known now — no activity recorded on the roster",
-   "status_as_of": "2027-01-01T03:39:04Z"
+   "status_as_of": "2027-01-01T04:40:06Z"
   },
   "jobs-repo-daily-commits": {
    "key": "jobs-repo-daily-commits",
@@ -182,7 +182,7 @@
    "state": "standing_by",
    "about": "You own the daily commit to his public GitHub repo github.com/jobs, which he asked for so his contribution graph stays green (\"make a repo called jobs",
    "status": "Standing by — next run 23:20 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T17:50:00Z"
   },
   "vc-boards-desk-3": {
@@ -190,10 +190,10 @@
    "id": "vc-boards-desk-3",
    "role": "VC boards desk 3",
    "name": "Desk",
-   "state": "standing_by",
+   "state": "unknown",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
-   "status": "Standing by — next run 10:10 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status": "Not known now — no activity recorded on the roster",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T04:40:00Z"
   },
   "vc-boards-desk-2": {
@@ -204,19 +204,19 @@
    "state": "standing_by",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
    "status": "Standing by — next run 09:10 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
-   "next_wake": "2027-01-01T03:40:00Z"
+   "status_as_of": "2027-01-01T04:40:06Z",
+   "next_wake": "2027-01-02T03:40:00Z"
   },
   "vc-boards-desk-1": {
    "key": "vc-boards-desk-1",
    "id": "vc-boards-desk-1",
    "role": "VC boards desk 1",
    "name": "Desk",
-   "state": "unknown",
+   "state": "standing_by",
    "about": "You own a set of venture-firm portfolio job boards that he sent tonight, listed below with the company count he gave for each",
-   "status": "Not known now — no activity recorded on the roster",
-   "status_as_of": "2027-01-01T03:39:04Z",
-   "next_wake": "2027-01-01T03:30:00Z"
+   "status": "Standing by — next run 09:00 IST",
+   "status_as_of": "2027-01-01T04:40:06Z",
+   "next_wake": "2027-01-02T03:30:00Z"
   },
   "daily-emails-pdf": {
    "key": "daily-emails-pdf",
@@ -226,7 +226,7 @@
    "state": "standing_by",
    "about": "Build his daily email contacts PDF and hand it to main for delivery",
    "status": "Standing by — next run 19:35 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T14:05:00Z"
   },
   "sheet-owner": {
@@ -234,11 +234,11 @@
    "id": "sheet-owner",
    "role": "Sheet owner",
    "name": "Desk",
-   "state": "unknown",
+   "state": "standing_by",
    "about": "Owns the job tracker spreadsheet for Sujay",
-   "status": "Not known now — no activity recorded on the roster",
-   "status_as_of": "2027-01-01T03:39:04Z",
-   "next_wake": "2027-01-01T03:30:00Z"
+   "status": "Standing by — next run 12:00 IST",
+   "status_as_of": "2027-01-01T04:40:06Z",
+   "next_wake": "2027-01-01T06:30:00Z"
   },
   "pipeline-analyst": {
    "key": "pipeline-analyst",
@@ -248,7 +248,7 @@
    "state": "standing_by",
    "about": "Its job: make the desks that find roles better, and prove it with numbers. One page a day at 17:30 IST",
    "status": "Standing by — next run 17:20 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T11:50:00Z"
   },
   "github-job-boards-desk": {
@@ -256,10 +256,10 @@
    "id": "github-job-boards-desk",
    "role": "GitHub job boards desk",
    "name": "Board desk",
-   "state": "standing_by",
+   "state": "unknown",
    "about": "GitHub job source: five repo lists (a 2027 internship, a 2027 internship and new-grad, open-source internships and college-specific programs and 2 more), swept daily",
-   "status": "Standing by — next run 09:30 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status": "Not known now — no activity recorded on the roster",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T04:00:00Z"
   },
   "people-desk-4-indians-inside": {
@@ -267,10 +267,10 @@
    "id": "people-desk-4-indians-inside",
    "role": "People desk 4 - Indians inside",
    "name": "People desk",
-   "state": "standing_by",
+   "state": "unknown",
    "about": "For the companies on the hiring board, find the Indians who work there, and their email addresses where an address is printed on a page",
-   "status": "Standing by — next run 10:10 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status": "Not known now — no activity recorded on the roster",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T04:40:00Z"
   },
   "email-desk-1-addresses": {
@@ -278,10 +278,10 @@
    "id": "email-desk-1-addresses",
    "role": "Email desk 1 - addresses",
    "name": "Email desk",
-   "state": "standing_by",
+   "state": "unknown",
    "about": "Stage three of the chain: turn a named person into their real email address",
-   "status": "Standing by — next run 09:30 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status": "Not known now — no activity recorded on the roster",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T04:00:00Z"
   },
   "people-desk-1-decision-makers": {
@@ -292,7 +292,7 @@
    "state": "standing_by",
    "about": "Stage two of the chain: turn companies into named decision makers",
    "status": "Standing by — next run 12:11 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T06:41:00Z"
   },
   "portal-member-i-india-portals": {
@@ -303,7 +303,7 @@
    "state": "standing_by",
    "about": "Ten India job portals: Instahyre, Cutshort, Hirist, Unstop and 6 more",
    "status": "Standing by — next run 10:15 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T04:45:00Z"
   },
   "portal-member-h-js-only-boards": {
@@ -314,7 +314,7 @@
    "state": "standing_by",
    "about": "Ten JavaScript-only and login-light job boards: YC Work at a Startup, Turing, Pangian, Working Not Working and 6 more",
    "status": "Standing by — next run 09:00 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-02T03:30:00Z"
   },
   "portal-member-g-india-vc-boards": {
@@ -322,21 +322,21 @@
    "id": "portal-member-g-india-vc-boards",
    "role": "Portal member G - India VC boards",
    "name": "Board desk",
-   "state": "unknown",
+   "state": "standing_by",
    "about": "Ten India venture capital talent boards: Peak XV (formerly Sequoia India), Elevation Capital, Accel India, Blume Ventures and 6 more",
-   "status": "Not known now — no activity recorded on the roster",
-   "status_as_of": "2027-01-01T03:39:04Z",
-   "next_wake": "2027-01-01T03:30:00Z"
+   "status": "Standing by — next run 09:00 IST",
+   "status_as_of": "2027-01-01T04:40:06Z",
+   "next_wake": "2027-01-02T03:30:00Z"
   },
   "portal-member-b": {
    "key": "portal-member-b",
    "id": "portal-member-b",
    "role": "Portal member B",
    "name": "Board desk",
-   "state": "standing_by",
+   "state": "unknown",
    "about": "Ten job sites: startups.gallery, jobs24x, SaaSHub startup job boards, Dribbble Jobs and 6 more",
-   "status": "Standing by — next run 10:00 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status": "Not known now — no activity recorded on the roster",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-01T04:30:00Z"
   },
   "portal-member-a": {
@@ -344,11 +344,11 @@
    "id": "portal-member-a",
    "role": "Portal member A",
    "name": "Board desk",
-   "state": "unknown",
+   "state": "standing_by",
    "about": "Ten job sites: We Work Remotely, Remote OK, Remotive, Jobspresso and 6 more",
-   "status": "Not known now — no activity recorded on the roster",
-   "status_as_of": "2027-01-01T03:39:04Z",
-   "next_wake": "2027-01-01T03:30:00Z"
+   "status": "Standing by — next run 03:39 IST",
+   "status_as_of": "2027-01-01T04:40:06Z",
+   "next_wake": "2027-01-01T22:09:16Z"
   },
   "linkedin-hiring-a": {
    "key": "linkedin-hiring-a",
@@ -358,7 +358,7 @@
    "state": "standing_by",
    "about": "Founder and CTO posts that name a specific role they are hiring for at a funded startup",
    "status": "Standing by — next run 08:30 IST",
-   "status_as_of": "2027-01-01T03:39:04Z",
+   "status_as_of": "2027-01-01T04:40:06Z",
    "next_wake": "2027-01-02T03:00:00Z"
   }
  },
@@ -368,15 +368,15 @@
    "at": "2026-12-31T19:57:16+05:30"
   },
   {
-   "text": "Tracker read: 14,658 named contacts, 9,727 addresses verified, 4,404 companies checked.",
-   "at": "2027-01-01T03:38:28Z"
+   "text": "Tracker read: 15,411 named contacts, 10,425 addresses verified, 4,404 companies checked.",
+   "at": "2027-01-01T04:39:28Z"
   }
  ],
  "walk": {
-  "id": "walk-2027-01-01T09:08:28",
+  "id": "walk-2027-01-01T10:09:28",
   "counts": {
    "PEOPLE": {
-    "rows": 15393,
+    "rows": 16147,
     "columns": [
      "A",
      "B",
@@ -400,7 +400,7 @@
     "requests": 6
    },
    "LIVE FINDS": {
-    "rows": 3588,
+    "rows": 3741,
     "columns": [
      "A",
      "B",
