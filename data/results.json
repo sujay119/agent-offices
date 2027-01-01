@@ -325,9 +325,9 @@
    }
   },
   "portal-member-g-india-vc-boards": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-31T21:46:00+05:30",
+   "detail": "1 rows today: 1 status not classified",
+   "kind": "other",
+   "last_filed": "2027-01-01T09:47:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -337,7 +337,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 1,
     "waiting": 0
    },
    "tracker_name": "Portal member G",
@@ -345,7 +345,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 54,
+    "other": 55,
     "waiting": 0
    }
   },
@@ -421,14 +421,14 @@
    }
   }
  },
- "generated_at": "2027-01-01T09:08:28.684127+05:30",
- "rows_read": 22297,
+ "generated_at": "2027-01-01T10:09:28.264964+05:30",
+ "rows_read": 23051,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
-   "last_filed": "2026-12-30T09:20:00+05:30",
+   "last_filed": "2027-01-01T09:25:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 3521,
+   "rows": 4074,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -444,9 +444,9 @@
    ]
   },
   {
-   "last_filed": "2026-12-30T10:05:00+05:30",
+   "last_filed": "2027-01-01T09:20:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 1787,
+   "rows": 1985,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -636,6 +636,14 @@
    ]
   },
   {
+   "last_filed": "2027-01-01T09:32:00+05:30",
+   "name": "Product Hunt long-tail desk",
+   "rows": 6,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
    "last_filed": null,
    "name": "People desk 3 (retired)",
    "rows": 5,
@@ -646,14 +654,6 @@
   {
    "last_filed": "2026-12-10T14:08:00+05:30",
    "name": "Small startups research (Instinct)",
-   "rows": 4,
-   "tabs": [
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2027-01-01T08:40:00+05:30",
-   "name": "Product Hunt long-tail desk",
    "rows": 4,
    "tabs": [
     "PEOPLE"
