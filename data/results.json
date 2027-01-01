@@ -159,7 +159,7 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "1552 rows today: 1552 no verdict yet",
+   "detail": "1551 rows today: 1551 no verdict yet",
    "kind": "waiting",
    "last_filed": "2027-01-01T16:31:00+05:30",
    "matched_by": "name",
@@ -171,7 +171,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 1552
+    "waiting": 1551
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -179,7 +179,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 1976
+    "waiting": 1975
    }
   },
   "people-desk-4-indians-inside": {
@@ -250,7 +250,7 @@
    }
   },
   "portal-member-b": {
-   "detail": "45 rows today: 45 no verdict yet",
+   "detail": "43 rows today: 43 no verdict yet",
    "kind": "waiting",
    "last_filed": "2027-01-01T10:45:00+05:30",
    "matched_by": "name",
@@ -263,7 +263,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 45
+    "waiting": 43
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -271,7 +271,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 754
+    "waiting": 747
    }
   },
   "portal-member-e-vc-boards": {
@@ -345,7 +345,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 54,
+    "other": 53,
     "waiting": 0
    }
   },
@@ -375,9 +375,9 @@
    }
   },
   "portal-member-i-india-portals": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-31T10:50:00+05:30",
+   "detail": "2 rows today: 2 status not classified",
+   "kind": "other",
+   "last_filed": "2027-01-01T20:40:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -387,7 +387,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 2,
     "waiting": 0
    },
    "tracker_name": "Portal member I",
@@ -395,7 +395,7 @@
     "check_failed": 0,
     "found": 430,
     "none": 0,
-    "other": 0,
+    "other": 2,
     "waiting": 0
    }
   },
@@ -421,14 +421,14 @@
    }
   }
  },
- "generated_at": "2027-01-01T19:05:08.604648+05:30",
- "rows_read": 24978,
+ "generated_at": "2027-01-01T21:06:51.163801+05:30",
+ "rows_read": 24786,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
    "last_filed": "2027-01-01T12:31:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 4094,
+   "rows": 4007,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -455,7 +455,7 @@
   {
    "last_filed": "2027-01-01T00:00:00+05:30",
    "name": "India-referral desk",
-   "rows": 1519,
+   "rows": 1412,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -596,17 +596,25 @@
    ]
   },
   {
-   "last_filed": "2026-12-31T10:56:00+05:30",
+   "last_filed": "2027-01-01T21:05:00+05:30",
    "name": "Hiring-signals desk 1",
-   "rows": 21,
+   "rows": 22,
    "tabs": [
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2027-01-01T08:31:00+05:30",
+   "last_filed": "2027-01-01T20:20:00+05:30",
    "name": "Product Hunt desk",
-   "rows": 13,
+   "rows": 17,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2027-01-01T20:18:00+05:30",
+   "name": "Funding wire desk",
+   "rows": 14,
    "tabs": [
     "PEOPLE"
    ]
@@ -615,22 +623,6 @@
    "last_filed": "2026-12-26T20:40:00+05:30",
    "name": "Daily emails PDF",
    "rows": 11,
-   "tabs": [
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2027-01-01T10:46:00+05:30",
-   "name": "Funding wire desk",
-   "rows": 8,
-   "tabs": [
-    "PEOPLE"
-   ]
-  },
-  {
-   "last_filed": "2027-01-01T10:52:00+05:30",
-   "name": "Product Hunt long-tail desk",
-   "rows": 8,
    "tabs": [
     "PEOPLE"
    ]
@@ -646,6 +638,14 @@
   {
    "last_filed": null,
    "name": "People desk 3 (retired)",
+   "rows": 5,
+   "tabs": [
+    "PEOPLE"
+   ]
+  },
+  {
+   "last_filed": "2027-01-01T20:31:00+05:30",
+   "name": "Product Hunt long-tail desk",
    "rows": 5,
    "tabs": [
     "PEOPLE"
