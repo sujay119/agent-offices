@@ -113,9 +113,9 @@
    }
   },
   "linkedin-hiring-a": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-31T09:18:00+05:30",
+   "detail": "4 rows today: 4 checked, nothing there",
+   "kind": "none",
+   "last_filed": "2027-01-01T08:36:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -124,7 +124,7 @@
    "today": {
     "check_failed": 0,
     "found": 0,
-    "none": 0,
+    "none": 4,
     "other": 0,
     "waiting": 0
    },
@@ -132,7 +132,7 @@
    "week": {
     "check_failed": 0,
     "found": 11,
-    "none": 10,
+    "none": 14,
     "other": 54,
     "waiting": 0
    }
@@ -159,9 +159,9 @@
    }
   },
   "people-desk-1-decision-makers": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2026-12-31T21:52:00+05:30",
+   "detail": "39 rows today: 39 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2027-01-01T08:42:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -171,7 +171,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 39
    },
    "tracker_name": "People desk 1",
    "week": {
@@ -179,7 +179,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 424
+    "waiting": 463
    }
   },
   "people-desk-4-indians-inside": {
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2027-01-01T08:07:15.696966+05:30",
- "rows_read": 22249,
+ "generated_at": "2027-01-01T09:08:28.684127+05:30",
+ "rows_read": 22297,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -604,17 +604,17 @@
    ]
   },
   {
-   "last_filed": "2026-12-26T20:40:00+05:30",
-   "name": "Daily emails PDF",
-   "rows": 11,
+   "last_filed": "2027-01-01T08:31:00+05:30",
+   "name": "Product Hunt desk",
+   "rows": 13,
    "tabs": [
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-31T10:52:00+05:30",
-   "name": "Product Hunt desk",
-   "rows": 10,
+   "last_filed": "2026-12-26T20:40:00+05:30",
+   "name": "Daily emails PDF",
+   "rows": 11,
    "tabs": [
     "PEOPLE"
    ]
@@ -652,16 +652,16 @@
    ]
   },
   {
-   "last_filed": "2026-12-23T11:07:00+05:30",
-   "name": "VC boards desk 4 - vet associations",
-   "rows": 2,
+   "last_filed": "2027-01-01T08:40:00+05:30",
+   "name": "Product Hunt long-tail desk",
+   "rows": 4,
    "tabs": [
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-31T10:57:00+05:30",
-   "name": "Product Hunt long-tail desk",
+   "last_filed": "2026-12-23T11:07:00+05:30",
+   "name": "VC boards desk 4 - vet associations",
    "rows": 2,
    "tabs": [
     "PEOPLE"
