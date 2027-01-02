@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2027-01-02T12:04:54.537002+05:30",
- "rows_read": 24507,
+ "generated_at": "2027-01-02T13:07:02.532330+05:30",
+ "rows_read": 24494,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -455,7 +455,7 @@
   {
    "last_filed": "2027-01-01T00:00:00+05:30",
    "name": "India-referral desk",
-   "rows": 1409,
+   "rows": 1389,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -620,17 +620,17 @@
    ]
   },
   {
-   "last_filed": "2026-12-26T20:40:00+05:30",
-   "name": "Daily emails PDF",
-   "rows": 11,
+   "last_filed": "2027-01-02T13:02:00+05:30",
+   "name": "Hunt/enrichment desk",
+   "rows": 13,
    "tabs": [
     "PEOPLE"
    ]
   },
   {
-   "last_filed": "2026-12-31T11:10:00+05:30",
-   "name": "Hunt/enrichment desk",
-   "rows": 6,
+   "last_filed": "2026-12-26T20:40:00+05:30",
+   "name": "Daily emails PDF",
+   "rows": 11,
    "tabs": [
     "PEOPLE"
    ]
