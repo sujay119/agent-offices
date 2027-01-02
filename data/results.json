@@ -179,7 +179,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 1774
+    "waiting": 1773
    }
   },
   "people-desk-4-indians-inside": {
@@ -250,9 +250,9 @@
    }
   },
   "portal-member-b": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2027-01-01T10:45:00+05:30",
+   "detail": "18 rows today: 18 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2027-01-02T10:50:00+05:30",
    "matched_by": "name",
    "tabs": [
     "OPEN COMPANIES",
@@ -263,7 +263,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 18
    },
    "tracker_name": "Portal member B",
    "week": {
@@ -271,7 +271,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 744
+    "waiting": 762
    }
   },
   "portal-member-e-vc-boards": {
@@ -393,7 +393,7 @@
    "tracker_name": "Portal member I",
    "week": {
     "check_failed": 0,
-    "found": 295,
+    "found": 206,
     "none": 0,
     "other": 2,
     "waiting": 0
@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2027-01-02T10:08:57.432081+05:30",
- "rows_read": 24857,
+ "generated_at": "2027-01-02T12:04:54.537002+05:30",
+ "rows_read": 24507,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -444,9 +444,9 @@
    ]
   },
   {
-   "last_filed": "2027-01-01T16:44:00+05:30",
+   "last_filed": "2027-01-02T09:35:00+05:30",
    "name": "VC boards desk 2",
-   "rows": 1992,
+   "rows": 1996,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -455,7 +455,7 @@
   {
    "last_filed": "2027-01-01T00:00:00+05:30",
    "name": "India-referral desk",
-   "rows": 1412,
+   "rows": 1409,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
@@ -614,7 +614,7 @@
   {
    "last_filed": "2027-01-01T20:18:00+05:30",
    "name": "Funding wire desk",
-   "rows": 14,
+   "rows": 15,
    "tabs": [
     "PEOPLE"
    ]
