@@ -421,8 +421,8 @@
    }
   }
  },
- "generated_at": "2027-01-02T16:09:06.140406+05:30",
- "rows_read": 24490,
+ "generated_at": "2027-01-02T17:05:59.958691+05:30",
+ "rows_read": 24487,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
@@ -455,7 +455,7 @@
   {
    "last_filed": "2027-01-01T00:00:00+05:30",
    "name": "India-referral desk",
-   "rows": 1384,
+   "rows": 1381,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
