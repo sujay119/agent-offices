@@ -64,9 +64,9 @@
    }
   },
   "email-desk-1-addresses": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2027-01-01T10:22:00+05:30",
+   "detail": "3 rows today: 3 no verdict yet",
+   "kind": "waiting",
+   "last_filed": "2027-01-02T09:43:00+05:30",
    "matched_by": "name",
    "tabs": [
     "PEOPLE"
@@ -76,7 +76,7 @@
     "found": 0,
     "none": 0,
     "other": 0,
-    "waiting": 0
+    "waiting": 3
    },
    "tracker_name": "Email desk 1",
    "week": {
@@ -84,13 +84,13 @@
     "found": 0,
     "none": 0,
     "other": 3,
-    "waiting": 3
+    "waiting": 6
    }
   },
   "github-job-boards-desk": {
-   "detail": "no row filed today",
-   "kind": "not_recorded",
-   "last_filed": "2027-01-01T10:26:00+05:30",
+   "detail": "160 rows today: 160 status not classified",
+   "kind": "other",
+   "last_filed": "2027-01-02T09:42:00+05:30",
    "matched_by": "alias",
    "tabs": [
     "OPEN COMPANIES",
@@ -100,7 +100,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 0,
+    "other": 160,
     "waiting": 0
    },
    "tracker_name": "GitHub desk",
@@ -108,7 +108,7 @@
     "check_failed": 0,
     "found": 0,
     "none": 0,
-    "other": 626,
+    "other": 786,
     "waiting": 0
    }
   },
@@ -421,14 +421,14 @@
    }
   }
  },
- "generated_at": "2027-01-02T09:05:51.956706+05:30",
- "rows_read": 24680,
+ "generated_at": "2027-01-02T10:08:57.432081+05:30",
+ "rows_read": 24857,
  "source": "PEOPLE and OPEN COMPANIES tabs of the outreach tracker sheet",
  "unmatched_tracker_names": [
   {
-   "last_filed": "2027-01-01T12:31:00+05:30",
+   "last_filed": "2027-01-02T09:36:00+05:30",
    "name": "VC boards desk 1",
-   "rows": 4007,
+   "rows": 4021,
    "tabs": [
     "OPEN COMPANIES",
     "PEOPLE"
